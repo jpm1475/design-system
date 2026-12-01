@@ -1,5 +1,7 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { FoundationContent, ShadowSamples, TokenTable, varsWhere } from '../../../../.storybook/docs-blocks';
+import { FoundationContent, ElevationLevels, ElevationParts, ZIndexScale, themeModes, varsWhere } from '../../../../.storybook/docs-blocks';
+
+export const levels = varsWhere('--ds-elevation-l', 'semantics').filter((n) => /^--ds-elevation-l\d+$/.test(n));
 
 <Meta title="Foundations/Elevation" />
 
@@ -7,10 +9,20 @@ import { FoundationContent, ShadowSamples, TokenTable, varsWhere } from '../../.
 
 <FoundationContent page="elevation" />
 
-Each elevation level is composed from its Figma variables (x offset, y offset, blur, spread, color) into one `box-shadow` value, `--ds-elevation-l<n>`. Components use only these composites for shadows, and only `--ds-z-*` for stacking.
+## Levels
 
-<ShadowSamples levels={varsWhere('--ds-elevation-l', 'semantics').filter((n) => /^--ds-elevation-l\d+$/.test(n))} zIndex={varsWhere('--ds-z-', 'primitives')} />
+Each level is one `box-shadow` value, `--ds-elevation-l<n>`, shown here on a raised card in Light and in Dark. Components use only these composites for shadows.
+
+<ElevationLevels levels={levels} modes={themeModes} />
 
 ## Level parts
 
-<TokenTable names={varsWhere('--ds-elevation-l', 'semantics').filter((n) => !/^--ds-elevation-l\d+$/.test(n))} />
+Every level is composed from five Figma variables. Change a shadow through these, never by hand.
+
+<ElevationParts levels={levels} />
+
+## Z-index
+
+Stacking order, lowest first. Components use only `--ds-z-*` for stacking, paired with an elevation level.
+
+<ZIndexScale names={varsWhere('--ds-z-', 'primitives')} />
