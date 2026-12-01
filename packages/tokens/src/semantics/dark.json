@@ -1,0 +1,3101 @@
+{
+  "color": {
+    "brand": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.blue.500}",
+        "$description": "The core brand color. Prefer the purpose-named tokens (text/link, surface/brand, icon/brand) in components.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:156:7853",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      }
+    },
+    "button": {
+      "primary": {
+        "default": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Primary Button background in the resting state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22682",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Primary Button label and icon color in the resting state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22691",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "hover": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.600}",
+            "$description": "Primary Button background in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22683",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Primary Button label and icon color in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22692",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Primary Button border in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22718",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "pressed": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.500}",
+            "$description": "Primary Button background in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22719",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Primary Button label and icon color in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22720",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Primary Button border in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22721",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "focus": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Primary Button background in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22743",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Primary Button label and icon color in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22744",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "inactive": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.600}",
+            "$description": "Primary Button background in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:311:22749",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.400}",
+            "$description": "Primary Button label and icon color in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:311:22750",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "secondary": {
+        "default": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Secondary Button background in the resting state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22687",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Secondary Button label and icon color in the resting state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:311:22752",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Secondary Button border in the resting state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:311:22759",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "hover": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Secondary Button background in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:311:22764",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Secondary Button label and icon color in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:311:22765",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Secondary Button border in the hover state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:311:22766",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          }
+        },
+        "pressed": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.500}",
+            "$description": "Secondary Button background in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22767",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Secondary Button label and icon color in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22768",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Secondary Button border in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22769",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "focus": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Secondary Button background in the keyboard-focused state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22774",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Secondary Button label and icon color in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22775",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.blue.300}",
+            "$description": "Secondary Button border in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22776",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "inactive": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.blue-black.500}",
+            "$description": "Secondary Button background in the disabled (&quot;Inactive&quot; in Figma) state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22781",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.blue-black.400}",
+            "$description": "Secondary Button label and icon color in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22782",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.blue-black.400}",
+            "$description": "Secondary Button border in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22783",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "danger": {
+        "default": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.red.300}",
+            "$description": "Danger Button background in the resting state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22689",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Danger Button label and icon color in the resting state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22790",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "hover": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.red.400}",
+            "$description": "Danger Button background in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:304:22690",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Danger Button label and icon color in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22794",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "pressed": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.red.900}",
+            "$description": "Danger Button background in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22815",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.red.300}",
+            "$description": "Danger Button label and icon color in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22816",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.red.300}",
+            "$description": "Danger Button border in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22817",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "focus": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.red.300}",
+            "$description": "Danger Button background in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22830",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Danger Button label and icon color in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22819",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.blue.300}",
+            "$description": "Danger Button border in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22820",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "inactive": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.600}",
+            "$description": "Danger Button background in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22821",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.400}",
+            "$description": "Danger Button label and icon color in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:316:22822",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "tertiary": {
+        "default": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button background in the resting state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22931",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button label and icon color in the resting state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22932",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Tertiary Button border in the resting state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22944",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          }
+        },
+        "hover": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button background in the hover state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22933",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button label and icon color in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22934",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button border in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22935",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "pressed": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button background in the pressed state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22936",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.blue.300}",
+            "$description": "Tertiary Button label and icon color in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22937",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.blue.300}",
+            "$description": "Tertiary Button border in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22938",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "focus": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button background in the keyboard-focused state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22939",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button label and icon color in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22940",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.blue.300}",
+            "$description": "Tertiary Button border in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22941",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "inactive": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Tertiary Button background in the disabled (&quot;Inactive&quot; in Figma) state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22942",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.blue-black.400}",
+            "$description": "Tertiary Button label and icon color in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:324:22943",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.black.100}",
+        "$description": "Default text color for body copy and labels.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1039",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "heading": {
+        "$type": "color",
+        "$value": "{color.white.500}",
+        "$description": "Headings and titles; slightly darker than body text.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1040",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.blue-black.300}",
+        "$description": "Supporting text: captions, helper text, metadata.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1041",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.black.400}",
+        "$description": "Low-emphasis text such as placeholders and timestamps. Not for essential text on tinted surfaces (low contrast).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1042",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.black.500}",
+        "$description": "Text in disabled controls. Decorative contrast only.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1043",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.black.700}",
+        "$description": "Text on dark surfaces (surface/inverse, surface/brand).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1044",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "link": {
+        "$type": "color",
+        "$value": "{color.blue.300}",
+        "$description": "Inline links and text-only actions.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1045",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.red.300}",
+        "$description": "Error messages and validation text.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1046",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "success": {
+        "$type": "color",
+        "$value": "{color.green.300}",
+        "$description": "Success messages and positive values.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1047",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{color.yellow.400}",
+        "$description": "Warning messages. Dark yellow so it stays readable on light surfaces.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1048",
+            "collection": "semantics",
+            "scopes": [
+              "TEXT_FILL"
+            ]
+          }
+        }
+      }
+    },
+    "icon": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.black.100}",
+        "$description": "Default icon color; matches text/primary.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1049",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.blue-black.400}",
+        "$description": "Supporting icons; matches text/secondary.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1050",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.black.400}",
+        "$description": "Low-emphasis, decorative icons.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1051",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.black.700}",
+        "$description": "Icons on dark surfaces.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1052",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.blue-black.500}",
+        "$description": "Icons in disabled controls.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1053",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.blue.300}",
+        "$description": "Icons that carry the brand color, such as a highlighted action.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1054",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.red.300}",
+        "$description": "Error and destructive-action icons.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1055",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "success": {
+        "$type": "color",
+        "$value": "{color.green.300}",
+        "$description": "Success and confirmation icons.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1056",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      }
+    },
+    "surface": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.black.700}",
+        "$description": "Main page and card background.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1057",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.blue-black.800}",
+        "$description": "Tinted background for grouped areas, such as the Toggle Button track or input fills.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1058",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
+          }
+        }
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "{color.black.600}",
+        "$description": "Lightest tint; hover backgrounds and gently raised areas.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1059",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
+          }
+        }
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.blue-black.700}",
+        "$description": "Stronger tint; pressed backgrounds and dividing bands.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1060",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.white.500}",
+        "$description": "Dark background for high-contrast areas; pair with text/inverse.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1061",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.black.900}",
+        "$description": "Darkest solid surface, for high-emphasis areas such as a footer or dark section.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1062",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
+          }
+        }
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.blue.500}",
+        "$description": "Brand-colored background, such as a highlight band or active indicator; pair with text/inverse.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1063",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
+          }
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{color.black.900}",
+        "$description": "Scrim behind dialogs and drawers: black at 60% opacity.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1064",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "aliasOpacity": 60
+          }
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.white.500}",
+        "$description": "Strong border for inputs and outlined controls.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1065",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.black.500}",
+        "$description": "Border for disabled inputs and outlined controls.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:487:51276",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.blue-black.600}",
+        "$description": "Light border for cards, dividers and containers.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1066",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "light": {
+        "$type": "color",
+        "$value": "{color.black.500}",
+        "$description": "Very light border for hairline separators.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1067",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.black.600}",
+        "$description": "Softest border; barely visible separation on tinted surfaces.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1068",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.white.500}",
+        "$description": "Maximum-contrast border for emphasis.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1069",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": "{color.black.700}",
+        "$description": "Borders on dark surfaces.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1070",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.blue.300}",
+        "$description": "Focus ring for every interactive element (keyboard focus).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1071",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{color.red.300}",
+        "$description": "Border for invalid inputs.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:162:1072",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ]
+          }
+        }
+      }
+    },
+    "feedback": {
+      "error": {
+        "surface": {
+          "$type": "color",
+          "$value": "{color.red.900}",
+          "$description": "Background of error alerts and banners.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1081",
+              "collection": "semantics",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.red.100}",
+          "$description": "Text inside error alerts (on feedback/error/surface).",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1082",
+              "collection": "semantics",
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.red.400}",
+          "$description": "Border or accent bar of error alerts.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1083",
+              "collection": "semantics",
+              "scopes": [
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        }
+      },
+      "success": {
+        "surface": {
+          "$type": "color",
+          "$value": "{color.green.900}",
+          "$description": "Background of success alerts and banners.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1084",
+              "collection": "semantics",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.green.100}",
+          "$description": "Text inside success alerts.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1085",
+              "collection": "semantics",
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.green.400}",
+          "$description": "Border or accent bar of success alerts.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1086",
+              "collection": "semantics",
+              "scopes": [
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        }
+      },
+      "warning": {
+        "surface": {
+          "$type": "color",
+          "$value": "{color.yellow.900}",
+          "$description": "Background of warning alerts and banners.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1087",
+              "collection": "semantics",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.yellow.100}",
+          "$description": "Text inside warning alerts.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1088",
+              "collection": "semantics",
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.yellow.400}",
+          "$description": "Border or accent bar of warning alerts.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1089",
+              "collection": "semantics",
+              "scopes": [
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        }
+      },
+      "info": {
+        "surface": {
+          "$type": "color",
+          "$value": "{color.blue.900}",
+          "$description": "Background of informational alerts and banners.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1090",
+              "collection": "semantics",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.blue.100}",
+          "$description": "Text inside informational alerts.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1091",
+              "collection": "semantics",
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.blue.400}",
+          "$description": "Border or accent bar of informational alerts.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:162:1092",
+              "collection": "semantics",
+              "scopes": [
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "indicator": {
+      "active": {
+        "surface": {
+          "$type": "color",
+          "$value": "{color.green.500}",
+          "$description": "Status dot: active / online.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:275:20501",
+              "collection": "semantics",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "busy": {
+        "surface": {
+          "$type": "color",
+          "$value": "{color.red.500}",
+          "$description": "Status dot: busy / do not disturb.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:275:20498",
+              "collection": "semantics",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "away": {
+        "surface": {
+          "$type": "color",
+          "$value": "{color.orange.500}",
+          "$description": "Status dot: away.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:275:20504",
+              "collection": "semantics",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "offline": {
+        "surface": {
+          "$type": "color",
+          "$value": "{color.black.400}",
+          "$description": "Status dot: offline.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:275:20507",
+              "collection": "semantics",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "spacing": {
+    "none": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.0}",
+      "$description": "0px: hairline offsets.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:46",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "3xs": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.25}",
+      "$description": "1px: hairline offsets.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:47",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "2xs": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.50}",
+      "$description": "2px: hairline offsets.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:48",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.100}",
+      "$description": "4px: tight gaps inside components.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:49",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.200}",
+      "$description": "8px: tight gaps inside components.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:50",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "accordion-icon-gap": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.250}",
+      "$description": "Gap between the leading icon and the label in the mobile Accordion.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:495:12789",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.300}",
+      "$description": "12px: component padding and gaps.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:51",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.400}",
+      "$description": "16px: component padding and gaps.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:52",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.500}",
+      "$description": "20px: component padding and gaps.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:53",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.600}",
+      "$description": "24px: component padding and gaps.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:54",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.700}",
+      "$description": "32px: gaps between groups and cards.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:55",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.800}",
+      "$description": "40px: gaps between groups and cards.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:56",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.900}",
+      "$description": "48px: gaps between groups and cards.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:57",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.1000}",
+      "$description": "56px: section and page spacing.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:495:12748",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "7xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.1100}",
+      "$description": "64px: section and page spacing.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:58",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "8xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.1300}",
+      "$description": "80px: section and page spacing.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:59",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "9xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.1400}",
+      "$description": "96px: section and page spacing.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:60",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "10xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.1500}",
+      "$description": "112px: section and page spacing.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:61",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "11xl": {
+      "$type": "dimension",
+      "$value": "{spacing-scale.1600}",
+      "$description": "128px: section and page spacing.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:62",
+          "collection": "semantics",
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    }
+  },
+  "size": {
+    "icon": {
+      "3xs": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.150}",
+        "$description": "6px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:275:20534",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "2xs": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.200}",
+        "$description": "8px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:275:20535",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.300}",
+        "$description": "12px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1425",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.400}",
+        "$description": "16px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1426",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.500}",
+        "$description": "20px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1427",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.600}",
+        "$description": "24px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1428",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.700}",
+        "$description": "32px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1429",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.800}",
+        "$description": "40px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:352:26594",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.850}",
+        "$description": "44px icon size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:346:25469",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
+    },
+    "button": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.700}",
+        "$description": "32px Button height (XS).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:324:22962",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.800}",
+        "$description": "40px Button height (SM).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:324:22963",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.900}",
+        "$description": "48px Button height (MD).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:324:22964",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1100}",
+        "$description": "64px Button height (LG).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:324:22965",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1200}",
+        "$description": "72px Button height (XL).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:324:22966",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
+    },
+    "icon-button": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.800}",
+        "$description": "40px Icon Button width and height (XS).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:346:25464",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.900}",
+        "$description": "48px Icon Button width and height (SM).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:346:25465",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1000}",
+        "$description": "56px Icon Button width and height (MD).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:346:25466",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1100}",
+        "$description": "64px Icon Button width and height (LG).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:346:25467",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1200}",
+        "$description": "72px Icon Button width and height (XL).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:346:25468",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
+    },
+    "toggle-button": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.700}",
+        "$description": "32px height of the Toggle Button track (XS).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:354:27487",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.800}",
+        "$description": "40px height of the Toggle Button track (SM).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:354:27488",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.900}",
+        "$description": "48px height of the Toggle Button track (MD).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:354:27489",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1000}",
+        "$description": "56px height of the Toggle Button track (LG).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:354:27490",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1100}",
+        "$description": "64px height of the Toggle Button track (XL).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:354:27491",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "elements": {
+        "xl": {
+          "$type": "dimension",
+          "$value": "{sizing-scale.900}",
+          "$description": "48px height of one option inside a XL Toggle Button.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:354:27493",
+              "collection": "semantics",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            }
+          }
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{sizing-scale.800}",
+          "$description": "40px height of one option inside a LG Toggle Button.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:354:27494",
+              "collection": "semantics",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            }
+          }
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{sizing-scale.700}",
+          "$description": "32px height of one option inside a MD Toggle Button.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:354:27495",
+              "collection": "semantics",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            }
+          }
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{sizing-scale.700}",
+          "$description": "32px height of one option inside a SM Toggle Button.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:354:27496",
+              "collection": "semantics",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            }
+          }
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": "{sizing-scale.600}",
+          "$description": "24px height of one option inside a XS Toggle Button.",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:354:27497",
+              "collection": "semantics",
+              "scopes": [
+                "WIDTH_HEIGHT"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "avatar": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.700}",
+        "$description": "32px Avatar diameter (SM).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1430",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.800}",
+        "$description": "40px Avatar diameter (MD).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1431",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.900}",
+        "$description": "48px Avatar diameter (LG).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1432",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1100}",
+        "$description": "64px Avatar diameter (XL).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1433",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
+    },
+    "touch-target": {
+      "$type": "dimension",
+      "$value": "{sizing-scale.900}",
+      "$description": "48px: minimum hit area for anything tapped on touch screens.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1434",
+          "collection": "semantics",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "input": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.700}",
+        "$description": "Height of a text input, select or similar field (sm).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1435",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.800}",
+        "$description": "Height of a text input, select or similar field (md).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1436",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.900}",
+        "$description": "Height of a text input, select or similar field (lg).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:170:1437",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
+    },
+    "control": {
+      "lg": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.700}",
+        "$description": "Box size of a checkbox, radio button or switch track (lg).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:252:31",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.500}",
+        "$description": "Box size of a checkbox, radio button or switch track (md).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:252:32",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.400}",
+        "$description": "Box size of a checkbox, radio button or switch track (sm).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:252:33",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "radius": {
+    "none": {
+      "$type": "dimension",
+      "$value": "{radius.0}",
+      "$description": "0px: square corners.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1438",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{radius.50}",
+      "$description": "2px corner radius: small controls such as checkboxes and tags.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1439",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{radius.100}",
+      "$description": "4px corner radius: small controls such as checkboxes and tags.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1440",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{radius.200}",
+      "$description": "8px corner radius: inputs, buttons and small cards.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1441",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{radius.300}",
+      "$description": "12px corner radius: inputs, buttons and small cards.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1442",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{radius.400}",
+      "$description": "Corner radius 16px — added to fill gap between lg (12) and 2xl (24)",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:272:20",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{radius.500}",
+      "$description": "24px corner radius: cards and panels.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1443",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{radius.600}",
+      "$description": "32px corner radius: large panels and feature blocks.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1444",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{radius.700}",
+      "$description": "40px corner radius: large panels and feature blocks.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1445",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "{radius.1100}",
+      "$description": "Fully round: pills, avatars, circular controls. Large enough to round any element.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1446",
+          "collection": "semantics",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    }
+  },
+  "border-width": {
+    "none": {
+      "$type": "dimension",
+      "$value": "{border-width.0}",
+      "$description": "0px: no border.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1448",
+          "collection": "semantics",
+          "scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      }
+    },
+    "thin": {
+      "$type": "dimension",
+      "$value": "{border-width.25}",
+      "$description": "1px: default hairline for cards, inputs and dividers.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1449",
+          "collection": "semantics",
+          "scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      }
+    },
+    "default": {
+      "$type": "dimension",
+      "$value": "{border-width.50}",
+      "$description": "2px: focus rings and emphasized outlines.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1450",
+          "collection": "semantics",
+          "scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      }
+    },
+    "thick": {
+      "$type": "dimension",
+      "$value": "{border-width.100}",
+      "$description": "4px: accent bars and strong selection indicators.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1451",
+          "collection": "semantics",
+          "scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      }
+    },
+    "heavy": {
+      "$type": "dimension",
+      "$value": "{border-width.150}",
+      "$description": "6px: decorative emphasis.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1452",
+          "collection": "semantics",
+          "scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      }
+    },
+    "extra": {
+      "$type": "dimension",
+      "$value": "{border-width.200}",
+      "$description": "8px: decorative emphasis; rarely needed.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1453",
+          "collection": "semantics",
+          "scopes": [
+            "STROKE_FLOAT"
+          ]
+        }
+      }
+    }
+  },
+  "opacity": {
+    "hidden": {
+      "$type": "number",
+      "$value": "{opacity.0}",
+      "$description": "0%: fully transparent; element present but invisible.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1454",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "ghost": {
+      "$type": "number",
+      "$value": "{opacity.50}",
+      "$description": "5%: faintest tint, such as a hover wash over a surface.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1455",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "faint": {
+      "$type": "number",
+      "$value": "{opacity.100}",
+      "$description": "10%: light tint, such as a pressed wash or subtle overlay.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1456",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "overlay": {
+      "$type": "number",
+      "$value": "{opacity.200}",
+      "$description": "20%: light scrim or overlay tint.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1457",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "disabled": {
+      "$type": "number",
+      "$value": "{opacity.400}",
+      "$description": "40%: disabled elements that are dimmed instead of recolored.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1458",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "placeholder": {
+      "$type": "number",
+      "$value": "{opacity.500}",
+      "$description": "50%: placeholder and half-strength content.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1459",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "muted": {
+      "$type": "number",
+      "$value": "{opacity.700}",
+      "$description": "70%: de-emphasized but readable content.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1460",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "subtle": {
+      "$type": "number",
+      "$value": "{opacity.800}",
+      "$description": "80%: slightly softened content.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1461",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "soft": {
+      "$type": "number",
+      "$value": "{opacity.900}",
+      "$description": "90%: nearly opaque; frosted or translucent panels.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1462",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    },
+    "visible": {
+      "$type": "number",
+      "$value": "{opacity.1000}",
+      "$description": "100%: fully opaque.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:170:1463",
+          "collection": "semantics",
+          "scopes": [
+            "OPACITY"
+          ]
+        }
+      }
+    }
+  },
+  "elevation": {
+    "l1": {
+      "x-offset": {
+        "$type": "dimension",
+        "$value": "{elevation.x-offset.0}",
+        "$description": "Shadow x-offset (0px) for elevation L1 (resting surfaces such as cards). Combined into --ds-elevation-l1 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:13930",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "y-offset": {
+        "$type": "dimension",
+        "$value": "{elevation.y-offset.25}",
+        "$description": "Shadow y-offset (1px) for elevation L1 (resting surfaces such as cards). Combined into --ds-elevation-l1 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:13931",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "blur": {
+        "$type": "dimension",
+        "$value": "{elevation.blur.250}",
+        "$description": "Shadow blur (10px) for elevation L1 (resting surfaces such as cards). Combined into --ds-elevation-l1 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:13932",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "spread": {
+        "$type": "dimension",
+        "$value": "{elevation.spread.0}",
+        "$description": "Shadow spread (0px) for elevation L1 (resting surfaces such as cards). Combined into --ds-elevation-l1 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:13933",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{color.black.900}",
+        "$description": "Shadow color for elevation L1 (resting surfaces such as cards).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:13934",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_COLOR"
+            ],
+            "aliasOpacity": 6
+          }
+        }
+      }
+    },
+    "l2": {
+      "x-offset": {
+        "$type": "dimension",
+        "$value": "{elevation.x-offset.0}",
+        "$description": "Shadow x-offset (0px) for elevation L2 (floating surfaces such as dropdowns and popovers). Combined into --ds-elevation-l2 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14454",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "y-offset": {
+        "$type": "dimension",
+        "$value": "{elevation.y-offset.200}",
+        "$description": "Shadow y-offset (8px) for elevation L2 (floating surfaces such as dropdowns and popovers). Combined into --ds-elevation-l2 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14455",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "blur": {
+        "$type": "dimension",
+        "$value": "{elevation.blur.350}",
+        "$description": "Shadow blur (24px) for elevation L2 (floating surfaces such as dropdowns and popovers). Combined into --ds-elevation-l2 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14456",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "spread": {
+        "$type": "dimension",
+        "$value": "{elevation.spread.0}",
+        "$description": "Shadow spread (0px) for elevation L2 (floating surfaces such as dropdowns and popovers). Combined into --ds-elevation-l2 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14457",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{color.black.900}",
+        "$description": "Shadow color for elevation L2 (floating surfaces such as dropdowns and popovers).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14458",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_COLOR"
+            ],
+            "aliasOpacity": 10
+          }
+        }
+      }
+    },
+    "l3": {
+      "x-offset": {
+        "$type": "dimension",
+        "$value": "{elevation.x-offset.0}",
+        "$description": "Shadow x-offset (0px) for elevation L3 (overlays such as dialogs and drawers). Combined into --ds-elevation-l3 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14464",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "y-offset": {
+        "$type": "dimension",
+        "$value": "{elevation.y-offset.300}",
+        "$description": "Shadow y-offset (16px) for elevation L3 (overlays such as dialogs and drawers). Combined into --ds-elevation-l3 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14465",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "blur": {
+        "$type": "dimension",
+        "$value": "{elevation.blur.450}",
+        "$description": "Shadow blur (40px) for elevation L3 (overlays such as dialogs and drawers). Combined into --ds-elevation-l3 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14466",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "spread": {
+        "$type": "dimension",
+        "$value": "{elevation.spread.0}",
+        "$description": "Shadow spread (0px) for elevation L3 (overlays such as dialogs and drawers). Combined into --ds-elevation-l3 in code.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14467",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_FLOAT"
+            ]
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{color.black.900}",
+        "$description": "Shadow color for elevation L3 (overlays such as dialogs and drawers).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:186:14468",
+            "collection": "semantics",
+            "scopes": [
+              "EFFECT_COLOR"
+            ],
+            "aliasOpacity": 14
+          }
+        }
+      }
+    }
+  },
+  "breakpoint": {
+    "mobile": {
+      "$type": "dimension",
+      "$value": "{breakpoint.0}",
+      "$description": "0px: mobile layout and Mobile type sizes start here (the default, no media query).",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:417:326",
+          "collection": "semantics",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "tablet": {
+      "$type": "dimension",
+      "$value": "{breakpoint.300}",
+      "$description": "834px: Tablet layout and type sizes start at this width.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:417:327",
+          "collection": "semantics",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "desktop": {
+      "$type": "dimension",
+      "$value": "{breakpoint.400}",
+      "$description": "1200px: Desktop layout and type sizes start at this width.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:417:328",
+          "collection": "semantics",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    }
+  }
+}

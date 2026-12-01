@@ -39,19 +39,6 @@
         }
       }
     },
-    "120": {
-      "$type": "number",
-      "$value": 0.12,
-      "$extensions": {
-        "com.figma": {
-          "variableId": "VariableID:86:55",
-          "collection": "primitives",
-          "scopes": [],
-          "hiddenFromPublishing": true,
-          "figmaUnit": "percent"
-        }
-      }
-    },
     "200": {
       "$type": "number",
       "$value": 0.2,

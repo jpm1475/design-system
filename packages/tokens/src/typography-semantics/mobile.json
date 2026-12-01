@@ -17,7 +17,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:875",
@@ -93,7 +93,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:880",
@@ -169,7 +169,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:885",
@@ -245,7 +245,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:890",
@@ -321,7 +321,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:895",
@@ -397,7 +397,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:900",
@@ -473,7 +473,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:115:922",
@@ -549,7 +549,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:115:927",
@@ -625,7 +625,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:115:932",
@@ -701,7 +701,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:115:937",
@@ -777,7 +777,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:930",
@@ -853,7 +853,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:935",
@@ -929,7 +929,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:940",
@@ -1005,7 +1005,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:945",
@@ -1081,7 +1081,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:950",
@@ -1157,7 +1157,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:128:868",
@@ -1233,7 +1233,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:128:873",
@@ -1309,7 +1309,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:495:14453",
@@ -1385,7 +1385,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:121:868",
@@ -1461,7 +1461,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:975",
@@ -1537,7 +1537,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:980",
@@ -1613,7 +1613,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:985",
@@ -1689,7 +1689,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:110:990",
@@ -1765,7 +1765,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:286:22195",
@@ -1841,7 +1841,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Semi Bold}",
+        "$value": "{font-weight.semi-bold}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:470:50827",
@@ -1917,7 +1917,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:470:50832",
@@ -1993,7 +1993,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{font-weight.Regular}",
+        "$value": "{font-weight.regular}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:470:51121",

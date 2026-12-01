@@ -9,7 +9,7 @@
     gap: var(--ds-spacing-5xl);
     max-inline-size: var(--ds-breakpoint-desktop);
     margin-inline: auto;
-    padding-block: var(--ds-spacing-6xl);
+    padding-block: var(--ds-spacing-7xl);
     padding-inline: var(--ds-spacing-xl);
   }
 
@@ -37,8 +37,8 @@
      Container queries cannot read custom properties, so the width is written out. */
   @container (min-width: 834px) {
     .inner {
-      gap: var(--ds-spacing-6xl);
-      padding-block: var(--ds-spacing-8xl);
+      gap: var(--ds-spacing-7xl);
+      padding-block: var(--ds-spacing-9xl);
       padding-inline: var(--ds-spacing-5xl);
     }
 
@@ -53,12 +53,12 @@
     }
   }
 
-  /* 1440px = `desktop` in packages/tokens/breakpoints.json (--ds-breakpoint-desktop). */
-  @container (min-width: 1440px) {
+  /* 1200px = `desktop` in packages/tokens/breakpoints.json (--ds-breakpoint-desktop). */
+  @container (min-width: 1200px) {
     .inner {
-      gap: var(--ds-spacing-7xl);
-      padding-block: var(--ds-spacing-9xl);
-      padding-inline: var(--ds-spacing-7xl);
+      gap: var(--ds-spacing-8xl);
+      padding-block: var(--ds-spacing-10xl);
+      padding-inline: var(--ds-spacing-8xl);
     }
   }
 }

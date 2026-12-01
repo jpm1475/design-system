@@ -266,7 +266,8 @@
           "com.figma": {
             "variableId": "VariableID:158:873",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -277,7 +278,8 @@
           "com.figma": {
             "variableId": "VariableID:158:874",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -288,7 +290,8 @@
           "com.figma": {
             "variableId": "VariableID:158:875",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -299,7 +302,8 @@
           "com.figma": {
             "variableId": "VariableID:158:876",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -310,7 +314,8 @@
           "com.figma": {
             "variableId": "VariableID:158:877",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -321,7 +326,8 @@
           "com.figma": {
             "variableId": "VariableID:158:878",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -332,7 +338,8 @@
           "com.figma": {
             "variableId": "VariableID:158:879",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -343,7 +350,8 @@
           "com.figma": {
             "variableId": "VariableID:158:880",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -354,7 +362,8 @@
           "com.figma": {
             "variableId": "VariableID:158:881",
             "collection": "primitives",
-            "scopes": []
+            "scopes": [],
+            "hiddenFromPublishing": true
           }
         }
       },
@@ -365,120 +374,7 @@
           "com.figma": {
             "variableId": "VariableID:158:882",
             "collection": "primitives",
-            "scopes": []
-          }
-        }
-      }
-    },
-    "midnight": {
-      "100": {
-        "$type": "color",
-        "$value": "#f9fafb",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:22",
-            "collection": "primitives",
-            "scopes": [
-              "ALL_SCOPES"
-            ],
-            "hiddenFromPublishing": true
-          }
-        }
-      },
-      "200": {
-        "$type": "color",
-        "$value": "#f2f4f7",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:21",
-            "collection": "primitives",
             "scopes": [],
-            "hiddenFromPublishing": true
-          }
-        }
-      },
-      "300": {
-        "$type": "color",
-        "$value": "#eaecf0",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:20",
-            "collection": "primitives",
-            "scopes": [],
-            "hiddenFromPublishing": true
-          }
-        }
-      },
-      "400": {
-        "$type": "color",
-        "$value": "#9d9fa1",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:19",
-            "collection": "primitives",
-            "scopes": [],
-            "hiddenFromPublishing": true
-          }
-        }
-      },
-      "500": {
-        "$type": "color",
-        "$value": "#5f6980",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:18",
-            "collection": "primitives",
-            "scopes": [],
-            "hiddenFromPublishing": true
-          }
-        }
-      },
-      "600": {
-        "$type": "color",
-        "$value": "#475467",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:17",
-            "collection": "primitives",
-            "scopes": [],
-            "hiddenFromPublishing": true
-          }
-        }
-      },
-      "700": {
-        "$type": "color",
-        "$value": "#4b4b4b",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:16",
-            "collection": "primitives",
-            "scopes": [],
-            "hiddenFromPublishing": true
-          }
-        }
-      },
-      "800": {
-        "$type": "color",
-        "$value": "#383838",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:15",
-            "collection": "primitives",
-            "scopes": [],
-            "hiddenFromPublishing": true
-          }
-        }
-      },
-      "900": {
-        "$type": "color",
-        "$value": "#282828",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:26:14",
-            "collection": "primitives",
-            "scopes": [
-              "ALL_SCOPES"
-            ],
             "hiddenFromPublishing": true
           }
         }

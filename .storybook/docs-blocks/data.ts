@@ -1,7 +1,7 @@
 // Token index for the Foundations pages, read from the DTCG source (descriptions and aliases)
 // and the built tier map (every CSS variable, including composites). Values are read live
 // from tokens.css at render time, so the pages always match the build.
-import { tierMap } from '@jpm1475/ds-tokens';
+import { themes, tierMap } from '@jpm1475/ds-tokens';
 
 export type Collection = (typeof tierMap)[keyof typeof tierMap];
 
@@ -24,15 +24,25 @@ const sources = import.meta.glob<Node>('../../packages/tokens/src/**/*.json', {
 export const cssName = (path: string[]) =>
   ['--ds', ...path.map((s) => s.toLowerCase().replace(/\s+/g, '-'))].join('-');
 
+/** Theme modes of the `semantics` collection; the first is the default (also on :root). */
+export const themeModes = Object.keys(themes);
+const themeOf = (file: string) => file.match(/\/semantics\/([^/]+)\.json$/)?.[1];
+// Alias per theme mode, for tokens whose alias differs between modes.
+const themeAlias = new Map<string, Map<string, string>>();
+
 const info = new Map<string, Omit<TokenInfo, 'name' | 'collection'>>();
 // Source $value by dotted path, for raw values the build output no longer shows (Figma px).
 const sourceValue = new Map<string, unknown>();
-const walk = (node: Node, path: string[]) => {
+const walk = (node: Node, path: string[], theme?: string) => {
   if ('$value' in node) {
     if (!sourceValue.has(path.join('.'))) sourceValue.set(path.join('.'), node.$value);
     const name = cssName(path);
-    if (info.has(name)) return;
     const ref = typeof node.$value === 'string' && node.$value.match(/^\{([^}]+)\}$/)?.[1];
+    if (theme && ref) {
+      if (!themeAlias.has(theme)) themeAlias.set(theme, new Map());
+      themeAlias.get(theme)!.set(name, cssName(ref.split('.')));
+    }
+    if (info.has(name)) return;
     info.set(name, {
       alias: ref ? cssName(ref.split('.')) : undefined,
       description: node.$description,
@@ -40,11 +50,17 @@ const walk = (node: Node, path: string[]) => {
     return;
   }
   for (const [k, v] of Object.entries(node))
-    if (!k.startsWith('$') && v && typeof v === 'object') walk(v as Node, [...path, k]);
+    if (!k.startsWith('$') && v && typeof v === 'object') walk(v as Node, [...path, k], theme);
 };
-// Mode files repeat paths; sort so the smallest typography mode (mobile) is read first.
-for (const [file, json] of Object.entries(sources).sort(([a], [b]) => a.localeCompare(b)))
-  if (!file.includes('/docs/')) walk(json, []);
+// Mode files repeat paths and the first one read wins, so the default theme goes first.
+const themeRank = (file: string) => {
+  const i = themeModes.indexOf(themeOf(file) ?? '');
+  return i < 0 ? 0 : i;
+};
+for (const [file, json] of Object.entries(sources).sort(
+  ([a], [b]) => themeRank(a) - themeRank(b) || a.localeCompare(b),
+))
+  if (!file.includes('/docs/')) walk(json, [], themeOf(file));
 
 const elevationParts = (level: string) =>
   Object.keys(tierMap).filter((n) => new RegExp(`^--ds-elevations?-${level}-`).test(n));
@@ -82,6 +98,24 @@ export const live = (name: string) =>
   typeof document === 'undefined'
     ? ''
     : getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+/** CSS variable a token aliases in one theme mode. */
+export const aliasIn = (mode: string, name: string) => themeAlias.get(mode)?.get(name);
+
+const probes = new Map<string, HTMLElement>();
+/** Live value of a token inside `[data-theme="<mode>"]`, whatever theme the page is in. */
+export function liveIn(mode: string, name: string) {
+  if (typeof document === 'undefined') return '';
+  let probe = probes.get(mode);
+  if (!probe?.isConnected) {
+    probe = document.createElement('div');
+    probe.dataset.theme = mode;
+    probe.hidden = true;
+    document.body.appendChild(probe);
+    probes.set(mode, probe);
+  }
+  return getComputedStyle(probe).getPropertyValue(name).trim();
+}
 
 const modeSource = (mode: string) =>
   Object.entries(sources).find(([f]) => f.endsWith(`/typography-semantics/${mode}.json`))?.[1];

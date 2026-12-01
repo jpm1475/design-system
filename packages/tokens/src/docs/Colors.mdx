@@ -1,5 +1,9 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { FoundationContent, ColorSwatches, groupBy, varsWhere } from '../../../../.storybook/docs-blocks';
+import { FoundationContent, ColorRamps, ColorSets, ColorTable, groupBy, themeModes, varsWhere } from '../../../../.storybook/docs-blocks';
+
+export const semantic = groupBy(varsWhere('--ds-color-', 'semantics'), '--ds-color-');
+export const sets = ['feedback', 'button'];
+export const variants = (names, prefix) => [...groupBy(names, prefix)];
 
 <Meta title="Foundations/Colors" />
 
@@ -7,12 +11,31 @@ import { FoundationContent, ColorSwatches, groupBy, varsWhere } from '../../../.
 
 <FoundationContent page="colors" />
 
-Semantic colors from the `semantics` collection, grouped by role. Each swatch shows its value, the primitive it aliases, and its contrast against `text-primary` and `text-inverse`. Components and blocks use these only.
+## Semantic colors
 
-{[...groupBy(varsWhere('--ds-color-', 'semantics'), '--ds-color-')].map(([group, names]) => (
+Components and blocks use only these. Every token has a Light and a Dark value, shown side by side on that theme's page surface, with the primitive it points at. Set `data-theme="dark"` on any element to switch its contents, or use the **Theme** switch in the toolbar to preview stories.
+
+{[...semantic].filter(([group]) => !sets.includes(group)).map(([group, names]) => (
   <section key={group}>
-    <h2>{group}</h2>
-    <ColorSwatches names={names} />
+    <h3>{group[0].toUpperCase() + group.slice(1)}</h3>
+    <ColorTable names={names} modes={themeModes} />
+  </section>
+))}
+
+### Feedback
+
+Each status has a surface, a text and a border color that belong together. The number is the contrast of the text on its surface.
+
+<ColorSets names={semantic.get('feedback') ?? []} prefix="--ds-color-feedback-" modes={themeModes} sample="Message" />
+
+## Button colors
+
+One row per state, drawn with that state's surface, text and border tokens.
+
+{variants(semantic.get('button') ?? [], '--ds-color-button-').map(([variant, names]) => (
+  <section key={variant}>
+    <h3>{variant[0].toUpperCase() + variant.slice(1)}</h3>
+    <ColorSets names={names} prefix={`--ds-color-button-${variant}-`} modes={themeModes} sample="Button" pill />
   </section>
 ))}
 
@@ -20,9 +43,4 @@ Semantic colors from the `semantics` collection, grouped by role. Each swatch sh
 
 The raw palette the semantic colors point at. Not allowed in components or blocks.
 
-{[...groupBy(varsWhere('--ds-color-', 'primitives'), '--ds-color-')].map(([group, names]) => (
-  <section key={group}>
-    <h3>{group}</h3>
-    <ColorSwatches names={names} against={[]} />
-  </section>
-))}
+<ColorRamps names={varsWhere('--ds-color-', 'primitives')} />

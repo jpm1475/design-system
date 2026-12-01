@@ -1,5 +1,17 @@
 {
   "breakpoint": {
+    "0": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:511:2",
+          "collection": "primitives",
+          "scopes": [],
+          "hiddenFromPublishing": true
+        }
+      }
+    },
     "100": {
       "$type": "dimension",
       "$value": "440px",

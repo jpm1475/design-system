@@ -1,4 +1,4 @@
-<!-- Pulled from Figma web-ds, page "↳ Colors", on 2026-10-07. Refresh with /ds-pipeline:tokens. -->
+<!-- Pulled from Figma web-ds, page "↳ Colors", on 2026-12-01. Refresh with /ds-pipeline:tokens. -->
 
 Purpose-based color tokens that alias primitives. Each token is scoped to its intended property.
 
