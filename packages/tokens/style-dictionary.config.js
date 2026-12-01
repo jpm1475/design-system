@@ -106,16 +106,37 @@ for (const mode of typeModes) {
     throw new Error(`breakpoints.json has no width for mode "${mode}"`);
 }
 
-// icon-context holds one token per mode (icon.primary, icon.inverse, ...), so it is shared too.
-const SHARED = [
-  'primitives/*.json',
-  'typography-primitives/*.json',
-  'semantics/*.json',
-  'icon-context/*.json',
-];
+// semantics is one file (semantics.json) while Figma has a single mode. With theme modes it is
+// one file per mode (light.json, dark.json): the collection's default mode is the base on :root,
+// and every mode, the base included, also gets a [data-theme="<mode>"] block, so a theme can be
+// set on any element and switched back inside it.
+const semanticsModes = modeFiles('semantics');
+const defaultSemanticsMode = (() => {
+  if (semanticsModes.length === 1) return semanticsModes[0];
+  const sync = JSON.parse(readFileSync(join(root, 'figma-sync.json'), 'utf8'));
+  const col = sync.collections?.semantics;
+  const name = String(col?.modes?.[col?.defaultModeId] ?? '').toLowerCase();
+  if (!semanticsModes.includes(name))
+    throw new Error(
+      `semantics has mode files (${semanticsModes.join(', ')}) but figma-sync.json names no default mode among them`,
+    );
+  return name;
+})();
+const themeModes =
+  semanticsModes.length > 1
+    ? [defaultSemanticsMode, ...semanticsModes.filter((m) => m !== defaultSemanticsMode).sort()]
+    : [];
+const themeAttr = (mode) => mode.replace(/\s+/g, '-');
 
-async function tokensFor({ typeMode }) {
-  const source = [...SHARED, `typography-semantics/${typeMode}.json`].map((g) => join(src, g));
+// icon-context holds one token per mode (icon.primary, icon.inverse, ...), so it is shared too.
+async function tokensFor({ typeMode, themeMode = defaultSemanticsMode }) {
+  const source = [
+    'primitives/*.json',
+    'typography-primitives/*.json',
+    `semantics/${themeMode}.json`,
+    'icon-context/*.json',
+    `typography-semantics/${typeMode}.json`,
+  ].map((g) => join(src, g));
   const log = { verbosity: 'silent', warnings: 'error' };
   // First pass resolves the mode's font sizes for the letter-spacing transform.
   const sizes = await new StyleDictionary({
@@ -204,6 +225,9 @@ const elevations = [...levels].map(([level, layers]) => {
       .join(', ');
   return {
     name: `--${PREFIX}-elevation-${level}`,
+    parts: [...layers.values()].flatMap((parts) =>
+      Object.values(parts).map((t) => cssName(t.path)),
+    ),
     css: shadow((t) => `var(--${cssName(t.path)})`),
     resolved: shadow((t) => String(t.$value)),
   };
@@ -249,6 +273,43 @@ for (const mode of typeModes.slice(1)) {
   css.push(...changed.map((t) => decl(t, '    ')), '  }', '}');
 }
 
+// --- themes -------------------------------------------------------------------
+// Only tokens whose value differs in some mode are themed. A custom property resolves where it
+// is declared, so tokens that point at a themed token (icon contexts, elevation composites) are
+// declared again inside each block; otherwise they would keep the :root value.
+const themeTokens = {};
+if (themeModes.length) {
+  const semanticsOf = { [defaultSemanticsMode]: byCollection(all, 'semantics') };
+  for (const mode of themeModes.slice(1)) {
+    const d = await tokensFor({ typeMode: typeModes[0], themeMode: mode });
+    semanticsOf[mode] = byCollection(d.allTokens, 'semantics');
+  }
+  const baseValue = new Map(
+    semanticsOf[defaultSemanticsMode].map((t) => [cssName(t.path), cssValue(t)]),
+  );
+  const themed = new Set();
+  for (const mode of themeModes.slice(1))
+    for (const t of semanticsOf[mode])
+      if (baseValue.get(cssName(t.path)) !== cssValue(t)) themed.add(cssName(t.path));
+  const dependents = byCollection(all, 'icon-context').filter((t) => {
+    const ref = refPath(t.original.$value);
+    return ref && themed.has(cssName(ref));
+  });
+  const themedElevations = elevations.filter((e) => e.parts.some((p) => themed.has(p)));
+  for (const mode of themeModes) {
+    themeTokens[themeAttr(mode)] = semanticsOf[mode].filter((t) => themed.has(cssName(t.path)));
+    css.push(
+      '',
+      `/* semantics: ${mode} theme */`,
+      `[data-theme="${themeAttr(mode)}"] {`,
+      ...themeTokens[themeAttr(mode)].map((t) => decl(t, '  ')),
+      ...themedElevations.map((e) => `  ${e.name}: ${e.css};`),
+      ...dependents.map((t) => decl(t, '  ')),
+      '}',
+    );
+  }
+}
+
 // --- JSON and JS --------------------------------------------------------------
 const nested = (tokens) => {
   const out = {};
@@ -287,6 +348,9 @@ const toType = (v, indent = '') => {
   return `{\n${lines.join('\n')}\n${indent}}`;
 };
 
+// Themed semantic tokens per theme, resolved; empty while semantics has one mode.
+const themes = Object.fromEntries(Object.entries(themeTokens).map(([m, ts]) => [m, nested(ts)]));
+
 const exportsMap = {
   tokens: tokensJson,
   breakpoints,
@@ -294,6 +358,7 @@ const exportsMap = {
   iconContexts,
   elevation,
   tierMap,
+  themes,
 };
 const js = Object.entries(exportsMap).map(
   ([k, v]) => `export const ${k} = ${JSON.stringify(v, null, 2)};`,
@@ -309,5 +374,5 @@ writeFileSync(join(dist, 'index.js'), header + js.join('\n\n') + '\n');
 writeFileSync(join(dist, 'index.d.ts'), header + dts.join('\n\n') + '\n');
 
 console.log(
-  `tokens: ${all.length} base tokens, ${Object.keys(tierMap).length} CSS variables, modes ${typeModes.join('/')}`,
+  `tokens: ${all.length} base tokens, ${Object.keys(tierMap).length} CSS variables, modes ${typeModes.join('/')}${themeModes.length ? `, themes ${themeModes.join('/')}` : ''}`,
 );

@@ -14,7 +14,8 @@ const ALLOWED_REFS: Record<string, string[]> = {
   'typography-semantics': ['typography-primitives'],
   'icon-context': ['semantics', 'primitives'],
 };
-const MODE_FOLDERS = ['typography-semantics'];
+// semantics has one file per theme mode once Figma has more than one mode.
+const MODE_FOLDERS = ['typography-semantics', 'semantics'];
 
 function listJson(dir: string): string[] {
   return readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
