@@ -1,5 +1,5 @@
 ---
-'@jpm1475/ds-tokens': major
+'@jpm1475/ds-tokens': minor
 ---
 
 Pull the token cleanup from Figma. Breaking: tokens were removed and renamed, and some spacing names now hold a different value.

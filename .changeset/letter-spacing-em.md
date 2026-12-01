@@ -1,5 +1,5 @@
 ---
-"@jpm1475/ds-tokens": major
+"@jpm1475/ds-tokens": minor
 ---
 
 Pull the latest Figma variables and output letter spacing in em.
