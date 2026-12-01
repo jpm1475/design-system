@@ -7,7 +7,7 @@
     box-sizing: border-box;
     margin: 0;
     border: 0;
-    border-radius: var(--ds-radius-pill);
+    border-radius: var(--ds-radius-full);
     background-color: transparent;
     font-family: var(--ds-type-button-md-font-family);
     font-weight: var(--ds-type-button-md-font-weight);
@@ -287,19 +287,24 @@
     color: var(--ds-icon-brand);
   }
 
-  /* Focus ring: thick inset stroke in the variant's focus color, replacing any state stroke. */
+  /*
+   * Focus ring (Figma State=Focus): a thick stroke that replaces any state stroke. Primary and
+   * danger draw it outside the box, secondary and tertiary inside, as in Figma.
+   */
   .root[data-variant]:focus-visible:not(:disabled) {
-    outline: var(--ds-border-width-thick) solid var(--ds-color-button-primary-focus-focus);
-    outline-offset: calc(var(--ds-border-width-thick) * -1);
+    outline: var(--ds-border-width-thick) solid var(--ds-color-border-focus);
+    outline-offset: 0;
   }
   .root[data-variant='secondary']:focus-visible:not(:disabled) {
     outline-color: var(--ds-color-button-secondary-focus-border);
+    outline-offset: calc(var(--ds-border-width-thick) * -1);
   }
   .root[data-variant='danger']:focus-visible:not(:disabled) {
     outline-color: var(--ds-color-button-danger-focus-border);
   }
   .root[data-variant='tertiary']:focus-visible:not(:disabled) {
     outline-color: var(--ds-color-button-tertiary-focus-border);
+    outline-offset: calc(var(--ds-border-width-thick) * -1);
   }
 
   .root:disabled {
