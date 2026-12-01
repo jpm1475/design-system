@@ -1,4 +1,4 @@
-<!-- Pulled from Figma web-ds, page "↳ Icons", on 2026-10-07. Refresh with /ds-pipeline:tokens. -->
+<!-- Pulled from Figma web-ds, page "↳ Icons", on 2026-12-01. Refresh with /ds-pipeline:tokens. -->
 
 **Icon library:** Tabler Icons (1,424 icons, MIT license).
 
