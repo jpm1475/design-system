@@ -1,5 +1,7 @@
 # design-system
 
+[![Storybook](https://raw.githubusercontent.com/storybookjs/brand/main/badge/badge-storybook.svg)](https://main--6ac6a21f8ff94f74a26d67f5.chromatic.com)
+
 The jpm1475 design system: tokens synced with Figma, the THICCCBOI web font, React components and page blocks.
 
 | Package | Purpose |
