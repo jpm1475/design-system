@@ -1,0 +1,42 @@
+# @jpm1475/ds-tokens
+
+## 0.2.0
+
+### Minor Changes
+
+- d99066e: Pull the latest Figma variables and output letter spacing in em.
+
+  - Breaking renames: `--ds-elevations-l<n>-*` is now `--ds-elevation-l<n>-*` (the `--ds-elevation-l1` to `l3` composites keep their names), `--ds-breakpoints-*` is now `--ds-breakpoint-*`, and `--ds-letter-spacing-225` is now `--ds-letter-spacing-400`. Primitive groups are lowercased in Figma, so the nested keys in the JS `tokens` export are lowercase (`elevation.l1`, `font-size`).
+  - Removed: `--ds-letter-spacing-25` and `--ds-letter-spacing-125`.
+  - Added: `--ds-color-border-disabled`, `--ds-spacing-55xl`, `--ds-spacing-special`, `--ds-letter-spacing-300`, and the `input-label`, `input-text`, `input-helper-text` and `section` type roles.
+  - Changed: elevation L2 is now `0 8px 24px` at 10% black and L3 is `0 16px 40px` at 14% black; letter-spacing primitives are now whole px (1, 2, 3, 4).
+  - Each semantic type role's `--ds-type-*-letter-spacing` is now its Figma px divided by the role's font size in the same breakpoint (`section` is `0.25em`), so tracking scales with text size. Letter-spacing primitives output in px.
+
+- ec39dac: Pull the token cleanup from Figma. Breaking: tokens were removed and renamed, and some spacing names now hold a different value.
+
+  Removed:
+
+  - `--ds-color-midnight-100` to `-900`, `--ds-radius-1000`, `--ds-opacity-120`, `--ds-line-height-1`
+  - `--ds-color-action-primary-default|hover|pressed|disabled|inactive`, `--ds-color-action-secondary-default|hover`, `--ds-color-action-danger-default|hover`
+  - `--ds-radius-pill` (use `--ds-radius-full`) and `--ds-color-button-primary-focus-focus`
+
+  Renamed:
+
+  - `--ds-size-icon-xxxs|xxs|xxl|xxxl` are now `--ds-size-icon-3xs|2xs|2xl|3xl`
+  - `--ds-spacing-special` is now `--ds-spacing-accordion-icon-gap`
+  - `--ds-spacing-55xl` is now `--ds-spacing-6xl`, and the old `6xl` to `10xl` each moved up one name to `7xl` to `11xl`. The names `--ds-spacing-6xl` to `--ds-spacing-10xl` still exist but each now holds the next smaller value, so move every use up one step to keep the same size.
+
+  Changed values:
+
+  - `--ds-breakpoint-desktop` is 1200px (was 1440px), and the desktop typography media query starts there. `--ds-breakpoint-mobile` is 0 (was 440px).
+  - `--ds-radius-full` is 1000px (was 100px).
+  - `--ds-color-surface-overlay` is black at 60% opacity (was solid).
+
+  Added: `--ds-breakpoint-0`. Semantic tokens now carry their Figma descriptions.
+
+- ec39dac: Add Light and Dark theme modes to the semantic color tokens. `tokens.css` now ends with `[data-theme="light"]` and `[data-theme="dark"]` blocks; set `data-theme="dark"` on any element to render its contents on dark surfaces, and `data-theme="light"` to switch back inside it. The new `themes` export lists the themed values per mode. Values on `:root` are unchanged.
+- b8fb8ce: Icon contexts are now one variable per mode (`--ds-icon-primary`, `--ds-icon-inverse` and so on) instead of `[data-icon-context]` selectors. Elevation levels are composed into `--ds-elevation-l1` to `l3` box-shadows, elevation parts are in px, and z-index tokens are named `--ds-z-*`. New `elevation` export; `iconContexts` is now a flat map of context to color.
+
+### Patch Changes
+
+- 97a189e: `elevations/L1/y-offset` now references `Elevation/Y-Offset/25` instead of `Elevation/X-Offset/25` (pulled from Figma). Both are 1px, so the L1 shadow is unchanged.
