@@ -1,0 +1,74 @@
+@layer ds {
+  .root {
+    display: inline-flex;
+    flex-shrink: 0;
+    vertical-align: middle;
+  }
+
+  /* Number: the count sits beside the icon, centered on it. Dot: the dot sits on the top corner. */
+  .root[data-variant='number'] {
+    align-items: center;
+  }
+  .root[data-variant='dot'] {
+    align-items: flex-start;
+  }
+
+  /* Mobile size (Figma `Device` Mobile): 24px icon. Its color comes from the Icon `context` prop. */
+  .root > .icon {
+    inline-size: var(--ds-size-icon-lg);
+    block-size: var(--ds-size-icon-lg);
+  }
+
+  .count {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-inline-size: var(--ds-size-badge-count-sm);
+    block-size: var(--ds-size-badge-count-sm);
+    padding-inline: var(--ds-spacing-xs);
+    border-radius: var(--ds-radius-full);
+    font-family: var(--ds-type-badge-font-family);
+    font-size: var(--ds-type-badge-font-size);
+    font-weight: var(--ds-type-badge-font-weight);
+    line-height: var(--ds-type-badge-line-height);
+    letter-spacing: var(--ds-type-badge-letter-spacing);
+    text-align: center;
+  }
+  .root[data-tone='light'] > .count {
+    background: var(--ds-color-surface-inverse);
+    color: var(--ds-color-text-inverse);
+  }
+  .root[data-tone='dark'] > .count {
+    background: var(--ds-color-surface-default);
+    color: var(--ds-color-text-primary);
+  }
+
+  /* The dot overlaps the icon's corner and sticks out by spacing/2xs, as drawn in Figma. */
+  .dot {
+    flex-shrink: 0;
+    inline-size: var(--ds-size-badge-dot-sm);
+    block-size: var(--ds-size-badge-dot-sm);
+    margin-inline-start: calc(var(--ds-spacing-2xs) - var(--ds-size-badge-dot-sm));
+    border-radius: var(--ds-radius-full);
+    background: var(--ds-color-badge-dot);
+  }
+
+  /* Desktop size (Figma `Device` Desktop) from the tablet breakpoint up: 32px icon. */
+  @media (min-width: 834px) {
+    .root > .icon {
+      inline-size: var(--ds-size-icon-xl);
+      block-size: var(--ds-size-icon-xl);
+    }
+    .count {
+      min-inline-size: var(--ds-size-badge-count-md);
+      block-size: var(--ds-size-badge-count-md);
+    }
+    .dot {
+      inline-size: var(--ds-size-badge-dot-md);
+      block-size: var(--ds-size-badge-dot-md);
+      margin-inline-start: calc(var(--ds-spacing-2xs) - var(--ds-size-badge-dot-md));
+    }
+  }
+}
