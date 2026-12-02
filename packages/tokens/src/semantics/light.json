@@ -2461,6 +2461,78 @@
           }
         }
       }
+    },
+    "icon-box": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.500}",
+        "$description": "20px Icon Box width and height (XS).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:634:11625",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.600}",
+        "$description": "24px Icon Box width and height (SM).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:634:11626",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.750}",
+        "$description": "36px Icon Box width and height (MD).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:634:11630",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.850}",
+        "$description": "44px Icon Box width and height (LG).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:634:11627",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.1100}",
+        "$description": "64px Icon Box width and height (XL).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:634:11628",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
     }
   },
   "radius": {

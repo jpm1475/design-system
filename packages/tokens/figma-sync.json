@@ -1,7 +1,7 @@
 {
   "fileKey": "5ENR2HqVuz9Nlf9Q4NmehH",
-  "syncedAt": "2026-12-01T18:36:58.633Z",
-  "sourceHash": "8426a3dd6acba60be78f6ba438c28842f5d82eb1a1cdf8942fd4aa8bc15cf892",
+  "syncedAt": "2026-12-02T14:27:11.997Z",
+  "sourceHash": "b289498fc020fb5984425e7705b36d65e8f530ed093c11ece2a596e9f86952d6",
   "collections": {
     "primitives": {
       "id": "VariableCollectionId:1:2",
@@ -2112,6 +2112,13 @@
       "collection": "primitives",
       "values": {
         "1:0": 32
+      }
+    },
+    "VariableID:634:11629": {
+      "name": "sizing-scale/750",
+      "collection": "primitives",
+      "values": {
+        "1:0": 36
       }
     },
     "VariableID:86:80": {
@@ -5447,6 +5454,66 @@
         },
         "604:0": {
           "alias": "VariableID:86:18"
+        }
+      }
+    },
+    "VariableID:634:11625": {
+      "name": "size/icon-box/xs",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:86:77"
+        },
+        "604:0": {
+          "alias": "VariableID:86:77"
+        }
+      }
+    },
+    "VariableID:634:11626": {
+      "name": "size/icon-box/sm",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:86:78"
+        },
+        "604:0": {
+          "alias": "VariableID:86:78"
+        }
+      }
+    },
+    "VariableID:634:11630": {
+      "name": "size/icon-box/md",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:634:11629"
+        },
+        "604:0": {
+          "alias": "VariableID:634:11629"
+        }
+      }
+    },
+    "VariableID:634:11627": {
+      "name": "size/icon-box/lg",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:346:25470"
+        },
+        "604:0": {
+          "alias": "VariableID:346:25470"
+        }
+      }
+    },
+    "VariableID:634:11628": {
+      "name": "size/icon-box/xl",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:86:83"
+        },
+        "604:0": {
+          "alias": "VariableID:86:83"
         }
       }
     },
