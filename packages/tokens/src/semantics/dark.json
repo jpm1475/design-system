@@ -1632,6 +1632,23 @@
           }
         }
       }
+    },
+    "flag": {
+      "border": {
+        "$type": "color",
+        "$value": "{color.white.500}",
+        "$description": "Faint 1px inside border on flags so flags with white or dark edges keep their shape on matching backgrounds. Black at 10% in Light, white at 15% in Dark.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:672:268",
+            "collection": "semantics",
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "aliasOpacity": 15
+          }
+        }
+      }
     }
   },
   "spacing": {
