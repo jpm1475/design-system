@@ -7,6 +7,8 @@ export type { HeadingLevel, HeadingProps, HeadingVariant } from './Heading';
 export * from './Icon';
 export { IconBox } from './IconBox';
 export type { IconBoxProps, IconBoxShape, IconBoxSize } from './IconBox';
+export { Indicator } from './Indicator';
+export type { IndicatorProps, IndicatorStatus } from './Indicator';
 export { Text } from './Text';
 export type { TextElement, TextProps, TextTone, TextVariant } from './Text';
 export { VisuallyHidden } from './VisuallyHidden';
