@@ -2051,6 +2051,87 @@
           }
         }
       }
+    },
+    "badge": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{font-family.body}",
+        "$description": "Count badge text: font family.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:663:11628",
+            "collection": "typography-semantics",
+            "scopes": [
+              "TEXT_CONTENT",
+              "FONT_FAMILY"
+            ]
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font-weight.semi-bold}",
+        "$description": "Count badge text: font weight.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:663:11629",
+            "collection": "typography-semantics",
+            "scopes": [
+              "TEXT_CONTENT",
+              "FONT_STYLE"
+            ],
+            "figmaType": "STRING"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font-size.12}",
+        "$description": "Count badge text: font size.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:663:11630",
+            "collection": "typography-semantics",
+            "scopes": [
+              "TEXT_CONTENT",
+              "FONT_SIZE"
+            ]
+          }
+        }
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{line-height.16}",
+        "$description": "Count badge text: line height.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:663:11631",
+            "collection": "typography-semantics",
+            "scopes": [
+              "TEXT_CONTENT",
+              "LINE_HEIGHT"
+            ]
+          }
+        }
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{letter-spacing.0}",
+        "$description": "Count badge text: letter spacing.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:663:11632",
+            "collection": "typography-semantics",
+            "scopes": [
+              "TEXT_CONTENT",
+              "LETTER_SPACING"
+            ]
+          },
+          "ds": {
+            "unit": "em-from-px"
+          }
+        }
+      }
     }
   }
 }

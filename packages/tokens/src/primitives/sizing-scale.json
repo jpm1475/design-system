@@ -108,6 +108,18 @@
         }
       }
     },
+    "450": {
+      "$type": "dimension",
+      "$value": "1.125rem",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:663:11625",
+          "collection": "primitives",
+          "scopes": [],
+          "hiddenFromPublishing": true
+        }
+      }
+    },
     "500": {
       "$type": "dimension",
       "$value": "1.25rem",
