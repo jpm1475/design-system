@@ -71,8 +71,11 @@
     "limit": "3 kB"
   },
   {
-    "name": "Indicator (JS + CSS)",
-    "path": ["packages/components/dist/Indicator/*.js", "packages/components/dist/Indicator/*.css"],
+    "name": "StatusIndicator (JS + CSS)",
+    "path": [
+      "packages/components/dist/StatusIndicator/*.js",
+      "packages/components/dist/StatusIndicator/*.css"
+    ],
     "rolldown": false,
     "limit": "1 kB"
   }
