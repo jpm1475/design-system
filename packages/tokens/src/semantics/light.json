@@ -1649,6 +1649,72 @@
           }
         }
       }
+    },
+    "state": {
+      "hover": {
+        "$type": "color",
+        "$value": "{color.black.900}",
+        "$description": "Hover tint behind an icon-only control on its surface. Black at 5% in Light, white at 10% in Dark.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:677:2",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "aliasOpacity": 5
+          }
+        }
+      },
+      "pressed": {
+        "$type": "color",
+        "$value": "{color.black.900}",
+        "$description": "Pressed tint behind an icon-only control on its surface. Black at 10% in Light, white at 20% in Dark.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:677:3",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "aliasOpacity": 10
+          }
+        }
+      },
+      "hover-inverse": {
+        "$type": "color",
+        "$value": "{color.white.500}",
+        "$description": "Hover tint on inverse (dark in Light mode) surfaces. White at 10% in Light, black at 5% in Dark.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:677:4",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "aliasOpacity": 10
+          }
+        }
+      },
+      "pressed-inverse": {
+        "$type": "color",
+        "$value": "{color.white.500}",
+        "$description": "Pressed tint on inverse surfaces. White at 20% in Light, black at 10% in Dark.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:677:5",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ],
+            "aliasOpacity": 20
+          }
+        }
+      }
     }
   },
   "spacing": {

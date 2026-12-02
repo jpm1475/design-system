@@ -1,7 +1,7 @@
 {
   "fileKey": "5ENR2HqVuz9Nlf9Q4NmehH",
-  "syncedAt": "2026-12-02T19:43:23.376Z",
-  "sourceHash": "82487d6b4e3ffa1fce0084c0488e81ea314f5a715fe38f3f5aaef711b022619a",
+  "syncedAt": "2026-12-02T20:16:13.476Z",
+  "sourceHash": "82e3deab5449f96e0071b33c533a77ea078dc448f274c0d5f55fd9ac77906a3a",
   "collections": {
     "primitives": {
       "id": "VariableCollectionId:1:2",
@@ -5607,6 +5607,62 @@
         "604:0": {
           "alias": "VariableID:26:190",
           "opacity": 15
+        }
+      }
+    },
+    "VariableID:677:2": {
+      "name": "color/state/hover",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:158:882",
+          "opacity": 5
+        },
+        "604:0": {
+          "alias": "VariableID:26:190",
+          "opacity": 10
+        }
+      }
+    },
+    "VariableID:677:3": {
+      "name": "color/state/pressed",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:158:882",
+          "opacity": 10
+        },
+        "604:0": {
+          "alias": "VariableID:26:190",
+          "opacity": 20
+        }
+      }
+    },
+    "VariableID:677:4": {
+      "name": "color/state/hover-inverse",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:26:190",
+          "opacity": 10
+        },
+        "604:0": {
+          "alias": "VariableID:158:882",
+          "opacity": 5
+        }
+      }
+    },
+    "VariableID:677:5": {
+      "name": "color/state/pressed-inverse",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:26:190",
+          "opacity": 20
+        },
+        "604:0": {
+          "alias": "VariableID:158:882",
+          "opacity": 10
         }
       }
     },
