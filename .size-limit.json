@@ -57,10 +57,10 @@
     "limit": "1 kB"
   },
   {
-    "name": "IconCart (JS + CSS)",
+    "name": "IconCartBadge (JS + CSS)",
     "path": [
-      "packages/components/dist/IconCart/*.js",
-      "packages/components/dist/IconCart/*.css",
+      "packages/components/dist/IconCartBadge/*.js",
+      "packages/components/dist/IconCartBadge/*.css",
       "packages/components/dist/Icon/Icon.js",
       "packages/components/dist/Icon/Icon.module.js",
       "packages/components/dist/Icon/Icon.css",

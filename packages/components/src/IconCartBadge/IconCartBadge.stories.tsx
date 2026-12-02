@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { IconCart } from './IconCart';
+import { IconCartBadge } from './IconCartBadge';
 
 // Story-only layout. Dark tone is shown on the inverse surface it is made for.
 const row: CSSProperties = {
@@ -15,15 +15,15 @@ const surfaces: Record<'light' | 'dark', CSSProperties> = {
 };
 
 // Annotated (not `satisfies`) because the decorator's inferred type cannot be named in the build.
-const meta: Meta<typeof IconCart> = {
+const meta: Meta<typeof IconCartBadge> = {
   title: 'Components/Icon Cart',
-  component: IconCart,
+  component: IconCartBadge,
   parameters: {
     docs: {
       description: {
         component:
           'Cart icon with a badge: Number shows an item count, Dot shows that something is new. ' +
-          'Light for light surfaces, Dark for dark. ' +
+          'Light for the default surface, Dark for an inverse surface; the colors follow the theme. ' +
           'The count needs an accessible label that includes the number, for example: 3 items in cart. ' +
           'The icon and badge are smaller below the tablet breakpoint (834px).',
       },
@@ -36,11 +36,15 @@ const meta: Meta<typeof IconCart> = {
     label: { control: 'text' },
   },
   decorators: [
-    (Story, context) => (
-      <div style={surfaces[context.args.tone ?? 'light']}>
+    // Stories that draw their own surfaces opt out with `parameters.surface: false`.
+    (Story, context) =>
+      context.parameters.surface === false ? (
         <Story />
-      </div>
-    ),
+      ) : (
+        <div style={surfaces[context.args.tone ?? 'light']}>
+          <Story />
+        </div>
+      ),
   ],
 };
 
@@ -71,9 +75,9 @@ export const LargeCounts: Story = {
   parameters: { controls: { disable: true } },
   render: () => (
     <>
-      <IconCart count={2} label="2 items in cart" />
-      <IconCart count={12} label="12 items in cart" />
-      <IconCart count={128} label="128 items in cart" />
+      <IconCartBadge count={2} label="2 items in cart" />
+      <IconCartBadge count={12} label="12 items in cart" />
+      <IconCartBadge count={128} label="128 items in cart" />
     </>
   ),
 };
@@ -83,24 +87,35 @@ export const InsideALink: Story = {
   name: 'Inside a link',
   render: (args) => (
     <a href="#cart">
-      <IconCart {...args} />
+      <IconCartBadge {...args} />
     </a>
   ),
 };
 
+const allVariants = (
+  <div style={{ display: 'grid', gap: 'var(--ds-spacing-sm)', justifyItems: 'start' }}>
+    {(['light', 'dark'] as const).map((tone) => (
+      <div key={tone} style={surfaces[tone]}>
+        <IconCartBadge tone={tone} count={2} label="2 items in cart" />
+        <IconCartBadge tone={tone} count={12} label="12 items in cart" />
+        <IconCartBadge tone={tone} label="Cart, new items" />
+      </div>
+    ))}
+  </div>
+);
+
 export const AllVariants: Story = {
   name: 'All variants',
-  parameters: { controls: { disable: true } },
-  decorators: [],
-  render: () => (
-    <div style={{ display: 'grid', gap: 'var(--ds-spacing-sm)', justifyItems: 'start' }}>
-      {(['light', 'dark'] as const).map((tone) => (
-        <div key={tone} style={surfaces[tone]}>
-          <IconCart tone={tone} count={2} label="2 items in cart" />
-          <IconCart tone={tone} count={12} label="12 items in cart" />
-          <IconCart tone={tone} label="Cart, new items" />
-        </div>
-      ))}
-    </div>
-  ),
+  parameters: { controls: { disable: true }, surface: false },
+  render: () => allVariants,
+};
+
+/**
+ * The colors follow the theme. In the dark theme the default surface is dark,
+ * so `light` still means the default surface and `dark` the inverse one.
+ */
+export const DarkTheme: Story = {
+  name: 'Dark theme',
+  parameters: { controls: { disable: true }, surface: false },
+  render: () => <div data-theme="dark">{allVariants}</div>,
 };

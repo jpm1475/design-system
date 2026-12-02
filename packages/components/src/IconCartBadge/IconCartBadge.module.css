@@ -55,7 +55,11 @@
     background: var(--ds-color-badge-dot);
   }
 
-  /* Desktop size (Figma `Device` Desktop) from the tablet breakpoint up: 32px icon. */
+  /*
+   * Desktop size (Figma `Device` Desktop) from the tablet breakpoint up: 32px icon.
+   * 834px is `--ds-breakpoint-tablet`. Media queries cannot read custom properties,
+   * so the raw value is an allowed exception; keep it in step with the token.
+   */
   @media (min-width: 834px) {
     .root > .icon {
       inline-size: var(--ds-size-icon-xl);
