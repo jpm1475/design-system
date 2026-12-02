@@ -49,5 +49,11 @@
     ],
     "rolldown": false,
     "limit": "1.5 kB"
+  },
+  {
+    "name": "IconBox (JS + CSS)",
+    "path": ["packages/components/dist/IconBox/*.js", "packages/components/dist/IconBox/*.css"],
+    "rolldown": false,
+    "limit": "1 kB"
   }
 ]

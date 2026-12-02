@@ -1,0 +1,70 @@
+@layer ds {
+  .root {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: var(--ds-color-surface-subtle);
+    /* Figma icon-context mode Primary. An icon's own `context` prop still wins. */
+    color: var(--ds-icon-primary);
+    vertical-align: middle;
+  }
+
+  /* Sizes (Figma `Size`). The box sets the icon size: 12, 16, 20, 24 and 40px. */
+  .root[data-size='xs'] {
+    inline-size: var(--ds-size-icon-box-xs);
+    block-size: var(--ds-size-icon-box-xs);
+  }
+  .root[data-size='xs'] > svg {
+    inline-size: var(--ds-size-icon-xs);
+    block-size: var(--ds-size-icon-xs);
+  }
+
+  .root[data-size='sm'] {
+    inline-size: var(--ds-size-icon-box-sm);
+    block-size: var(--ds-size-icon-box-sm);
+  }
+  .root[data-size='sm'] > svg {
+    inline-size: var(--ds-size-icon-sm);
+    block-size: var(--ds-size-icon-sm);
+  }
+
+  .root[data-size='md'] {
+    inline-size: var(--ds-size-icon-box-md);
+    block-size: var(--ds-size-icon-box-md);
+  }
+  .root[data-size='md'] > svg {
+    inline-size: var(--ds-size-icon-md);
+    block-size: var(--ds-size-icon-md);
+  }
+
+  .root[data-size='lg'] {
+    inline-size: var(--ds-size-icon-box-lg);
+    block-size: var(--ds-size-icon-box-lg);
+  }
+  .root[data-size='lg'] > svg {
+    inline-size: var(--ds-size-icon-lg);
+    block-size: var(--ds-size-icon-lg);
+  }
+
+  .root[data-size='xl'] {
+    inline-size: var(--ds-size-icon-box-xl);
+    block-size: var(--ds-size-icon-box-xl);
+  }
+  .root[data-size='xl'] > svg {
+    inline-size: var(--ds-size-icon-2xl);
+    block-size: var(--ds-size-icon-2xl);
+  }
+
+  /* Shapes (Figma `Roundness`). */
+  .root[data-shape='sharp'] {
+    border-radius: var(--ds-radius-none);
+  }
+  .root[data-shape='rounded'] {
+    border-radius: var(--ds-radius-sm);
+  }
+  .root[data-shape='circle'] {
+    border-radius: var(--ds-radius-full);
+  }
+}
