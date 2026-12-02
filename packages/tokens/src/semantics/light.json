@@ -2533,6 +2533,20 @@
           }
         }
       }
+    },
+    "indicator": {
+      "$type": "dimension",
+      "$value": "{sizing-scale.250}",
+      "$description": "10px: diameter of the status Indicator dot (Active, Away, Busy, Offline), including its 2px ring.",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:650:11625",
+          "collection": "semantics",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
     }
   },
   "radius": {
