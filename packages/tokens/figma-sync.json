@@ -1,7 +1,7 @@
 {
   "fileKey": "5ENR2HqVuz9Nlf9Q4NmehH",
-  "syncedAt": "2026-12-02T17:42:16.041Z",
-  "sourceHash": "f7f3f8c6d6a079d5fb9ad01f33d4788cd8acb3fd3711da9e465b289ebfdf5e42",
+  "syncedAt": "2026-12-02T18:24:54.660Z",
+  "sourceHash": "e3bddac5f02e92d1d8ec6f509d2dd19d73b38f63cfd2dd9df556f712c87841bd",
   "collections": {
     "primitives": {
       "id": "VariableCollectionId:1:2",
@@ -2476,6 +2476,13 @@
       "collection": "primitives",
       "values": {
         "1:0": 0
+      }
+    },
+    "VariableID:663:11625": {
+      "name": "sizing-scale/450",
+      "collection": "primitives",
+      "values": {
+        "1:0": 18
       }
     },
     "VariableID:93:10": {
@@ -5565,6 +5572,30 @@
         }
       }
     },
+    "VariableID:663:11626": {
+      "name": "size/badge-count/md",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:86:77"
+        },
+        "604:0": {
+          "alias": "VariableID:86:77"
+        }
+      }
+    },
+    "VariableID:663:11627": {
+      "name": "size/badge-count/sm",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:663:11625"
+        },
+        "604:0": {
+          "alias": "VariableID:663:11625"
+        }
+      }
+    },
     "VariableID:110:874": {
       "name": "display1/font-family",
       "collection": "typography-semantics",
@@ -7577,6 +7608,81 @@
     },
     "VariableID:470:51124": {
       "name": "input-helper-text/letter-spacing",
+      "collection": "typography-semantics",
+      "values": {
+        "110:0": {
+          "alias": "VariableID:93:49"
+        },
+        "110:1": {
+          "alias": "VariableID:93:49"
+        },
+        "110:2": {
+          "alias": "VariableID:93:49"
+        }
+      }
+    },
+    "VariableID:663:11628": {
+      "name": "badge/font-family",
+      "collection": "typography-semantics",
+      "values": {
+        "110:0": {
+          "alias": "VariableID:93:12"
+        },
+        "110:1": {
+          "alias": "VariableID:93:12"
+        },
+        "110:2": {
+          "alias": "VariableID:93:12"
+        }
+      }
+    },
+    "VariableID:663:11629": {
+      "name": "badge/font-weight",
+      "collection": "typography-semantics",
+      "values": {
+        "110:0": {
+          "alias": "VariableID:93:18"
+        },
+        "110:1": {
+          "alias": "VariableID:93:18"
+        },
+        "110:2": {
+          "alias": "VariableID:93:18"
+        }
+      }
+    },
+    "VariableID:663:11630": {
+      "name": "badge/font-size",
+      "collection": "typography-semantics",
+      "values": {
+        "110:0": {
+          "alias": "VariableID:93:23"
+        },
+        "110:1": {
+          "alias": "VariableID:93:23"
+        },
+        "110:2": {
+          "alias": "VariableID:93:23"
+        }
+      }
+    },
+    "VariableID:663:11631": {
+      "name": "badge/line-height",
+      "collection": "typography-semantics",
+      "values": {
+        "110:0": {
+          "alias": "VariableID:93:37"
+        },
+        "110:1": {
+          "alias": "VariableID:93:37"
+        },
+        "110:2": {
+          "alias": "VariableID:93:37"
+        }
+      }
+    },
+    "VariableID:663:11632": {
+      "name": "badge/letter-spacing",
       "collection": "typography-semantics",
       "values": {
         "110:0": {

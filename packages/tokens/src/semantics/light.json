@@ -2594,6 +2594,36 @@
           }
         }
       }
+    },
+    "badge-count": {
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.500}",
+        "$description": "20px: height and minimum width of a count badge on an icon (desktop). Grows wider for 2 or more digits.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:663:11626",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.450}",
+        "$description": "18px: height and minimum width of a count badge on an icon (mobile). Grows wider for 2 or more digits.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:663:11627",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
     }
   },
   "radius": {
