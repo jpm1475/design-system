@@ -7,6 +7,8 @@ export type { HeadingLevel, HeadingProps, HeadingVariant } from './Heading';
 export * from './Icon';
 export { IconBox } from './IconBox';
 export type { IconBoxProps, IconBoxShape, IconBoxSize } from './IconBox';
+export { IconCartBadge } from './IconCartBadge';
+export type { IconCartBadgeProps, IconCartBadgeTone } from './IconCartBadge';
 export { Indicator } from './Indicator';
 export type { IndicatorProps, IndicatorStatus } from './Indicator';
 export { Text } from './Text';
