@@ -177,7 +177,7 @@
           "surface": {
             "$type": "color",
             "$value": "{color.black.600}",
-            "$description": "Primary Button background in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$description": "Primary Button background in the disabled state, called Inactive in Figma.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:311:22749",
@@ -192,7 +192,7 @@
           "text": {
             "$type": "color",
             "$value": "{color.black.400}",
-            "$description": "Primary Button label and icon color in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$description": "Primary Button label and icon color in the disabled state, called Inactive in Figma.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:311:22750",
@@ -393,7 +393,7 @@
           "surface": {
             "$type": "color",
             "$value": "{color.blue-black.500}",
-            "$description": "Secondary Button background in the disabled (&quot;Inactive&quot; in Figma) state. Transparent.",
+            "$description": "Secondary Button background in the disabled state, called Inactive in Figma. Transparent.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22781",
@@ -409,7 +409,7 @@
           "text": {
             "$type": "color",
             "$value": "{color.blue-black.400}",
-            "$description": "Secondary Button label and icon color in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$description": "Secondary Button label and icon color in the disabled state, called Inactive in Figma.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22782",
@@ -423,7 +423,7 @@
           "border": {
             "$type": "color",
             "$value": "{color.blue-black.400}",
-            "$description": "Secondary Button border in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$description": "Secondary Button border in the disabled state, called Inactive in Figma.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22783",
@@ -593,7 +593,7 @@
           "surface": {
             "$type": "color",
             "$value": "{color.black.600}",
-            "$description": "Danger Button background in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$description": "Danger Button background in the disabled state, called Inactive in Figma.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22821",
@@ -608,7 +608,7 @@
           "text": {
             "$type": "color",
             "$value": "{color.black.400}",
-            "$description": "Danger Button label and icon color in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$description": "Danger Button label and icon color in the disabled state, called Inactive in Figma.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22822",
@@ -811,7 +811,7 @@
           "surface": {
             "$type": "color",
             "$value": "{color.white.500}",
-            "$description": "Tertiary Button background in the disabled (&quot;Inactive&quot; in Figma) state. Transparent.",
+            "$description": "Tertiary Button background in the disabled state, called Inactive in Figma. Transparent.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:324:22942",
@@ -827,7 +827,7 @@
           "text": {
             "$type": "color",
             "$value": "{color.blue-black.400}",
-            "$description": "Tertiary Button label and icon color in the disabled (&quot;Inactive&quot; in Figma) state.",
+            "$description": "Tertiary Button label and icon color in the disabled state, called Inactive in Figma.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:324:22943",
@@ -1612,6 +1612,23 @@
                 "SHAPE_FILL"
               ]
             }
+          }
+        }
+      }
+    },
+    "badge": {
+      "dot": {
+        "$type": "color",
+        "$value": "{color.red.500}",
+        "$description": "Notification dot meaning something new (Icon Cart, Icon Indicator). Not a presence status; use color/indicator/* for that.",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:657:11627",
+            "collection": "semantics",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
           }
         }
       }
@@ -2545,6 +2562,36 @@
           "scopes": [
             "WIDTH_HEIGHT"
           ]
+        }
+      }
+    },
+    "badge-dot": {
+      "md": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.200}",
+        "$description": "8px: notification dot on an icon (desktop).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:657:11625",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{sizing-scale.150}",
+        "$description": "6px: notification dot on an icon (mobile).",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:657:11626",
+            "collection": "semantics",
+            "scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
         }
       }
     }

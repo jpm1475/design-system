@@ -1,7 +1,7 @@
 {
   "fileKey": "5ENR2HqVuz9Nlf9Q4NmehH",
-  "syncedAt": "2026-12-02T15:44:35.821Z",
-  "sourceHash": "359be6c3becb1d26c66ee44250c6e56a40ad07a13ca4932cf07ac7f47fbff2a4",
+  "syncedAt": "2026-12-02T17:42:16.041Z",
+  "sourceHash": "f7f3f8c6d6a079d5fb9ad01f33d4788cd8acb3fd3711da9e465b289ebfdf5e42",
   "collections": {
     "primitives": {
       "id": "VariableCollectionId:1:2",
@@ -5526,6 +5526,42 @@
         },
         "604:0": {
           "alias": "VariableID:86:74"
+        }
+      }
+    },
+    "VariableID:657:11625": {
+      "name": "size/badge-dot/md",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:86:73"
+        },
+        "604:0": {
+          "alias": "VariableID:86:73"
+        }
+      }
+    },
+    "VariableID:657:11626": {
+      "name": "size/badge-dot/sm",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:86:72"
+        },
+        "604:0": {
+          "alias": "VariableID:86:72"
+        }
+      }
+    },
+    "VariableID:657:11627": {
+      "name": "color/badge/dot",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:42:67"
+        },
+        "604:0": {
+          "alias": "VariableID:42:67"
         }
       }
     },
