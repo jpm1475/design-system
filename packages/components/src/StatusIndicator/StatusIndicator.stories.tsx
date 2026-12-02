@@ -1,11 +1,11 @@
 import type { CSSProperties } from 'react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { Indicator } from './Indicator';
-import type { IndicatorStatus } from './Indicator';
+import { StatusIndicator } from './StatusIndicator';
+import type { StatusIndicatorStatus } from './StatusIndicator';
 import { Text } from '../Text';
 
-const statuses: IndicatorStatus[] = ['active', 'away', 'busy', 'offline'];
-const names: Record<IndicatorStatus, string> = {
+const statuses: StatusIndicatorStatus[] = ['active', 'away', 'busy', 'offline'];
+const names: Record<StatusIndicatorStatus, string> = {
   active: 'Active',
   away: 'Away',
   busy: 'Busy',
@@ -27,9 +27,9 @@ const pair: CSSProperties = {
 };
 
 // Annotated (not `satisfies`) because the decorator's inferred type cannot be named in the build.
-const meta: Meta<typeof Indicator> = {
-  title: 'Components/Indicator',
-  component: Indicator,
+const meta: Meta<typeof StatusIndicator> = {
+  title: 'Components/Status Indicator',
+  component: StatusIndicator,
   parameters: {
     docs: {
       description: {
@@ -68,7 +68,7 @@ export const WithVisibleText: Story = {
   args: { status: 'away', label: undefined },
   render: (args) => (
     <span style={pair}>
-      <Indicator {...args} />
+      <StatusIndicator {...args} />
       <Text as="span" variant="body6">
         Away
       </Text>
@@ -83,7 +83,7 @@ export const AllVariants: Story = {
     <>
       {statuses.map((status) => (
         <span key={status} style={pair}>
-          <Indicator status={status} />
+          <StatusIndicator status={status} />
           <Text as="span" variant="body6">
             {names[status]}
           </Text>
