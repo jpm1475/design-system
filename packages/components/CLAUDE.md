@@ -44,3 +44,9 @@ Patterns live in `src/patterns/<Name>/` with the same anatomy and rules, built o
 
 ## Stories
 Title `Components/<Name>` (or `Patterns/<Name>` for patterns). One story per variant and size, a states story using the pseudo-states addon for hover, active and focus-visible, and an "All variants" story. Use args so controls work. The docs intro comes from the Figma component set description.
+
+## Icons
+- One component per icon (`IconArrowRight`), generated from `src/Icon/svg/<name>.svg` into `src/Icon/icons/`. Never edit the generated files.
+- The SVG sources are the Figma `Icon/<name>` components on the Icons page. To add or change an icon: change it in Figma, export it, then run `pnpm --filter @jpm1475/ds-components icons:generate` (add `-- --from <folder>` to import raw Figma exports).
+- Artwork is single color, drawn in `currentColor` on a 24 by 24 grid, with no masks, clips or gradients. The generator stops on anything else.
+- Removing or renaming an icon is a breaking change.

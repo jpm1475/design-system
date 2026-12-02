@@ -1,0 +1,52 @@
+@layer ds {
+  /* Default size is `lg`. It sits on the bare root so a parent (Button's icon slot) can size the icon
+     when no `size` prop is given. Stroke width is part of the artwork and scales with the size. */
+  .root {
+    display: inline-block;
+    flex-shrink: 0;
+    inline-size: var(--ds-size-icon-lg);
+    block-size: var(--ds-size-icon-lg);
+    vertical-align: middle;
+  }
+
+  .root[data-size='xs'] {
+    inline-size: var(--ds-size-icon-xs);
+    block-size: var(--ds-size-icon-xs);
+  }
+  .root[data-size='sm'] {
+    inline-size: var(--ds-size-icon-sm);
+    block-size: var(--ds-size-icon-sm);
+  }
+  .root[data-size='md'] {
+    inline-size: var(--ds-size-icon-md);
+    block-size: var(--ds-size-icon-md);
+  }
+  .root[data-size='lg'] {
+    inline-size: var(--ds-size-icon-lg);
+    block-size: var(--ds-size-icon-lg);
+  }
+  .root[data-size='xl'] {
+    inline-size: var(--ds-size-icon-xl);
+    block-size: var(--ds-size-icon-xl);
+  }
+
+  /* Figma `icon-context` modes. Without a context the icon uses the surrounding text color. */
+  .root[data-context='primary'] {
+    color: var(--ds-icon-primary);
+  }
+  .root[data-context='inverse'] {
+    color: var(--ds-icon-inverse);
+  }
+  .root[data-context='secondary'] {
+    color: var(--ds-icon-secondary);
+  }
+  .root[data-context='brand'] {
+    color: var(--ds-icon-brand);
+  }
+  .root[data-context='disabled'] {
+    color: var(--ds-icon-disabled);
+  }
+  .root[data-context='error'] {
+    color: var(--ds-icon-error);
+  }
+}

@@ -37,5 +37,17 @@
     ],
     "rolldown": false,
     "limit": "3 kB"
+  },
+  {
+    "name": "Icon (base, one icon, JS + CSS)",
+    "path": [
+      "packages/components/dist/Icon/Icon.js",
+      "packages/components/dist/Icon/Icon.module.js",
+      "packages/components/dist/Icon/Icon.css",
+      "packages/components/dist/Icon/createIcon.js",
+      "packages/components/dist/Icon/icons/IconArrowRight.js"
+    ],
+    "rolldown": false,
+    "limit": "1.5 kB"
   }
 ]
