@@ -1,0 +1,27 @@
+@layer ds {
+  /* Figma draws the ring outside the 10px dot, so it is an outline: it does not take up layout space. */
+  .root {
+    display: inline-block;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    inline-size: var(--ds-size-indicator);
+    block-size: var(--ds-size-indicator);
+    border-radius: var(--ds-radius-full);
+    outline: var(--ds-border-width-default) solid var(--ds-color-border-inverse);
+    vertical-align: middle;
+  }
+
+  /* Status (Figma `Status`). */
+  .root[data-status='active'] {
+    background: var(--ds-color-indicator-active-surface);
+  }
+  .root[data-status='away'] {
+    background: var(--ds-color-indicator-away-surface);
+  }
+  .root[data-status='busy'] {
+    background: var(--ds-color-indicator-busy-surface);
+  }
+  .root[data-status='offline'] {
+    background: var(--ds-color-indicator-offline-surface);
+  }
+}

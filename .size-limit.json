@@ -55,5 +55,11 @@
     "path": ["packages/components/dist/IconBox/*.js", "packages/components/dist/IconBox/*.css"],
     "rolldown": false,
     "limit": "1 kB"
+  },
+  {
+    "name": "Indicator (JS + CSS)",
+    "path": ["packages/components/dist/Indicator/*.js", "packages/components/dist/Indicator/*.css"],
+    "rolldown": false,
+    "limit": "1 kB"
   }
 ]
