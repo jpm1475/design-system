@@ -2,13 +2,10 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Button } from '../Button';
 import type { ButtonSize, ButtonVariant } from '../Button';
 import { ButtonLink } from './ButtonLink';
+import { IconArrowRight } from '../Icon';
 
-// The arrow used by the Figma Button's Icon Before / Icon After slots, drawn in currentColor.
-const Arrow = () => (
-  <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
-    <path d="M16.63 7.29a1 1 0 0 1 1.41 0l8 8a1 1 0 0 1 0 1.42l-8 8a1 1 0 0 1-1.41-1.42L22.92 17H6.67a1 1 0 1 1 0-2h16.25l-6.3-6.29a1 1 0 0 1 0-1.42Z" />
-  </svg>
-);
+// The arrow used by the Figma component's Icon Before / Icon After slots.
+const Arrow = IconArrowRight;
 
 const variants: ButtonVariant[] = ['primary', 'secondary', 'danger', 'tertiary'];
 const sizes: ButtonSize[] = ['xl', 'lg', 'md', 'sm', 'xs'];
