@@ -1,7 +1,7 @@
 {
   "fileKey": "5ENR2HqVuz9Nlf9Q4NmehH",
-  "syncedAt": "2026-12-02T18:24:54.660Z",
-  "sourceHash": "e3bddac5f02e92d1d8ec6f509d2dd19d73b38f63cfd2dd9df556f712c87841bd",
+  "syncedAt": "2026-12-02T19:43:23.376Z",
+  "sourceHash": "82487d6b4e3ffa1fce0084c0488e81ea314f5a715fe38f3f5aaef711b022619a",
   "collections": {
     "primitives": {
       "id": "VariableCollectionId:1:2",
@@ -5593,6 +5593,20 @@
         },
         "604:0": {
           "alias": "VariableID:663:11625"
+        }
+      }
+    },
+    "VariableID:672:268": {
+      "name": "color/flag/border",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:158:882",
+          "opacity": 10
+        },
+        "604:0": {
+          "alias": "VariableID:26:190",
+          "opacity": 15
         }
       }
     },
