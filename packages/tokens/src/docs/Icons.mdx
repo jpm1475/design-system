@@ -1,4 +1,5 @@
-import { Meta } from '@storybook/addon-docs/blocks';
+import { Canvas, Meta } from '@storybook/addon-docs/blocks';
+import * as IconStories from '../../../components/src/Icon/Icon.stories';
 import { FoundationContent, IconContexts, themeModes, varsWhere } from '../../../../.storybook/docs-blocks';
 
 <Meta title="Foundations/Icons" />
@@ -7,7 +8,11 @@ import { FoundationContent, IconContexts, themeModes, varsWhere } from '../../..
 
 <FoundationContent page="icons" />
 
-The icon gallery arrives with the Icon component in the components stage (`/ds-pipeline:component Icon`).
+## Icon set
+
+Every icon is its own component in `@jpm1475/ds-components`, named as shown under each one. See Components/Icon for sizes, contexts and accessibility.
+
+<Canvas of={IconStories.Gallery} sourceState="none" />
 
 ## Icon colors
 

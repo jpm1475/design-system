@@ -4,6 +4,7 @@ export { ButtonLink } from './ButtonLink';
 export type { ButtonLinkProps } from './ButtonLink';
 export { Heading } from './Heading';
 export type { HeadingLevel, HeadingProps, HeadingVariant } from './Heading';
+export * from './Icon';
 export { Text } from './Text';
 export type { TextElement, TextProps, TextTone, TextVariant } from './Text';
 export { VisuallyHidden } from './VisuallyHidden';
