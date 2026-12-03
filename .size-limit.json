@@ -51,6 +51,12 @@
     "limit": "1.5 kB"
   },
   {
+    "name": "IconBadge (JS + CSS)",
+    "path": ["packages/components/dist/IconBadge/*.js", "packages/components/dist/IconBadge/*.css"],
+    "rolldown": false,
+    "limit": "1.5 kB"
+  },
+  {
     "name": "IconBox (JS + CSS)",
     "path": ["packages/components/dist/IconBox/*.js", "packages/components/dist/IconBox/*.css"],
     "rolldown": false,
