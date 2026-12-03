@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+<path fill="#fff" d="M0 0h32v24H0z"/>
+<path fill="#0038a8" d="M13.3 2.67H32v2.67H13.3zm0 5.33H32v2.67H13.3zM0 13.34h32V16H0zm0 5.33h32v2.67H0z"/>
+<path fill="#fcd116" stroke="#000" stroke-linecap="square" stroke-miterlimit="20" stroke-width=".088" d="m6.37 7.97.44.66c-1.82 1.32-.72 2.08-2 2.49.8-.76-.12-.83.55-2.46"/>
+<path stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M6.05 8.16c-1 1.64-.35 2.55-1.23 2.98"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M6.67 6.66h.88l-.88 4.84-.88-4.84h.88v4.84Z"/>
+<path fill="#fcd116" stroke="#000" stroke-linecap="square" stroke-miterlimit="20" stroke-width=".088" d="m5.54 7.38-.16.78c-2.22-.35-1.98.96-3.17.35 1.1.02.5-.68 2.12-1.36"/>
+<path stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M5.17 7.29c-1.86.45-2.05 1.55-2.97 1.23"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="m6.67 6.66.62.63-4.05 2.8 2.8-4.05.63.62-3.43 3.43Z"/>
+<path fill="#fcd116" stroke="#000" stroke-linecap="square" stroke-miterlimit="20" stroke-width=".088" d="m5.36 6.37-.66.44c-1.32-1.82-2.08-.72-2.5-1.99.77.79.84-.14 2.47.54"/>
+<path stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M5.17 6.05c-1.64-1-2.55-.35-2.98-1.23"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M6.67 6.66v.88l-4.84-.88 4.84-.88v.88H1.83Z"/>
+<path fill="#fcd116" stroke="#000" stroke-linecap="square" stroke-miterlimit="20" stroke-width=".088" d="m5.95 5.53-.78-.15c.35-2.22-.96-1.98-.35-3.17-.02 1.09.68.49 1.36 2.12"/>
+<path stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M6.04 5.17C5.6 3.3 4.5 3.12 4.81 2.2"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="m6.67 6.66-.63.63-2.8-4.05 4.05 2.8-.62.62-3.43-3.42Z"/>
+<path fill="#fcd116" stroke="#000" stroke-linecap="square" stroke-miterlimit="20" stroke-width=".088" d="m6.96 5.36-.44-.66c1.82-1.32.72-2.08 2-2.49-.8.76.13.83-.55 2.46"/>
+<path stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M7.28 5.17c1-1.64.35-2.55 1.23-2.98"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M6.67 6.67h-.88l.88-4.84.88 4.84h-.88V1.83Z"/>
+<path fill="#fcd116" stroke="#000" stroke-linecap="square" stroke-miterlimit="20" stroke-width=".088" d="m7.8 5.95.15-.78c2.22.35 1.98-.96 3.18-.35-1.1-.02-.5.68-2.13 1.36"/>
+<path stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M8.16 6.04c1.87-.45 2.05-1.55 2.97-1.23"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="m6.67 6.66-.63-.62 4.05-2.8-2.8 4.05-.62-.63 3.42-3.42Z"/>
+<path fill="#fcd116" stroke="#000" stroke-linecap="square" stroke-miterlimit="20" stroke-width=".088" d="m7.97 6.96.66-.44c1.32 1.82 2.08.72 2.5 1.99-.77-.79-.84.13-2.47-.54"/>
+<path stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M8.16 7.28c1.64 1 2.55.35 2.98 1.23"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M6.67 6.66v-.88l4.84.88-4.84.88v-.88h4.84Z"/>
+<path fill="#fcd116" stroke="#000" stroke-linecap="square" stroke-miterlimit="20" stroke-width=".088" d="m7.38 7.8.78.15c-.35 2.22.96 1.98.35 3.17.02-1.09-.68-.49-1.36-2.12"/>
+<path stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M7.29 8.16c.45 1.87 1.55 2.05 1.23 2.97"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="m6.67 6.66.62-.62 2.8 4.05-4.05-2.8.63-.63 3.42 3.43Z"/>
+<path fill="#fcd116" stroke="#000" stroke-miterlimit="20" stroke-width=".088" d="M6.67 8.28c.89 0 1.6-.72 1.6-1.62 0-.89-.71-1.61-1.6-1.61s-1.62.72-1.62 1.61.72 1.62 1.62 1.62Z"/>
+<path fill="#000" d="M7.85 6.02c-.1.12-.16-.09-.52-.09-.37 0-.43.22-.49.18s.3-.31.43-.33c.11-.01.45.11.58.24m-.42.13c.1.09.01.28-.09.28s-.3-.18-.2-.29"/>
+<path fill="#000" d="M6.94 6.28c.02-.17.17-.2.4-.2s.34.17.42.22c-.1 0-.18-.15-.42-.15s-.23 0-.4.15m.05.03c.06-.09.13.09.3.09q.2 0 .34-.12c.1-.07-.14.17-.3.17-.17 0-.39-.08-.34-.14"/>
+<path fill="#000" d="M7.49 6.42c.19-.11.07-.25 0-.28.03.03.14.17 0 .28m-.83.88c.1 0 .12-.03.24-.03s.4.16.56.1c-.34.13-.2.04-.8.04H6.6m.93.09c-.06-.1-.05-.07-.17-.23.12.08.15.13.17.23m-.85.15c.36 0 .3-.08.79-.28-.35.04-.43.16-.8.16H6.6m.08-.43c.1 0 .13-.07.24-.07.12 0 .28.05.36.1.01.02-.05-.11-.16-.13-.12-.01-.08-.2-.21-.23 0 .06.04.04.06.13 0 .07-.13.07-.16 0 .03.12-.06.12-.13.12m-1.2-1c.1.12.16-.09.52-.09.37 0 .43.22.49.18s-.3-.31-.43-.33c-.11-.01-.45.11-.58.24m.42.13c-.1.09-.01.28.09.28s.3-.18.2-.29"/>
+<path fill="#000" d="M6.39 6.28c-.02-.17-.17-.2-.4-.2s-.34.17-.42.22c.1 0 .19-.15.42-.15s.23 0 .4.15m-.05.03c-.06-.09-.13.09-.3.09q-.2 0-.34-.12c-.1-.07.14.17.3.17.17 0 .39-.08.34-.14"/>
+<path fill="#000" d="M5.84 6.42c-.19-.11-.07-.25 0-.28-.03.03-.14.17 0 .28m.83.88c-.1 0-.12-.03-.24-.03s-.4.16-.56.1c.34.13.2.04.8.04h.07m-.93.09c.06-.1.05-.07.17-.23q-.16.1-.17.23m.86.15c-.37 0-.31-.08-.8-.28.35.04.43.16.8.16h.07m-.08-.43c-.1 0-.13-.07-.24-.07-.12 0-.28.05-.36.1-.01.02.05-.11.17-.13.11-.01.07-.2.2-.23 0 .06-.04.04-.06.13 0 .07.13.07.16 0-.03.12.06.12.13.12m.01.76c-.08 0-.27.04 0 .04.26 0 .07-.04 0-.04"/>
+</svg>

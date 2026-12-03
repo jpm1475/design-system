@@ -15,6 +15,30 @@
     "limit": "3 kB"
   },
   {
+    "name": "Flag, one flag (FlagUs, JS + CSS)",
+    "path": [
+      "packages/components/dist/Flag/Flag.js",
+      "packages/components/dist/Flag/Flag.module.js",
+      "packages/components/dist/Flag/Flag.css",
+      "packages/components/dist/Flag/createFlag.js",
+      "packages/components/dist/Flag/flags/FlagUs.js"
+    ],
+    "rolldown": false,
+    "limit": "2.5 kB"
+  },
+  {
+    "name": "Flag, largest single flag (FlagRs, JS + CSS)",
+    "path": [
+      "packages/components/dist/Flag/Flag.js",
+      "packages/components/dist/Flag/Flag.module.js",
+      "packages/components/dist/Flag/Flag.css",
+      "packages/components/dist/Flag/createFlag.js",
+      "packages/components/dist/Flag/flags/FlagRs.js"
+    ],
+    "rolldown": false,
+    "limit": "50 kB"
+  },
+  {
     "name": "Heading (JS + CSS)",
     "path": ["packages/components/dist/Heading/*.js", "packages/components/dist/Heading/*.css"],
     "rolldown": false,

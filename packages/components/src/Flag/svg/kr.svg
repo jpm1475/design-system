@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+<mask id="flag-kr-a" width="34" height="25" x="-1" y="0" maskUnits="userSpaceOnUse">
+<path fill="#fff" d="M0 0h32v24H0z"/>
+</mask>
+<g mask="url(#flag-kr-a)">
+<path fill="#fff" fill-rule="evenodd" d="M0 0h32v24H0z" clip-rule="evenodd"/>
+<path fill="#000001" fill-rule="evenodd" d="M3.5 7.29 6.85 2.3l.83.55-3.33 5zm1.25.83 3.33-4.99.83.56L5.6 8.68zM6 8.96l3.33-5 .83.56-3.33 4.99zM21.8 19.5l3.34-4.99.83.55-3.33 4.99zm1.26.83 3.33-4.99.83.55-3.33 4.99zm1.25.83 3.32-4.99.84.55-3.33 5z" clip-rule="evenodd"/>
+<path fill="#000" fill-rule="evenodd" d="m23.06 16.72 4.16 2.78Z" clip-rule="evenodd"/>
+<path stroke="#fff" stroke-width=".5" d="m23.06 16.72 4.16 2.78"/>
+<path fill="#cd2e3a" fill-rule="evenodd" d="M11 8.68c.88-1.33 2.25-2.24 3.81-2.56s3.18.01 4.5.9c1.33.88 2.25 2.25 2.56 3.81s0 3.18-.9 4.51z" clip-rule="evenodd"/>
+<path fill="#0047a0" fill-rule="evenodd" d="M11 8.68c-.89 1.32-1.21 2.94-.9 4.5s1.23 2.94 2.56 3.82c1.32.88 2.94 1.2 4.5.89s2.93-1.23 3.82-2.55c.44-.67.6-1.48.44-2.26s-.61-1.46-1.27-1.9c-.67-.45-1.48-.61-2.26-.45s-1.46.62-1.9 1.28z" clip-rule="evenodd"/>
+<path fill="#cd2e3a" d="M15.99 12.01c.92-1.38.54-3.24-.84-4.16s-3.24-.55-4.16.83-.54 3.24.83 4.16 3.25.55 4.17-.83"/>
+<path fill="#000001" fill-rule="evenodd" d="m6.85 21.72-3.33-4.99.83-.56 3.33 4.99zm1.25-.83-3.33-5 .83-.55 3.33 4.99zm1.25-.84-3.33-4.99.83-.55 3.33 4.99zm15.8-10.54-3.33-4.99.84-.55 3.32 4.99zm1.25-.83-3.33-4.99.83-.56 3.33 4.99zm1.25-.83-3.33-4.99.83-.56 3.33 4.99z" clip-rule="evenodd"/>
+<path fill="#000" fill-rule="evenodd" d="m6.23 18.53 1.24-.83ZM23.07 7.29l1.46-.97Zm2.7-1.8 1.25-.83Z" clip-rule="evenodd"/>
+<path stroke="#fff" stroke-width=".5" d="m6.23 18.53 1.24-.83m15.6-10.41 1.46-.97m1.25-.83 1.24-.83"/>
+</g>
+</svg>

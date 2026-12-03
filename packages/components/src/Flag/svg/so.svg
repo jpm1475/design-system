@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+<mask id="flag-so-a" width="32" height="24" x="0" y="0" maskUnits="userSpaceOnUse">
+<path fill="#fff" d="M0 0h32v24H0z"/>
+</mask>
+<g fill-rule="evenodd" clip-rule="evenodd" mask="url(#flag-so-a)">
+<path fill="#40a6ff" d="M-2 0h36v24H-2z"/>
+<path fill="#fff" d="m19.77 17.87-3.86-2.51-3.85 2.53 1.43-4.11-3.85-2.54 4.77-.04 1.47-4.1 1.5 4.09 4.76.01-3.82 2.56z"/>
+</g>
+</svg>

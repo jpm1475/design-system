@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+<mask id="flag-tz-a" width="32" height="24" x="0" y="0" maskUnits="userSpaceOnUse">
+<path fill="#fff" d="M0 0h32v24H0z"/>
+</mask>
+<g fill-rule="evenodd" clip-rule="evenodd" mask="url(#flag-tz-a)">
+<path fill="#09f" d="M-2 0h36v24H-2z"/>
+<path fill="#090" d="M-2 0h36L-2 24z"/>
+<path fill="#000001" d="M-2 24h8L34 5V0h-8L-2 19z"/>
+<path fill="#ff0" d="M-2 18.3 25.44 0h2.7L-2 20.1zM3.86 24 34 3.9v1.8L6.56 24z"/>
+</g>
+</svg>
