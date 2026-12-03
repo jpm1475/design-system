@@ -1,5 +1,9 @@
 name: Chromatic
-on: push
+# Runs on every push. Run it by hand (Actions tab, or `gh workflow run Chromatic`) to force a full
+# rebuild with TurboSnap off, for example when a push only deletes stories and the build is skipped.
+on:
+  push:
+  workflow_dispatch:
 jobs:
   chromatic:
     runs-on: ubuntu-latest
@@ -17,7 +21,7 @@ jobs:
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
           buildScriptName: build-storybook
-          onlyChanged: true
+          onlyChanged: ${{ github.event_name != 'workflow_dispatch' }}
           externals: |
             packages/tokens/src/**
             packages/fonts/**
