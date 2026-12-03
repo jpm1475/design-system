@@ -9,8 +9,6 @@ export { IconBadge } from './IconBadge';
 export type { IconBadgeBadge, IconBadgeProps, IconBadgeTone } from './IconBadge';
 export { IconBox } from './IconBox';
 export type { IconBoxProps, IconBoxShape, IconBoxSize } from './IconBox';
-export { IconCartBadge } from './IconCartBadge';
-export type { IconCartBadgeProps, IconCartBadgeTone } from './IconCartBadge';
 export { SocialIcon } from './SocialIcon';
 export type {
   SocialIconNetwork,
