@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+<mask id="flag-fo-a" width="32" height="24" x="0" y="0" maskUnits="userSpaceOnUse">
+<path fill="#fff" d="M0 0h32v24H0z"/>
+</mask>
+<g fill-rule="evenodd" clip-rule="evenodd" mask="url(#flag-fo-a)">
+<path fill="#fff" d="M0 0h33.2v24H0z"/>
+<path fill="#003897" d="M.1 9.34h9.3V0h5.3v9.34h18.59v5.32H14.7V24H9.4v-9.34H.1z"/>
+<path fill="#d72828" d="M.1 10.67h10.62V0h2.65v10.67H33.3v2.67H13.38V24h-2.66V13.34H.1z"/>
+</g>
+</svg>

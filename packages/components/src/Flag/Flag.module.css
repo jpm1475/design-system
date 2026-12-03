@@ -1,0 +1,29 @@
+@layer ds {
+  /* Figma binds the width to `size/icon/*`; the height follows the artwork's 4:3 shape. The ratio is
+     not a token: it is the fixed shape of the 32 by 24 artwork grid.
+
+     The border is Figma's 1px inside stroke (`border-width/thin`, `color/flag/border`). It is an
+     outline pulled inside the edge because an inset box-shadow on an <svg> paints under the artwork
+     and would be hidden; an outline paints on top. The negative offset is the border width itself. */
+  .root {
+    display: inline-block;
+    flex-shrink: 0;
+    inline-size: var(--ds-size-icon-xl);
+    block-size: auto;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--ds-radius-none);
+    outline: var(--ds-border-width-thin) solid var(--ds-color-flag-border);
+    outline-offset: calc(-1 * var(--ds-border-width-thin));
+    vertical-align: middle;
+  }
+
+  .root[data-size='sm'] {
+    inline-size: var(--ds-size-icon-sm);
+  }
+  .root[data-size='md'] {
+    inline-size: var(--ds-size-icon-lg);
+  }
+  .root[data-size='lg'] {
+    inline-size: var(--ds-size-icon-xl);
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+<mask id="flag-jp-a" width="32" height="24" x="0" y="0" maskUnits="userSpaceOnUse">
+<path fill="#fff" d="M0 0h32v24H0z"/>
+</mask>
+<g mask="url(#flag-jp-a)">
+<path fill="#fff" fill-rule="evenodd" d="M-2 0h36v24H-2z" clip-rule="evenodd"/>
+<path fill="#bc002d" d="M16 19.46c4.12 0 7.46-3.34 7.46-7.46S20.12 4.54 16 4.54 8.54 7.88 8.54 12s3.34 7.46 7.46 7.46"/>
+</g>
+</svg>

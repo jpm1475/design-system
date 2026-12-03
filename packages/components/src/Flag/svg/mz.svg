@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" fill="none">
+<mask id="flag-mz-a" width="33" height="24" x="0" y="0" maskUnits="userSpaceOnUse">
+<path fill="#fff" d="M0 0h32v24H0z"/>
+</mask>
+<g mask="url(#flag-mz-a)">
+<path fill="#009a00" fill-rule="evenodd" d="M0 0h36v7.5H0z" clip-rule="evenodd"/>
+<path fill="#fff" fill-rule="evenodd" d="M0 7.5h36v.75H0z" clip-rule="evenodd"/>
+<path fill="#000001" fill-rule="evenodd" d="M0 8.25h36v7.5H0z" clip-rule="evenodd"/>
+<path fill="#fff" fill-rule="evenodd" d="M0 15.75h36v.75H0z" clip-rule="evenodd"/>
+<path fill="#ffca00" fill-rule="evenodd" d="M0 16.5h36V24H0z" clip-rule="evenodd"/>
+<path fill="red" fill-rule="evenodd" d="M0 0v24l15.75-12z" clip-rule="evenodd"/>
+<path fill="#ffca00" fill-rule="evenodd" d="m9.3 15.61-2.4-1.76-2.4 1.76.94-2.83-2.42-1.74 2.98.01.9-2.83.91 2.84 2.98-.02-2.41 1.74z" clip-rule="evenodd"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".0516" d="M4.82 13.64h1.73c.14.15.45.22.74 0 .55-.3 1.6 0 1.6 0l.2-.22-.5-1.65-.18-.2s-.39-.24-1.13-.16-.99-.02-.99-.02-.64.08-.82.17l-.21.21z" clip-rule="evenodd"/>
+<path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".0516" d="M5.17 13.21s1.65-.21 2.13.43q-.39.28-.76.01c.04-.07.59-.65 2-.45"/>
+<path stroke="#000" stroke-width=".0563" d="m6.94 11.56-.02 1.82m1.49-1.8.3 1.45"/>
+<path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".0516" d="m5.48 11.56-.17.75"/>
+<path fill="#000" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".0516" d="m3.7 13.83.4.48q.08.04.14 0l.6-.72.25-.31q.05-.08.05-.15l.49-.43.1.01q-.09-.02-.05-.09l.11-.08.09.11s-.12.16-.14.16h-.13l-.25.23.11.09.16.46.21-.15-.13-.47.29-.31-.11-.17.07-.09s1 .63 1.39.46l.02-.45s-1.04-.11-1.06-.32c-.02-.2.23-.23.23-.23l-.1-.15.01-.08.19.22.4-.35 2.42 2.75c.13-.05.16-.08.17-.22l-2.37-2.71.18-.19q.05-.04.05-.12l.28-.24q.12.03.18.14l.77-.64q.04.03.12.01l1.26-1.21-1.37.97-.05-.03c0-.04.05-.05 0-.12s-.13.06-.14.06-.2-.07-.25-.15v.22l-.36.33-.27-.02-.38.38-.05.14.06.12-.2.17-.05-.06.18-.16.02-.11-.05-.09c-.02.01-.25.25-.26.23l-.66-.73.04-.14-.4-.44c-.16-.05-.4-.06-.45.26-.03.08-.34.01-.34.01l-.17.04-.96 1.35.53.63 1.1-1.37.02-.39.23.25q.12.03.22-.02l.64.72-.1.11.09.1.1-.08.05.07-.14.09q-.15-.07-.17-.23l-.36.3-.01.06-1.08.89-.09.01-.02.28.7-.58v-.08l.06.06.55-.44s.04.05.02.05l-.48.43-.01.05-.08.08-.05-.04-.66.58h-.1l-.35.36q-.14 0-.25.07z" clip-rule="evenodd"/>
+</g>
+</svg>

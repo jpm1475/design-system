@@ -58,3 +58,13 @@ Title `Components/<Name>` (or `Patterns/<Name>` for patterns). One story per var
 - The SVG sources are the Figma `Icon/<name>` components on the Icons page. To add or change an icon: change it in Figma, export it, then run `pnpm --filter @jpm1475/ds-components icons:generate` (add `-- --from <folder>` to import raw Figma exports).
 - Artwork is single color, drawn in `currentColor` on a 24 by 24 grid, with no masks, clips or gradients. The generator stops on anything else.
 - Removing or renaming an icon is a breaking change.
+
+## Flags
+
+- One component per flag (`FlagUs`, `FlagGbEng`), generated from `src/Flag/svg/<code>.svg` into `src/Flag/flags/`. Never edit the generated files.
+- The SVG sources are the Figma `Flag/<code>` components in the "Artwork sources" frame on the Icons page. To add or change a flag: change it in Figma, export that frame as one SVG, then run `pnpm --filter @jpm1475/ds-components flags:generate -- --from <export.svg>`.
+- The import removes the 1px border Figma draws on each flag and optimizes every source with SVGO (2 decimal places, merged paths). Check the size report after an import: the heaviest flag (`FlagRs`) has its own size limit.
+- Flags keep their original multicolor artwork on a 32 by 24 grid. Never apply `currentColor` or `icon-context` to them.
+- The border is drawn by the `Flag` wrapper with `--ds-color-flag-border`, never inside the artwork.
+- The main entry exports flags by name only. Anything that imports every flag (such as `flagByCode`) lives in the separate `FlagLookup` entry point and is never imported by `src/index.ts`.
+- Removing or renaming a flag is a breaking change.
