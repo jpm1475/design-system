@@ -63,20 +63,6 @@
     "limit": "1 kB"
   },
   {
-    "name": "IconCartBadge (JS + CSS)",
-    "path": [
-      "packages/components/dist/IconCartBadge/*.js",
-      "packages/components/dist/IconCartBadge/*.css",
-      "packages/components/dist/Icon/Icon.js",
-      "packages/components/dist/Icon/Icon.module.js",
-      "packages/components/dist/Icon/Icon.css",
-      "packages/components/dist/Icon/createIcon.js",
-      "packages/components/dist/Icon/icons/IconBag.js"
-    ],
-    "rolldown": false,
-    "limit": "3 kB"
-  },
-  {
     "name": "SocialIcon (JS + CSS)",
     "path": [
       "packages/components/dist/SocialIcon/*.js",
