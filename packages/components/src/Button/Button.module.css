@@ -147,8 +147,8 @@
     color: var(--ds-color-button-primary-default-text);
   }
   .root[data-variant='primary']:disabled {
-    background-color: var(--ds-color-button-primary-inactive-surface);
-    color: var(--ds-color-button-primary-inactive-text);
+    background-color: var(--ds-color-button-primary-disabled-surface);
+    color: var(--ds-color-button-primary-disabled-text);
   }
 
   /* Secondary */
@@ -159,9 +159,9 @@
     outline-offset: calc(var(--ds-border-width-default) * -1);
   }
   .root[data-variant='secondary']:disabled {
-    background-color: var(--ds-color-button-secondary-inactive-surface);
-    color: var(--ds-color-button-secondary-inactive-text);
-    outline-color: var(--ds-color-button-secondary-inactive-border);
+    background-color: var(--ds-color-button-secondary-disabled-surface);
+    color: var(--ds-color-button-secondary-disabled-text);
+    outline-color: var(--ds-color-button-secondary-disabled-border);
   }
 
   /* Danger */
@@ -170,8 +170,8 @@
     color: var(--ds-color-button-danger-default-text);
   }
   .root[data-variant='danger']:disabled {
-    background-color: var(--ds-color-button-danger-inactive-surface);
-    color: var(--ds-color-button-danger-inactive-text);
+    background-color: var(--ds-color-button-danger-disabled-surface);
+    color: var(--ds-color-button-danger-disabled-text);
   }
 
   /* Tertiary: no surface or radius; hover and pressed underline the label. */
@@ -196,8 +196,8 @@
     text-underline-position: under;
   }
   .root[data-variant='tertiary']:disabled {
-    background-color: var(--ds-color-button-tertiary-inactive-surface);
-    color: var(--ds-color-button-tertiary-inactive-text);
+    background-color: var(--ds-color-button-tertiary-disabled-surface);
+    color: var(--ds-color-button-tertiary-disabled-text);
   }
 
   /* Focus surface and text (Figma State=Focus). Lower specificity than hover and pressed. */

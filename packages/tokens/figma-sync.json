@@ -1,7 +1,7 @@
 {
   "fileKey": "5ENR2HqVuz9Nlf9Q4NmehH",
-  "syncedAt": "2026-12-02T20:16:13.476Z",
-  "sourceHash": "82e3deab5449f96e0071b33c533a77ea078dc448f274c0d5f55fd9ac77906a3a",
+  "syncedAt": "2026-12-03T21:49:55.224Z",
+  "sourceHash": "d86320a9614ccd4f1ed8a6346cedfae24d6b51621739324500012ec8aa2fccf8",
   "collections": {
     "primitives": {
       "id": "VariableCollectionId:1:2",
@@ -3147,7 +3147,7 @@
       }
     },
     "VariableID:316:22821": {
-      "name": "color/button/danger/inactive/surface",
+      "name": "color/button/danger/disabled/surface",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -3159,7 +3159,7 @@
       }
     },
     "VariableID:316:22822": {
-      "name": "color/button/danger/inactive/text",
+      "name": "color/button/danger/disabled/text",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -5051,7 +5051,7 @@
       }
     },
     "VariableID:311:22749": {
-      "name": "color/button/primary/inactive/surface",
+      "name": "color/button/primary/disabled/surface",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -5063,7 +5063,7 @@
       }
     },
     "VariableID:311:22750": {
-      "name": "color/button/primary/inactive/text",
+      "name": "color/button/primary/disabled/text",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -5187,7 +5187,7 @@
       }
     },
     "VariableID:316:22781": {
-      "name": "color/button/secondary/inactive/surface",
+      "name": "color/button/secondary/disabled/surface",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -5201,7 +5201,7 @@
       }
     },
     "VariableID:316:22782": {
-      "name": "color/button/secondary/inactive/text",
+      "name": "color/button/secondary/disabled/text",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -5213,7 +5213,7 @@
       }
     },
     "VariableID:316:22783": {
-      "name": "color/button/secondary/inactive/border",
+      "name": "color/button/secondary/disabled/border",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -5403,7 +5403,7 @@
       }
     },
     "VariableID:324:22942": {
-      "name": "color/button/tertiary/inactive/surface",
+      "name": "color/button/tertiary/disabled/surface",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -5417,7 +5417,7 @@
       }
     },
     "VariableID:324:22943": {
-      "name": "color/button/tertiary/inactive/text",
+      "name": "color/button/tertiary/disabled/text",
       "collection": "semantics",
       "values": {
         "156:3": {
@@ -5663,6 +5663,148 @@
         "604:0": {
           "alias": "VariableID:158:882",
           "opacity": 10
+        }
+      }
+    },
+    "VariableID:703:2": {
+      "name": "color/button/ghost/default/surface",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:26:190",
+          "opacity": 0
+        },
+        "604:0": {
+          "alias": "VariableID:26:190",
+          "opacity": 0
+        }
+      }
+    },
+    "VariableID:703:3": {
+      "name": "color/button/ghost/default/text",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:158:880"
+        },
+        "604:0": {
+          "alias": "VariableID:26:190"
+        }
+      }
+    },
+    "VariableID:703:4": {
+      "name": "color/button/ghost/hover/surface",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:158:882",
+          "opacity": 5
+        },
+        "604:0": {
+          "alias": "VariableID:26:190",
+          "opacity": 10
+        }
+      }
+    },
+    "VariableID:703:5": {
+      "name": "color/button/ghost/hover/text",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:158:880"
+        },
+        "604:0": {
+          "alias": "VariableID:26:190"
+        }
+      }
+    },
+    "VariableID:703:6": {
+      "name": "color/button/ghost/pressed/surface",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:158:882",
+          "opacity": 10
+        },
+        "604:0": {
+          "alias": "VariableID:26:190",
+          "opacity": 20
+        }
+      }
+    },
+    "VariableID:703:7": {
+      "name": "color/button/ghost/pressed/text",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:26:8"
+        },
+        "604:0": {
+          "alias": "VariableID:26:10"
+        }
+      }
+    },
+    "VariableID:703:8": {
+      "name": "color/button/ghost/focus/surface",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:26:190",
+          "opacity": 0
+        },
+        "604:0": {
+          "alias": "VariableID:26:190",
+          "opacity": 0
+        }
+      }
+    },
+    "VariableID:703:9": {
+      "name": "color/button/ghost/focus/text",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:158:880"
+        },
+        "604:0": {
+          "alias": "VariableID:26:190"
+        }
+      }
+    },
+    "VariableID:703:10": {
+      "name": "color/button/ghost/focus/border",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:26:8"
+        },
+        "604:0": {
+          "alias": "VariableID:26:10"
+        }
+      }
+    },
+    "VariableID:703:11": {
+      "name": "color/button/ghost/disabled/surface",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:26:190",
+          "opacity": 0
+        },
+        "604:0": {
+          "alias": "VariableID:26:190",
+          "opacity": 0
+        }
+      }
+    },
+    "VariableID:703:12": {
+      "name": "color/button/ghost/disabled/text",
+      "collection": "semantics",
+      "values": {
+        "156:3": {
+          "alias": "VariableID:56:348"
+        },
+        "604:0": {
+          "alias": "VariableID:56:347"
         }
       }
     },

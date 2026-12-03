@@ -173,11 +173,11 @@
             }
           }
         },
-        "inactive": {
+        "disabled": {
           "surface": {
             "$type": "color",
             "$value": "{color.blue-black.500}",
-            "$description": "Primary Button background in the disabled state, called Inactive in Figma.",
+            "$description": "Primary Button background in the disabled state.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:311:22749",
@@ -192,7 +192,7 @@
           "text": {
             "$type": "color",
             "$value": "{color.black.200}",
-            "$description": "Primary Button label and icon color in the disabled state, called Inactive in Figma.",
+            "$description": "Primary Button label and icon color in the disabled state.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:311:22750",
@@ -389,11 +389,11 @@
             }
           }
         },
-        "inactive": {
+        "disabled": {
           "surface": {
             "$type": "color",
             "$value": "{color.blue-black.500}",
-            "$description": "Secondary Button background in the disabled state, called Inactive in Figma. Transparent.",
+            "$description": "Secondary Button background in the disabled state. Transparent.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22781",
@@ -409,7 +409,7 @@
           "text": {
             "$type": "color",
             "$value": "{color.blue-black.500}",
-            "$description": "Secondary Button label and icon color in the disabled state, called Inactive in Figma.",
+            "$description": "Secondary Button label and icon color in the disabled state.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22782",
@@ -423,7 +423,7 @@
           "border": {
             "$type": "color",
             "$value": "{color.blue-black.500}",
-            "$description": "Secondary Button border in the disabled state, called Inactive in Figma.",
+            "$description": "Secondary Button border in the disabled state.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22783",
@@ -589,11 +589,11 @@
             }
           }
         },
-        "inactive": {
+        "disabled": {
           "surface": {
             "$type": "color",
             "$value": "{color.blue-black.500}",
-            "$description": "Danger Button background in the disabled state, called Inactive in Figma.",
+            "$description": "Danger Button background in the disabled state.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22821",
@@ -608,7 +608,7 @@
           "text": {
             "$type": "color",
             "$value": "{color.black.200}",
-            "$description": "Danger Button label and icon color in the disabled state, called Inactive in Figma.",
+            "$description": "Danger Button label and icon color in the disabled state.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:316:22822",
@@ -807,11 +807,11 @@
             }
           }
         },
-        "inactive": {
+        "disabled": {
           "surface": {
             "$type": "color",
             "$value": "{color.white.500}",
-            "$description": "Tertiary Button background in the disabled state, called Inactive in Figma. Transparent.",
+            "$description": "Tertiary Button background in the disabled state. Transparent.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:324:22942",
@@ -827,10 +827,186 @@
           "text": {
             "$type": "color",
             "$value": "{color.blue-black.500}",
-            "$description": "Tertiary Button label and icon color in the disabled state, called Inactive in Figma.",
+            "$description": "Tertiary Button label and icon color in the disabled state.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:324:22943",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "ghost": {
+        "default": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Ghost Icon Button background in the resting state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:2",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Ghost Icon Button icon color in the resting state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:3",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "hover": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.900}",
+            "$description": "Ghost Icon Button background in the hover state. A light tint, black at 5% in Light and white at 10% in Dark.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:4",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 5
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Ghost Icon Button icon color in the hover state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:5",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "pressed": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.black.900}",
+            "$description": "Ghost Icon Button background in the pressed state. A stronger tint, black at 10% in Light and white at 20% in Dark.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:6",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 10
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.blue.500}",
+            "$description": "Ghost Icon Button icon color in the pressed state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:7",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "focus": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Ghost Icon Button background in the keyboard-focused state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:8",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.black.700}",
+            "$description": "Ghost Icon Button icon color in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:9",
+                "collection": "semantics",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{color.blue.500}",
+            "$description": "Ghost Icon Button focus ring in the keyboard-focused state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:10",
+                "collection": "semantics",
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "disabled": {
+          "surface": {
+            "$type": "color",
+            "$value": "{color.white.500}",
+            "$description": "Ghost Icon Button background in the disabled state. Transparent.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:11",
+                "collection": "semantics",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "aliasOpacity": 0
+              }
+            }
+          },
+          "text": {
+            "$type": "color",
+            "$value": "{color.blue-black.500}",
+            "$description": "Ghost Icon Button icon color in the disabled state.",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:703:12",
                 "collection": "semantics",
                 "scopes": [
                   "TEXT_FILL"
