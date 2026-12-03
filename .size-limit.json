@@ -81,6 +81,15 @@
     "limit": "1.5 kB"
   },
   {
+    "name": "IconButton (JS + CSS)",
+    "path": [
+      "packages/components/dist/IconButton/*.js",
+      "packages/components/dist/IconButton/*.css"
+    ],
+    "rolldown": false,
+    "limit": "1.5 kB"
+  },
+  {
     "name": "IconBox (JS + CSS)",
     "path": ["packages/components/dist/IconBox/*.js", "packages/components/dist/IconBox/*.css"],
     "rolldown": false,

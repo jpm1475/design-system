@@ -8,6 +8,8 @@ export * from './Flag';
 export * from './Icon';
 export { IconBadge } from './IconBadge';
 export type { IconBadgeBadge, IconBadgeProps, IconBadgeTone } from './IconBadge';
+export { IconButton } from './IconButton';
+export type { IconButtonProps, IconButtonSize, IconButtonVariant } from './IconButton';
 export { IconBox } from './IconBox';
 export type { IconBoxProps, IconBoxShape, IconBoxSize } from './IconBox';
 export { SocialIcon } from './SocialIcon';

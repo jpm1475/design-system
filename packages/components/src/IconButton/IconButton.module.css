@@ -1,0 +1,201 @@
+@layer ds {
+  /* A square, round control with one centered icon. */
+  .root {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: var(--ds-radius-full);
+    background-color: transparent;
+    vertical-align: middle;
+    cursor: pointer;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .icon {
+    display: inline-flex;
+    flex-shrink: 0;
+    color: var(--ds-icon-primary);
+  }
+  .icon > svg {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+
+  /* Resting and disabled icon context (Figma icon-context mode), set as data-icon-context on the root. */
+  .root[data-icon-context='inverse'] .icon {
+    color: var(--ds-icon-inverse);
+  }
+  .root[data-icon-context='secondary'] .icon {
+    color: var(--ds-icon-secondary);
+  }
+  .root[data-icon-context='disabled'] .icon {
+    color: var(--ds-icon-disabled);
+  }
+
+  /* Sizes (Figma `Size`). Figma strokes sit inside the box, so strokes below use an inset outline. */
+  .root[data-size='xl'] {
+    inline-size: var(--ds-size-icon-button-xl);
+    block-size: var(--ds-size-icon-button-xl);
+  }
+  .root[data-size='xl'] .icon {
+    inline-size: var(--ds-size-icon-3xl);
+    block-size: var(--ds-size-icon-3xl);
+  }
+
+  .root[data-size='lg'] {
+    inline-size: var(--ds-size-icon-button-lg);
+    block-size: var(--ds-size-icon-button-lg);
+  }
+  .root[data-size='lg'] .icon {
+    inline-size: var(--ds-size-icon-2xl);
+    block-size: var(--ds-size-icon-2xl);
+  }
+
+  .root[data-size='md'] {
+    inline-size: var(--ds-size-icon-button-md);
+    block-size: var(--ds-size-icon-button-md);
+  }
+  .root[data-size='md'] .icon {
+    inline-size: var(--ds-size-icon-xl);
+    block-size: var(--ds-size-icon-xl);
+  }
+
+  .root[data-size='sm'] {
+    inline-size: var(--ds-size-icon-button-sm);
+    block-size: var(--ds-size-icon-button-sm);
+  }
+  .root[data-size='sm'] .icon {
+    inline-size: var(--ds-size-icon-xl);
+    block-size: var(--ds-size-icon-xl);
+  }
+
+  .root[data-size='xs'] {
+    inline-size: var(--ds-size-icon-button-xs);
+    block-size: var(--ds-size-icon-button-xs);
+  }
+  .root[data-size='xs'] .icon {
+    inline-size: var(--ds-size-icon-lg);
+    block-size: var(--ds-size-icon-lg);
+  }
+
+  /* Primary */
+  .root[data-variant='primary'] {
+    background-color: var(--ds-color-button-primary-default-surface);
+  }
+  .root[data-variant='primary']:disabled {
+    background-color: var(--ds-color-button-primary-disabled-surface);
+  }
+
+  /* Secondary */
+  .root[data-variant='secondary'] {
+    background-color: var(--ds-color-button-secondary-default-surface);
+    outline: var(--ds-border-width-default) solid var(--ds-color-button-secondary-default-border);
+    outline-offset: calc(var(--ds-border-width-default) * -1);
+  }
+  .root[data-variant='secondary']:disabled {
+    background-color: var(--ds-color-button-secondary-disabled-surface);
+    outline-color: var(--ds-color-button-secondary-disabled-border);
+  }
+
+  /* Ghost: no surface until hover. */
+  .root[data-variant='ghost'] {
+    background-color: var(--ds-color-button-ghost-default-surface);
+  }
+  /* Approved deviation: the Ghost icon takes its color from the ghost text tokens, not icon-context. */
+  .root[data-variant='ghost'] .icon {
+    color: var(--ds-color-button-ghost-default-text);
+  }
+  .root[data-variant='ghost']:disabled {
+    background-color: var(--ds-color-button-ghost-disabled-surface);
+  }
+  .root[data-variant='ghost']:disabled .icon {
+    color: var(--ds-color-button-ghost-disabled-text);
+  }
+
+  /* Focus surface (Figma State=Focus). Lower specificity than hover and pressed. */
+  .root[data-variant='primary']:focus-visible {
+    background-color: var(--ds-color-button-primary-focus-surface);
+  }
+  .root[data-variant='secondary']:focus-visible {
+    background-color: var(--ds-color-button-secondary-focus-surface);
+  }
+  .root[data-variant='ghost']:focus-visible {
+    background-color: var(--ds-color-button-ghost-focus-surface);
+  }
+  .root[data-variant='ghost']:focus-visible .icon {
+    color: var(--ds-color-button-ghost-focus-text);
+  }
+
+  /* Hover (Figma State=Hover) */
+  .root[data-variant='primary']:hover:not(:disabled) {
+    background-color: var(--ds-color-button-primary-hover-surface);
+    outline: var(--ds-border-width-default) solid var(--ds-color-button-primary-hover-border);
+    outline-offset: calc(var(--ds-border-width-default) * -1);
+  }
+  .root[data-variant='secondary']:hover:not(:disabled) {
+    background-color: var(--ds-color-button-secondary-hover-surface);
+    outline-color: var(--ds-color-button-secondary-hover-border);
+  }
+  .root[data-variant='ghost']:hover:not(:disabled) {
+    background-color: var(--ds-color-button-ghost-hover-surface);
+  }
+  .root[data-variant='ghost']:hover:not(:disabled) .icon {
+    color: var(--ds-color-button-ghost-hover-text);
+  }
+
+  /* Pressed (Figma State=Pressed) */
+  .root[data-variant='primary']:active:not(:disabled) {
+    background-color: var(--ds-color-button-primary-pressed-surface);
+    outline: var(--ds-border-width-default) solid var(--ds-color-button-primary-pressed-border);
+    outline-offset: calc(var(--ds-border-width-default) * -1);
+  }
+  .root[data-variant='secondary']:active:not(:disabled) {
+    background-color: var(--ds-color-button-secondary-pressed-surface);
+    outline-color: var(--ds-color-button-secondary-pressed-border);
+  }
+  .root[data-variant='ghost']:active:not(:disabled) {
+    background-color: var(--ds-color-button-ghost-pressed-surface);
+  }
+  .root[data-variant='ghost']:active:not(:disabled) .icon {
+    color: var(--ds-color-button-ghost-pressed-text);
+  }
+
+  /*
+   * Icon context for hover and pressed. Pseudo-class states can't be attributes, so these
+   * rules pick the icon-context token directly; they outrank the data-icon-context rules above.
+   * Focus keeps the resting context (Primary inverse, Secondary primary), as in Figma.
+   */
+  .root[data-variant='primary']:hover:not(:disabled) .icon,
+  .root[data-variant='primary']:active:not(:disabled) .icon {
+    color: var(--ds-icon-primary);
+  }
+  .root[data-variant='secondary']:hover:not(:disabled) .icon {
+    color: var(--ds-icon-inverse);
+  }
+  .root[data-variant='secondary']:active:not(:disabled) .icon {
+    color: var(--ds-icon-primary);
+  }
+
+  /* Focus ring (Figma State=Focus): a thick stroke inside the box that replaces any state stroke. */
+  .root[data-variant]:focus-visible:not(:disabled) {
+    outline: var(--ds-border-width-thick) solid var(--ds-color-border-focus);
+    outline-offset: calc(var(--ds-border-width-thick) * -1);
+  }
+  .root[data-variant='secondary']:focus-visible:not(:disabled) {
+    outline-color: var(--ds-color-button-secondary-focus-border);
+  }
+  .root[data-variant='ghost']:focus-visible:not(:disabled) {
+    outline-color: var(--ds-color-button-ghost-focus-border);
+  }
+
+  .root:disabled {
+    cursor: not-allowed;
+  }
+}
