@@ -23,6 +23,8 @@ export { StatusIndicator } from './StatusIndicator';
 export type { StatusIndicatorProps, StatusIndicatorStatus } from './StatusIndicator';
 export { Text } from './Text';
 export type { TextElement, TextProps, TextTone, TextVariant } from './Text';
+export { ToggleButton } from './ToggleButton';
+export type { ToggleButtonOption, ToggleButtonProps, ToggleButtonSize } from './ToggleButton';
 export { VisuallyHidden } from './VisuallyHidden';
 export type { VisuallyHiddenProps } from './VisuallyHidden';
 export * from './patterns';

@@ -1,0 +1,162 @@
+@layer ds {
+  /* The track (Figma `Toggle Button`): a pill that hugs its options. */
+  .root {
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    margin: 0;
+    border: 0;
+    border-radius: var(--ds-radius-full);
+    background-color: var(--ds-color-surface-subtle);
+    vertical-align: middle;
+  }
+
+  /* One option (Figma `Elements/Toggle Buttons`): the label is the pill, the radio inside it is hidden. */
+  .option {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: var(--ds-spacing-xs) var(--ds-spacing-md);
+    border-radius: var(--ds-radius-full);
+    background-color: transparent;
+    color: var(--ds-color-text-secondary);
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      background-color 0.15s ease-out,
+      color 0.15s ease-out;
+  }
+
+  /*
+   * The native radio stays focusable and in the accessibility tree, removed visually with the
+   * VisuallyHidden technique (the 1px box is part of it, not a design value).
+   */
+  .input {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+    appearance: none;
+  }
+
+  /* Sizes (Figma `Size`) */
+  .root[data-size='xl'] {
+    block-size: var(--ds-size-toggle-button-xl);
+    gap: var(--ds-spacing-md);
+    padding: var(--ds-spacing-sm) var(--ds-spacing-md);
+  }
+  .root[data-size='xl'] .option {
+    block-size: var(--ds-size-toggle-button-elements-xl);
+    font-family: var(--ds-type-button-xl-font-family);
+    font-size: var(--ds-type-button-xl-font-size);
+    font-weight: var(--ds-type-button-xl-font-weight);
+    line-height: var(--ds-type-button-xl-line-height);
+    letter-spacing: var(--ds-type-button-xl-letter-spacing);
+  }
+
+  .root[data-size='lg'] {
+    block-size: var(--ds-size-toggle-button-lg);
+    gap: var(--ds-spacing-sm);
+    padding: var(--ds-spacing-sm);
+  }
+  .root[data-size='lg'] .option {
+    block-size: var(--ds-size-toggle-button-elements-lg);
+    font-family: var(--ds-type-button-lg-font-family);
+    font-size: var(--ds-type-button-lg-font-size);
+    font-weight: var(--ds-type-button-lg-font-weight);
+    line-height: var(--ds-type-button-lg-line-height);
+    letter-spacing: var(--ds-type-button-lg-letter-spacing);
+  }
+
+  .root[data-size='md'] {
+    block-size: var(--ds-size-toggle-button-md);
+    gap: var(--ds-spacing-sm);
+    padding: var(--ds-spacing-sm);
+  }
+  .root[data-size='md'] .option {
+    block-size: var(--ds-size-toggle-button-elements-md);
+    font-family: var(--ds-type-button-md-font-family);
+    font-size: var(--ds-type-button-md-font-size);
+    font-weight: var(--ds-type-button-md-font-weight);
+    line-height: var(--ds-type-button-md-line-height);
+    letter-spacing: var(--ds-type-button-md-letter-spacing);
+  }
+
+  .root[data-size='sm'] {
+    block-size: var(--ds-size-toggle-button-sm);
+    gap: var(--ds-spacing-xs);
+    padding: var(--ds-spacing-xs);
+  }
+  .root[data-size='sm'] .option {
+    block-size: var(--ds-size-toggle-button-elements-sm);
+    font-family: var(--ds-type-button-sm-font-family);
+    font-size: var(--ds-type-button-sm-font-size);
+    font-weight: var(--ds-type-button-sm-font-weight);
+    line-height: var(--ds-type-button-sm-line-height);
+    letter-spacing: var(--ds-type-button-sm-letter-spacing);
+  }
+
+  .root[data-size='xs'] {
+    block-size: var(--ds-size-toggle-button-xs);
+    gap: var(--ds-spacing-xs);
+    padding: var(--ds-spacing-xs);
+  }
+  .root[data-size='xs'] .option {
+    block-size: var(--ds-size-toggle-button-elements-xs);
+    font-family: var(--ds-type-button-xs-font-family);
+    font-size: var(--ds-type-button-xs-font-size);
+    font-weight: var(--ds-type-button-xs-font-weight);
+    line-height: var(--ds-type-button-xs-line-height);
+    letter-spacing: var(--ds-type-button-xs-letter-spacing);
+  }
+
+  /*
+   * Selected (Figma `Selection=Selected`). The transparent outline is invisible normally; in
+   * forced-colors mode the browser paints it, so the selected option stays distinguishable.
+   */
+  .option:has(.input:checked) {
+    background-color: var(--ds-color-surface-default);
+    color: var(--ds-color-text-primary);
+    outline: var(--ds-border-width-thin) solid transparent;
+    outline-offset: calc(var(--ds-border-width-thin) * -1);
+  }
+
+  /* Hover and pressed (Figma `Interaction`), the same for selected and unselected options. */
+  .option:hover:not(:has(.input:disabled)) {
+    background-color: var(--ds-color-surface-raised);
+    color: var(--ds-color-text-primary);
+  }
+  .option:active:not(:has(.input:disabled)) {
+    background-color: var(--ds-color-surface-muted);
+    color: var(--ds-color-text-primary);
+  }
+
+  /* Focus (Figma `Interaction=Focus`): keyboard focus on the radio draws a ring outside the pill. */
+  .option:has(.input:focus-visible) {
+    outline: var(--ds-border-width-default) solid var(--ds-color-border-focus);
+    outline-offset: 0;
+  }
+
+  /* Disabled option or group: the selected surface stays, the text dims, no hover or pressed. */
+  .option:has(.input:disabled) {
+    color: var(--ds-color-text-disabled);
+    cursor: not-allowed;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .option {
+      transition: none;
+    }
+  }
+}
