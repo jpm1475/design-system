@@ -1,0 +1,129 @@
+@layer ds {
+  /* A round 40px control: spacing/xs padding around a 32px icon. No surface until hovered or pressed. */
+  .root {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 0;
+    padding: var(--ds-spacing-xs);
+    border: 0;
+    border-radius: var(--ds-radius-full);
+    background-color: transparent;
+    font: inherit;
+    vertical-align: middle;
+    text-decoration: none;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Figma icon-context mode Primary (tone light) or Inverse (tone dark). An icon's own `context` prop still wins. */
+  .root[data-tone='light'] {
+    color: var(--ds-icon-primary);
+  }
+  .root[data-tone='dark'] {
+    color: var(--ds-icon-inverse);
+  }
+
+  /* The icon slot sets the icon size, as Button's icon slot does. It stays 32px at every width. */
+  .icon {
+    display: inline-flex;
+    flex-shrink: 0;
+    inline-size: var(--ds-size-icon-xl);
+    block-size: var(--ds-size-icon-xl);
+  }
+  .icon > svg {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+
+  /*
+   * Count (Figma `Badge` Count): a pill over the top end corner, sticking out by spacing/xs above
+   * and past the end edge. Its start edge is anchored, so wider counts grow outward, not over the icon.
+   * Mobile size first.
+   */
+  .count {
+    position: absolute;
+    inset-block-start: calc(var(--ds-spacing-xs) * -1);
+    inset-inline-start: calc(100% + var(--ds-spacing-xs) - var(--ds-size-badge-count-sm));
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-inline-size: var(--ds-size-badge-count-sm);
+    block-size: var(--ds-size-badge-count-sm);
+    padding-inline: var(--ds-spacing-xs);
+    border-radius: var(--ds-radius-full);
+    font-family: var(--ds-type-badge-font-family);
+    font-size: var(--ds-type-badge-font-size);
+    font-weight: var(--ds-type-badge-font-weight);
+    line-height: var(--ds-type-badge-line-height);
+    letter-spacing: var(--ds-type-badge-letter-spacing);
+    text-align: center;
+    white-space: nowrap;
+  }
+  .root[data-tone='light'] > .count {
+    background: var(--ds-color-surface-inverse);
+    color: var(--ds-color-text-inverse);
+  }
+  .root[data-tone='dark'] > .count {
+    background: var(--ds-color-surface-default);
+    color: var(--ds-color-text-primary);
+  }
+
+  /* Dot (Figma `Badge` Dot): inside the top end corner, spacing/2xs from each edge. The same color in both tones. */
+  .dot {
+    position: absolute;
+    inset-block-start: var(--ds-spacing-2xs);
+    inset-inline-end: var(--ds-spacing-2xs);
+    inline-size: var(--ds-size-badge-dot-sm);
+    block-size: var(--ds-size-badge-dot-sm);
+    border-radius: var(--ds-radius-full);
+    background: var(--ds-color-badge-dot);
+  }
+
+  /*
+   * Badge sizes drawn in Figma (size/badge-count/md, size/badge-dot/md) from the tablet breakpoint up.
+   * 834px is `--ds-breakpoint-tablet`. Media queries cannot read custom properties,
+   * so the raw value is an allowed exception; keep it in step with the token.
+   */
+  @media (min-width: 834px) {
+    .count {
+      inset-inline-start: calc(100% + var(--ds-spacing-xs) - var(--ds-size-badge-count-md));
+      min-inline-size: var(--ds-size-badge-count-md);
+      block-size: var(--ds-size-badge-count-md);
+    }
+    .dot {
+      inline-size: var(--ds-size-badge-dot-md);
+      block-size: var(--ds-size-badge-dot-md);
+    }
+  }
+
+  /*
+   * Hover and pressed (Figma `State` Hover, Pressed): a round tint made for the surface the control sits on.
+   * Disabled is not drawn in Figma; a natively disabled button only loses the tints and the pointer cursor.
+   */
+  .root[data-tone='light']:hover:not(:disabled) {
+    background-color: var(--ds-color-state-hover);
+  }
+  .root[data-tone='dark']:hover:not(:disabled) {
+    background-color: var(--ds-color-state-hover-inverse);
+  }
+  .root[data-tone='light']:active:not(:disabled) {
+    background-color: var(--ds-color-state-pressed);
+  }
+  .root[data-tone='dark']:active:not(:disabled) {
+    background-color: var(--ds-color-state-pressed-inverse);
+  }
+  .root:not(:disabled) {
+    cursor: pointer;
+  }
+
+  /* Focus (Figma `State` Focus): a ring outside the circle, with no fill change. */
+  .root:focus-visible {
+    outline: var(--ds-border-width-default) solid var(--ds-color-border-focus);
+    outline-offset: 0;
+  }
+}

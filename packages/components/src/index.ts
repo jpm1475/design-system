@@ -5,6 +5,8 @@ export type { ButtonLinkProps } from './ButtonLink';
 export { Heading } from './Heading';
 export type { HeadingLevel, HeadingProps, HeadingVariant } from './Heading';
 export * from './Icon';
+export { IconBadge } from './IconBadge';
+export type { IconBadgeBadge, IconBadgeProps, IconBadgeTone } from './IconBadge';
 export { IconBox } from './IconBox';
 export type { IconBoxProps, IconBoxShape, IconBoxSize } from './IconBox';
 export { IconCartBadge } from './IconCartBadge';
