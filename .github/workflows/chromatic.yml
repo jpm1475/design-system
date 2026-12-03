@@ -17,12 +17,21 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # Pushes use TurboSnap: only stories affected by the changed files are snapshotted.
       - uses: chromaui/action@latest
+        if: github.event_name != 'workflow_dispatch'
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
           buildScriptName: build-storybook
-          onlyChanged: ${{ github.event_name != 'workflow_dispatch' }}
+          onlyChanged: true
           externals: |
             packages/tokens/src/**
             packages/fonts/**
+          autoAcceptChanges: main
+      # Manual runs build everything. `externals` is left out because it only works with `onlyChanged`.
+      - uses: chromaui/action@latest
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
+          buildScriptName: build-storybook
           autoAcceptChanges: main
