@@ -1,0 +1,75 @@
+@layer ds {
+  .root {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    vertical-align: middle;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Boxed (Figma `Style` Boxed): 20px icon centered in a 36px square. */
+  .root[data-variant='boxed'] {
+    inline-size: var(--ds-size-icon-box-md);
+    block-size: var(--ds-size-icon-box-md);
+    border-radius: var(--ds-radius-none);
+  }
+  .root[data-variant='boxed'] > .icon {
+    inline-size: var(--ds-size-icon-md);
+    block-size: var(--ds-size-icon-md);
+  }
+  .root[data-variant='boxed'][data-tone='light'] {
+    background-color: var(--ds-color-surface-inverse);
+  }
+  .root[data-variant='boxed'][data-tone='dark'] {
+    background-color: var(--ds-color-surface-default);
+  }
+
+  /* Plain (Figma `Style` Plain): 24px icon with spacing/sm padding, a round 40px hit area. */
+  .root[data-variant='plain'] {
+    padding: var(--ds-spacing-sm);
+    border-radius: var(--ds-radius-full);
+    background-color: transparent;
+  }
+  .root[data-variant='plain'] > .icon {
+    inline-size: var(--ds-size-icon-lg);
+    block-size: var(--ds-size-icon-lg);
+  }
+
+  /*
+   * Hover and pressed (Figma `State` Hover, Pressed). The tint is a second fill over the surface:
+   * a one-color gradient layered on the background color. On Plain there is no surface under it.
+   * The tint is the one made for the surface it lies on, so Boxed uses the opposite one to Plain.
+   */
+  .root[data-variant='boxed'][data-tone='light']:hover,
+  .root[data-variant='plain'][data-tone='dark']:hover {
+    background-image: linear-gradient(
+      var(--ds-color-state-hover-inverse),
+      var(--ds-color-state-hover-inverse)
+    );
+  }
+  .root[data-variant='boxed'][data-tone='dark']:hover,
+  .root[data-variant='plain'][data-tone='light']:hover {
+    background-image: linear-gradient(var(--ds-color-state-hover), var(--ds-color-state-hover));
+  }
+  .root[data-variant='boxed'][data-tone='light']:active,
+  .root[data-variant='plain'][data-tone='dark']:active {
+    background-image: linear-gradient(
+      var(--ds-color-state-pressed-inverse),
+      var(--ds-color-state-pressed-inverse)
+    );
+  }
+  .root[data-variant='boxed'][data-tone='dark']:active,
+  .root[data-variant='plain'][data-tone='light']:active {
+    background-image: linear-gradient(var(--ds-color-state-pressed), var(--ds-color-state-pressed));
+  }
+
+  /* Focus (Figma `State` Focus): a ring outside the shape, with no fill change. */
+  .root:focus-visible {
+    outline: var(--ds-border-width-default) solid var(--ds-color-border-focus);
+    outline-offset: 0;
+  }
+}

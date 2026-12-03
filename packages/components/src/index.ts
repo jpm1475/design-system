@@ -9,6 +9,13 @@ export { IconBox } from './IconBox';
 export type { IconBoxProps, IconBoxShape, IconBoxSize } from './IconBox';
 export { IconCartBadge } from './IconCartBadge';
 export type { IconCartBadgeProps, IconCartBadgeTone } from './IconCartBadge';
+export { SocialIcon } from './SocialIcon';
+export type {
+  SocialIconNetwork,
+  SocialIconProps,
+  SocialIconTone,
+  SocialIconVariant,
+} from './SocialIcon';
 export { StatusIndicator } from './StatusIndicator';
 export type { StatusIndicatorProps, StatusIndicatorStatus } from './StatusIndicator';
 export { Text } from './Text';

@@ -71,6 +71,26 @@
     "limit": "3 kB"
   },
   {
+    "name": "SocialIcon (JS + CSS)",
+    "path": [
+      "packages/components/dist/SocialIcon/*.js",
+      "packages/components/dist/SocialIcon/*.css",
+      "packages/components/dist/Icon/Icon.js",
+      "packages/components/dist/Icon/Icon.module.js",
+      "packages/components/dist/Icon/Icon.css",
+      "packages/components/dist/Icon/createIcon.js",
+      "packages/components/dist/Icon/icons/IconEmail.js",
+      "packages/components/dist/Icon/icons/IconFacebook.js",
+      "packages/components/dist/Icon/icons/IconInstagram.js",
+      "packages/components/dist/Icon/icons/IconLinkedin.js",
+      "packages/components/dist/Icon/icons/IconPinterest.js",
+      "packages/components/dist/Icon/icons/IconTiktok.js",
+      "packages/components/dist/Icon/icons/IconTwitter.js"
+    ],
+    "rolldown": false,
+    "limit": "6 kB"
+  },
+  {
     "name": "StatusIndicator (JS + CSS)",
     "path": [
       "packages/components/dist/StatusIndicator/*.js",
