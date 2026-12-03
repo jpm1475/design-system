@@ -116,6 +116,15 @@
     "limit": "6 kB"
   },
   {
+    "name": "ToggleButton (JS + CSS)",
+    "path": [
+      "packages/components/dist/ToggleButton/*.js",
+      "packages/components/dist/ToggleButton/*.css"
+    ],
+    "rolldown": false,
+    "limit": "1.6 kB"
+  },
+  {
     "name": "StatusIndicator (JS + CSS)",
     "path": [
       "packages/components/dist/StatusIndicator/*.js",
