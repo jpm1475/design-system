@@ -1,5 +1,20 @@
 # @jpm1475/ds-blocks
 
+## 0.2.1
+
+### Patch Changes
+
+- Updated dependencies [bdfeecc]
+- Updated dependencies [b4acca8]
+- Updated dependencies [5c0ed2a]
+- Updated dependencies [42ad9e2]
+- Updated dependencies [e1a06d6]
+- Updated dependencies [c36d3df]
+- Updated dependencies [94d359c]
+- Updated dependencies [690162b]
+- Updated dependencies [27e2810]
+  - @jpm1475/ds-components@0.3.0
+
 ## 0.2.0
 
 ### Minor Changes

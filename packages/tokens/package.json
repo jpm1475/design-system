@@ -1,6 +1,6 @@
 {
   "name": "@jpm1475/ds-tokens",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Design tokens for the jpm1475 design system: CSS variables, JS constants and a tier map.",
   "license": "MIT",
   "type": "module",

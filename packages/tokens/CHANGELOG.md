@@ -1,5 +1,22 @@
 # @jpm1475/ds-tokens
 
+## 0.3.0
+
+### Minor Changes
+
+- 4fdb09f: Add the count badge tokens from Figma: `--ds-size-badge-count-md` (20px), `--ds-size-badge-count-sm` (18px), the `--ds-type-badge-*` text role (12px semi-bold, 16px line height) and the `--ds-sizing-scale-450` primitive (18px).
+- b617fae: Add the notification dot tokens from Figma: `--ds-size-badge-dot-md` (8px), `--ds-size-badge-dot-sm` (6px) and `--ds-color-badge-dot`. Token descriptions for the Button inactive colors were reworded; no values changed.
+- bdfeecc: Sync Button color tokens from Figma.
+
+  Breaking rename: the nine `--ds-color-button-<variant>-inactive-*` tokens (primary, secondary, danger, tertiary) are now `--ds-color-button-<variant>-disabled-*`. Values are unchanged. Button uses the new names.
+
+  Added: the eleven Ghost Icon Button tokens, `--ds-color-button-ghost-<state>-surface` and `-text` for default, hover, pressed, focus and disabled, plus `--ds-color-button-ghost-focus-border`.
+
+- 2e22d5c: Add the flag border token from Figma: `--ds-color-flag-border`, a faint inside border that keeps flags with white or dark edges visible (black at 10% in the light theme, white at 15% in the dark theme).
+- a01876e: Add the Icon Box size tokens from Figma: `--ds-size-icon-box-xs` to `xl` (20, 24, 36, 44 and 64px), and the 36px primitive `--ds-sizing-scale-750` they need.
+- 7132f8f: Add the Indicator size token from Figma: `--ds-size-indicator` (10px), the diameter of the status dot.
+- c0cabee: Add the state tint tokens from Figma for icon-only controls: `--ds-color-state-hover`, `--ds-color-state-pressed`, and their `-inverse` versions for inverse surfaces. Each is a translucent black or white that switches with the theme.
+
 ## 0.2.0
 
 ### Minor Changes
