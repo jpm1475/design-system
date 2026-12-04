@@ -1,6 +1,6 @@
 {
   "name": "@jpm1475/ds-blocks",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Full-width page sections composed from @jpm1475/ds-components.",
   "license": "MIT",
   "type": "module",
