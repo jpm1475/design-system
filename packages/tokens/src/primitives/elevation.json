@@ -4,6 +4,7 @@
       "0": {
         "$type": "dimension",
         "$value": "0px",
+        "$description": "Raw shadow x-offset: 0px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:20",
@@ -16,6 +17,7 @@
       "25": {
         "$type": "dimension",
         "$value": "1px",
+        "$description": "Raw shadow x-offset: 1px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:21",
@@ -28,6 +30,7 @@
       "50": {
         "$type": "dimension",
         "$value": "2px",
+        "$description": "Raw shadow x-offset: 2px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:22",
@@ -40,6 +43,7 @@
       "100": {
         "$type": "dimension",
         "$value": "4px",
+        "$description": "Raw shadow x-offset: 4px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:23",
@@ -52,6 +56,7 @@
       "150": {
         "$type": "dimension",
         "$value": "6px",
+        "$description": "Raw shadow x-offset: 6px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:24",
@@ -64,6 +69,7 @@
       "200": {
         "$type": "dimension",
         "$value": "8px",
+        "$description": "Raw shadow x-offset: 8px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:25",
@@ -76,6 +82,7 @@
       "250": {
         "$type": "dimension",
         "$value": "10px",
+        "$description": "Raw shadow x-offset: 10px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:26",
@@ -88,6 +95,7 @@
       "300": {
         "$type": "dimension",
         "$value": "12px",
+        "$description": "Raw shadow x-offset: 12px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:27",
@@ -102,6 +110,7 @@
       "0": {
         "$type": "dimension",
         "$value": "0px",
+        "$description": "Raw shadow y-offset: 0px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:28",
@@ -114,6 +123,7 @@
       "25": {
         "$type": "dimension",
         "$value": "1px",
+        "$description": "Raw shadow y-offset: 1px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:29",
@@ -126,6 +136,7 @@
       "50": {
         "$type": "dimension",
         "$value": "2px",
+        "$description": "Raw shadow y-offset: 2px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:30",
@@ -138,6 +149,7 @@
       "100": {
         "$type": "dimension",
         "$value": "4px",
+        "$description": "Raw shadow y-offset: 4px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:31",
@@ -150,6 +162,7 @@
       "150": {
         "$type": "dimension",
         "$value": "6px",
+        "$description": "Raw shadow y-offset: 6px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:32",
@@ -162,6 +175,7 @@
       "200": {
         "$type": "dimension",
         "$value": "8px",
+        "$description": "Raw shadow y-offset: 8px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:33",
@@ -174,6 +188,7 @@
       "250": {
         "$type": "dimension",
         "$value": "10px",
+        "$description": "Raw shadow y-offset: 10px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:34",
@@ -186,6 +201,7 @@
       "300": {
         "$type": "dimension",
         "$value": "16px",
+        "$description": "Raw shadow y-offset: 16px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:35",
@@ -200,6 +216,7 @@
       "0": {
         "$type": "dimension",
         "$value": "0px",
+        "$description": "Raw shadow blur: 0px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:36",
@@ -212,6 +229,7 @@
       "25": {
         "$type": "dimension",
         "$value": "1px",
+        "$description": "Raw shadow blur: 1px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:37",
@@ -224,6 +242,7 @@
       "50": {
         "$type": "dimension",
         "$value": "2px",
+        "$description": "Raw shadow blur: 2px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:38",
@@ -236,6 +255,7 @@
       "100": {
         "$type": "dimension",
         "$value": "4px",
+        "$description": "Raw shadow blur: 4px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:39",
@@ -248,6 +268,7 @@
       "150": {
         "$type": "dimension",
         "$value": "6px",
+        "$description": "Raw shadow blur: 6px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:40",
@@ -260,6 +281,7 @@
       "200": {
         "$type": "dimension",
         "$value": "8px",
+        "$description": "Raw shadow blur: 8px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:41",
@@ -272,6 +294,7 @@
       "250": {
         "$type": "dimension",
         "$value": "10px",
+        "$description": "Raw shadow blur: 10px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:42",
@@ -284,6 +307,7 @@
       "300": {
         "$type": "dimension",
         "$value": "16px",
+        "$description": "Raw shadow blur: 16px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:43",
@@ -296,6 +320,7 @@
       "350": {
         "$type": "dimension",
         "$value": "24px",
+        "$description": "Raw shadow blur: 24px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:186:14459",
@@ -308,6 +333,7 @@
       "400": {
         "$type": "dimension",
         "$value": "32px",
+        "$description": "Raw shadow blur: 32px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:186:14460",
@@ -320,6 +346,7 @@
       "450": {
         "$type": "dimension",
         "$value": "40px",
+        "$description": "Raw shadow blur: 40px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:186:14461",
@@ -332,6 +359,7 @@
       "500": {
         "$type": "dimension",
         "$value": "50px",
+        "$description": "Raw shadow blur: 50px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:186:14462",
@@ -344,6 +372,7 @@
       "550": {
         "$type": "dimension",
         "$value": "60px",
+        "$description": "Raw shadow blur: 60px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:186:14463",
@@ -358,6 +387,7 @@
       "0": {
         "$type": "dimension",
         "$value": "0px",
+        "$description": "Raw shadow spread: 0px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:44",
@@ -370,6 +400,7 @@
       "25": {
         "$type": "dimension",
         "$value": "1px",
+        "$description": "Raw shadow spread: 1px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:45",
@@ -382,6 +413,7 @@
       "50": {
         "$type": "dimension",
         "$value": "2px",
+        "$description": "Raw shadow spread: 2px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:46",
@@ -394,6 +426,7 @@
       "100": {
         "$type": "dimension",
         "$value": "4px",
+        "$description": "Raw shadow spread: 4px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:47",
@@ -406,6 +439,7 @@
       "150": {
         "$type": "dimension",
         "$value": "6px",
+        "$description": "Raw shadow spread: 6px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:48",
@@ -418,6 +452,7 @@
       "200": {
         "$type": "dimension",
         "$value": "8px",
+        "$description": "Raw shadow spread: 8px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:49",
@@ -430,6 +465,7 @@
       "250": {
         "$type": "dimension",
         "$value": "10px",
+        "$description": "Raw shadow spread: 10px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:50",
@@ -442,6 +478,7 @@
       "300": {
         "$type": "dimension",
         "$value": "12px",
+        "$description": "Raw shadow spread: 12px. Used by the semantic elevation levels.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:86:51",

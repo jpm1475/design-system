@@ -3,6 +3,7 @@
     "0": {
       "$type": "dimension",
       "$value": "0rem",
+      "$description": "Raw corner radius: 0px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2071",
@@ -15,6 +16,7 @@
     "50": {
       "$type": "dimension",
       "$value": "0.125rem",
+      "$description": "Raw corner radius: 2px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2072",
@@ -27,6 +29,7 @@
     "100": {
       "$type": "dimension",
       "$value": "0.25rem",
+      "$description": "Raw corner radius: 4px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2073",
@@ -39,6 +42,7 @@
     "200": {
       "$type": "dimension",
       "$value": "0.5rem",
+      "$description": "Raw corner radius: 8px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2074",
@@ -51,6 +55,7 @@
     "300": {
       "$type": "dimension",
       "$value": "0.75rem",
+      "$description": "Raw corner radius: 12px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2075",
@@ -63,6 +68,7 @@
     "400": {
       "$type": "dimension",
       "$value": "1rem",
+      "$description": "Raw corner radius: 16px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2076",
@@ -75,6 +81,7 @@
     "500": {
       "$type": "dimension",
       "$value": "1.5rem",
+      "$description": "Raw corner radius: 24px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2077",
@@ -87,6 +94,7 @@
     "600": {
       "$type": "dimension",
       "$value": "2rem",
+      "$description": "Raw corner radius: 32px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2078",
@@ -99,6 +107,7 @@
     "700": {
       "$type": "dimension",
       "$value": "2.5rem",
+      "$description": "Raw corner radius: 40px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2079",
@@ -111,6 +120,7 @@
     "800": {
       "$type": "dimension",
       "$value": "3rem",
+      "$description": "Raw corner radius: 48px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2080",
@@ -123,6 +133,7 @@
     "900": {
       "$type": "dimension",
       "$value": "3.5rem",
+      "$description": "Raw corner radius: 56px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2081",
@@ -135,6 +146,7 @@
     "1100": {
       "$type": "dimension",
       "$value": "62.5rem",
+      "$description": "Raw corner radius: 1000px. Reference it through the semantic radius tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:69:2083",

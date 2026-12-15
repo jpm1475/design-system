@@ -68,6 +68,7 @@
     "fixed": {
       "$type": "number",
       "$value": 1200,
+      "$description": "Fixed-position UI such as floating action bars and pinned banners (1200).",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:124",

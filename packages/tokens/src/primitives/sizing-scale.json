@@ -3,6 +3,7 @@
     "0": {
       "$type": "dimension",
       "$value": "0rem",
+      "$description": "Raw size: 0px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:68",
@@ -15,6 +16,7 @@
     "25": {
       "$type": "dimension",
       "$value": "0.0625rem",
+      "$description": "Raw size: 1px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:69",
@@ -27,6 +29,7 @@
     "50": {
       "$type": "dimension",
       "$value": "0.125rem",
+      "$description": "Raw size: 2px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:70",
@@ -39,6 +42,7 @@
     "100": {
       "$type": "dimension",
       "$value": "0.25rem",
+      "$description": "Raw size: 4px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:71",
@@ -51,6 +55,7 @@
     "150": {
       "$type": "dimension",
       "$value": "0.375rem",
+      "$description": "Raw size: 6px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:72",
@@ -63,6 +68,7 @@
     "200": {
       "$type": "dimension",
       "$value": "0.5rem",
+      "$description": "Raw size: 8px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:73",
@@ -75,6 +81,7 @@
     "250": {
       "$type": "dimension",
       "$value": "0.625rem",
+      "$description": "Raw size: 10px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:74",
@@ -87,6 +94,7 @@
     "300": {
       "$type": "dimension",
       "$value": "0.75rem",
+      "$description": "Raw size: 12px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:75",
@@ -99,6 +107,7 @@
     "400": {
       "$type": "dimension",
       "$value": "1rem",
+      "$description": "Raw size: 16px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:76",
@@ -111,6 +120,7 @@
     "450": {
       "$type": "dimension",
       "$value": "1.125rem",
+      "$description": "Raw size: 18px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:663:11625",
@@ -123,6 +133,7 @@
     "500": {
       "$type": "dimension",
       "$value": "1.25rem",
+      "$description": "Raw size: 20px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:77",
@@ -135,6 +146,7 @@
     "600": {
       "$type": "dimension",
       "$value": "1.5rem",
+      "$description": "Raw size: 24px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:78",
@@ -147,6 +159,7 @@
     "700": {
       "$type": "dimension",
       "$value": "2rem",
+      "$description": "Raw size: 32px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:79",
@@ -159,6 +172,7 @@
     "750": {
       "$type": "dimension",
       "$value": "2.25rem",
+      "$description": "Raw size: 36px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:634:11629",
@@ -171,6 +185,7 @@
     "800": {
       "$type": "dimension",
       "$value": "2.5rem",
+      "$description": "Raw size: 40px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:80",
@@ -183,6 +198,7 @@
     "850": {
       "$type": "dimension",
       "$value": "2.75rem",
+      "$description": "Raw size: 44px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:346:25470",
@@ -195,6 +211,7 @@
     "900": {
       "$type": "dimension",
       "$value": "3rem",
+      "$description": "Raw size: 48px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:81",
@@ -207,6 +224,7 @@
     "1000": {
       "$type": "dimension",
       "$value": "3.5rem",
+      "$description": "Raw size: 56px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:82",
@@ -219,6 +237,7 @@
     "1100": {
       "$type": "dimension",
       "$value": "4rem",
+      "$description": "Raw size: 64px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:83",
@@ -231,6 +250,7 @@
     "1200": {
       "$type": "dimension",
       "$value": "4.5rem",
+      "$description": "Raw size: 72px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:84",
@@ -243,6 +263,7 @@
     "1300": {
       "$type": "dimension",
       "$value": "5rem",
+      "$description": "Raw size: 80px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:85",
@@ -255,6 +276,7 @@
     "1400": {
       "$type": "dimension",
       "$value": "6rem",
+      "$description": "Raw size: 96px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:86",
@@ -267,6 +289,7 @@
     "1500": {
       "$type": "dimension",
       "$value": "7rem",
+      "$description": "Raw size: 112px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:87",
@@ -279,6 +302,7 @@
     "1600": {
       "$type": "dimension",
       "$value": "14rem",
+      "$description": "Raw size: 224px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:88",
@@ -291,6 +315,7 @@
     "1700": {
       "$type": "dimension",
       "$value": "20rem",
+      "$description": "Raw size: 320px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:89",
@@ -303,6 +328,7 @@
     "1800": {
       "$type": "dimension",
       "$value": "22.5rem",
+      "$description": "Raw size: 360px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:90",
@@ -315,6 +341,7 @@
     "1900": {
       "$type": "dimension",
       "$value": "30rem",
+      "$description": "Raw size: 480px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:91",
@@ -327,6 +354,7 @@
     "2000": {
       "$type": "dimension",
       "$value": "34rem",
+      "$description": "Raw size: 544px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:92",
@@ -339,6 +367,7 @@
     "2100": {
       "$type": "dimension",
       "$value": "40rem",
+      "$description": "Raw size: 640px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:93",
@@ -351,6 +380,7 @@
     "2200": {
       "$type": "dimension",
       "$value": "42.5rem",
+      "$description": "Raw size: 680px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:94",
@@ -363,6 +393,7 @@
     "2300": {
       "$type": "dimension",
       "$value": "52.5rem",
+      "$description": "Raw size: 840px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:95",
@@ -375,6 +406,7 @@
     "2400": {
       "$type": "dimension",
       "$value": "59rem",
+      "$description": "Raw size: 944px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:96",
@@ -387,6 +419,7 @@
     "2500": {
       "$type": "dimension",
       "$value": "74rem",
+      "$description": "Raw size: 1184px. Reference it through the semantic size tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:97",

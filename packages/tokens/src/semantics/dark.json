@@ -860,7 +860,7 @@
           },
           "text": {
             "$type": "color",
-            "$value": "{color.white.500}",
+            "$value": "{color.black.100}",
             "$description": "Ghost Icon Button icon color in the resting state.",
             "$extensions": {
               "com.figma": {
@@ -892,7 +892,7 @@
           },
           "text": {
             "$type": "color",
-            "$value": "{color.white.500}",
+            "$value": "{color.black.100}",
             "$description": "Ghost Icon Button icon color in the hover state.",
             "$extensions": {
               "com.figma": {
@@ -924,7 +924,7 @@
           },
           "text": {
             "$type": "color",
-            "$value": "{color.blue.300}",
+            "$value": "{color.black.100}",
             "$description": "Ghost Icon Button icon color in the pressed state.",
             "$extensions": {
               "com.figma": {
@@ -956,7 +956,7 @@
           },
           "text": {
             "$type": "color",
-            "$value": "{color.white.500}",
+            "$value": "{color.black.100}",
             "$description": "Ghost Icon Button icon color in the keyboard-focused state.",
             "$extensions": {
               "com.figma": {
@@ -1003,7 +1003,7 @@
           "text": {
             "$type": "color",
             "$value": "{color.blue-black.400}",
-            "$description": "Ghost Icon Button icon color in the disabled state.",
+            "$description": "Ghost Icon Button icon color in the disabled state. Matches color/icon/secondary.",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:703:12",
@@ -1796,7 +1796,7 @@
       "dot": {
         "$type": "color",
         "$value": "{color.red.500}",
-        "$description": "Notification dot meaning something new (Icon Cart, Icon Indicator). Not a presence status; use color/indicator/* for that.",
+        "$description": "Notification dot meaning something new (Icon Badge, Icon Indicator). Not a presence status; use color/indicator/* for that.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:657:11627",
@@ -2959,7 +2959,7 @@
     "xl": {
       "$type": "dimension",
       "$value": "{radius.400}",
-      "$description": "Corner radius 16px — added to fill gap between lg (12) and 2xl (24)",
+      "$description": "Corner radius 16px. Added to fill the gap between lg (12) and 2xl (24).",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:272:20",

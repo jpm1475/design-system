@@ -3,6 +3,7 @@
     "0": {
       "$type": "dimension",
       "$value": "0rem",
+      "$description": "Raw spacing: 0px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:98",
@@ -15,6 +16,7 @@
     "25": {
       "$type": "dimension",
       "$value": "0.0625rem",
+      "$description": "Raw spacing: 1px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:99",
@@ -27,6 +29,7 @@
     "50": {
       "$type": "dimension",
       "$value": "0.125rem",
+      "$description": "Raw spacing: 2px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:100",
@@ -39,6 +42,7 @@
     "100": {
       "$type": "dimension",
       "$value": "0.25rem",
+      "$description": "Raw spacing: 4px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:101",
@@ -51,6 +55,7 @@
     "150": {
       "$type": "dimension",
       "$value": "0.375rem",
+      "$description": "Raw spacing: 6px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:102",
@@ -63,6 +68,7 @@
     "200": {
       "$type": "dimension",
       "$value": "0.5rem",
+      "$description": "Raw spacing: 8px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:103",
@@ -75,6 +81,7 @@
     "250": {
       "$type": "dimension",
       "$value": "0.625rem",
+      "$description": "Raw spacing: 10px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:104",
@@ -87,6 +94,7 @@
     "300": {
       "$type": "dimension",
       "$value": "0.75rem",
+      "$description": "Raw spacing: 12px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:105",
@@ -99,6 +107,7 @@
     "400": {
       "$type": "dimension",
       "$value": "1rem",
+      "$description": "Raw spacing: 16px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:106",
@@ -111,6 +120,7 @@
     "500": {
       "$type": "dimension",
       "$value": "1.25rem",
+      "$description": "Raw spacing: 20px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:107",
@@ -123,6 +133,7 @@
     "600": {
       "$type": "dimension",
       "$value": "1.5rem",
+      "$description": "Raw spacing: 24px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:108",
@@ -135,6 +146,7 @@
     "700": {
       "$type": "dimension",
       "$value": "2rem",
+      "$description": "Raw spacing: 32px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:109",
@@ -147,6 +159,7 @@
     "800": {
       "$type": "dimension",
       "$value": "2.5rem",
+      "$description": "Raw spacing: 40px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:110",
@@ -159,6 +172,7 @@
     "900": {
       "$type": "dimension",
       "$value": "3rem",
+      "$description": "Raw spacing: 48px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:111",
@@ -171,6 +185,7 @@
     "1000": {
       "$type": "dimension",
       "$value": "3.5rem",
+      "$description": "Raw spacing: 56px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:112",
@@ -183,6 +198,7 @@
     "1100": {
       "$type": "dimension",
       "$value": "4rem",
+      "$description": "Raw spacing: 64px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:113",
@@ -195,6 +211,7 @@
     "1200": {
       "$type": "dimension",
       "$value": "4.5rem",
+      "$description": "Raw spacing: 72px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:114",
@@ -207,6 +224,7 @@
     "1300": {
       "$type": "dimension",
       "$value": "5rem",
+      "$description": "Raw spacing: 80px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:115",
@@ -219,6 +237,7 @@
     "1400": {
       "$type": "dimension",
       "$value": "6rem",
+      "$description": "Raw spacing: 96px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:116",
@@ -231,6 +250,7 @@
     "1500": {
       "$type": "dimension",
       "$value": "7rem",
+      "$description": "Raw spacing: 112px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:117",
@@ -243,6 +263,7 @@
     "1600": {
       "$type": "dimension",
       "$value": "8rem",
+      "$description": "Raw spacing: 128px. Reference it through the semantic spacing tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:118",
