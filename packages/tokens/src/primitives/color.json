@@ -4,6 +4,7 @@
       "500": {
         "$type": "color",
         "$value": "#ffffff",
+        "$description": "White: #FFFFFF. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:190",
@@ -18,6 +19,7 @@
       "50": {
         "$type": "color",
         "$value": "#e6f0ff",
+        "$description": "Blue 50: #E6F0FF. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:13",
@@ -30,6 +32,7 @@
       "100": {
         "$type": "color",
         "$value": "#a8cbfe",
+        "$description": "Blue 100: #A8CBFE. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:12",
@@ -42,6 +45,7 @@
       "200": {
         "$type": "color",
         "$value": "#81b4fe",
+        "$description": "Blue 200: #81B4FE. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:11",
@@ -54,6 +58,7 @@
       "300": {
         "$type": "color",
         "$value": "#5a9cfe",
+        "$description": "Blue 300: #5A9CFE. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:10",
@@ -66,6 +71,7 @@
       "400": {
         "$type": "color",
         "$value": "#3485fd",
+        "$description": "Blue 400: #3485FD. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:9",
@@ -78,6 +84,7 @@
       "500": {
         "$type": "color",
         "$value": "#0d6efd",
+        "$description": "Blue 500: #0D6EFD. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:8",
@@ -90,6 +97,7 @@
       "600": {
         "$type": "color",
         "$value": "#0b5cd5",
+        "$description": "Blue 600: #0B5CD5. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:7",
@@ -102,6 +110,7 @@
       "700": {
         "$type": "color",
         "$value": "#094bac",
+        "$description": "Blue 700: #094BAC. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:6",
@@ -114,6 +123,7 @@
       "800": {
         "$type": "color",
         "$value": "#073984",
+        "$description": "Blue 800: #073984. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:5",
@@ -126,6 +136,7 @@
       "900": {
         "$type": "color",
         "$value": "#05285b",
+        "$description": "Blue 900: #05285B. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:26:4",
@@ -140,6 +151,7 @@
       "50": {
         "$type": "color",
         "$value": "#f9fafb",
+        "$description": "Blue Black 50: #F9FAFB. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:343",
@@ -152,6 +164,7 @@
       "100": {
         "$type": "color",
         "$value": "#f2f4f7",
+        "$description": "Blue Black 100: #F2F4F7. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:344",
@@ -164,6 +177,7 @@
       "200": {
         "$type": "color",
         "$value": "#eaecf0",
+        "$description": "Blue Black 200: #EAECF0. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:345",
@@ -176,6 +190,7 @@
       "300": {
         "$type": "color",
         "$value": "#d0d5dd",
+        "$description": "Blue Black 300: #D0D5DD. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:346",
@@ -188,6 +203,7 @@
       "400": {
         "$type": "color",
         "$value": "#8d97ac",
+        "$description": "Blue Black 400: #8D97AC. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:347",
@@ -200,6 +216,7 @@
       "500": {
         "$type": "color",
         "$value": "#5f6980",
+        "$description": "Blue Black 500: #5F6980. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:348",
@@ -212,6 +229,7 @@
       "600": {
         "$type": "color",
         "$value": "#475467",
+        "$description": "Blue Black 600: #475467. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:349",
@@ -224,6 +242,7 @@
       "700": {
         "$type": "color",
         "$value": "#40485a",
+        "$description": "Blue Black 700: #40485A. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:350",
@@ -236,6 +255,7 @@
       "800": {
         "$type": "color",
         "$value": "#343a48",
+        "$description": "Blue Black 800: #343A48. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:351",
@@ -248,6 +268,7 @@
       "900": {
         "$type": "color",
         "$value": "#252933",
+        "$description": "Blue Black 900: #252933. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:56:352",
@@ -262,6 +283,7 @@
       "50": {
         "$type": "color",
         "$value": "#f9f9f9",
+        "$description": "Black 50: #F9F9F9. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:873",
@@ -274,6 +296,7 @@
       "100": {
         "$type": "color",
         "$value": "#f2f2f2",
+        "$description": "Black 100: #F2F2F2. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:874",
@@ -286,6 +309,7 @@
       "200": {
         "$type": "color",
         "$value": "#dddddd",
+        "$description": "Black 200: #DDDDDD. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:875",
@@ -298,6 +322,7 @@
       "300": {
         "$type": "color",
         "$value": "#bdbdbd",
+        "$description": "Black 300: #BDBDBD. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:876",
@@ -310,6 +335,7 @@
       "400": {
         "$type": "color",
         "$value": "#9d9fa1",
+        "$description": "Black 400: #9D9FA1. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:877",
@@ -322,6 +348,7 @@
       "500": {
         "$type": "color",
         "$value": "#4b4b4b",
+        "$description": "Black 500: #4B4B4B. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:878",
@@ -334,6 +361,7 @@
       "600": {
         "$type": "color",
         "$value": "#383838",
+        "$description": "Black 600: #383838. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:879",
@@ -346,6 +374,7 @@
       "700": {
         "$type": "color",
         "$value": "#282828",
+        "$description": "Black 700: #282828. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:880",
@@ -358,6 +387,7 @@
       "800": {
         "$type": "color",
         "$value": "#111111",
+        "$description": "Black 800: #111111. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:881",
@@ -370,6 +400,7 @@
       "900": {
         "$type": "color",
         "$value": "#000000",
+        "$description": "Black 900: #000000. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:158:882",
@@ -384,6 +415,7 @@
       "50": {
         "$type": "color",
         "$value": "#e9ddfd",
+        "$description": "Indigo 50: #E9DDFD. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:2",
@@ -396,6 +428,7 @@
       "100": {
         "$type": "color",
         "$value": "#c8a9fa",
+        "$description": "Indigo 100: #C8A9FA. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:3",
@@ -408,6 +441,7 @@
       "200": {
         "$type": "color",
         "$value": "#af83f8",
+        "$description": "Indigo 200: #AF83F8. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:4",
@@ -420,6 +454,7 @@
       "300": {
         "$type": "color",
         "$value": "#975cf6",
+        "$description": "Indigo 300: #975CF6. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:5",
@@ -432,6 +467,7 @@
       "400": {
         "$type": "color",
         "$value": "#7e36f4",
+        "$description": "Indigo 400: #7E36F4. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:6",
@@ -444,6 +480,7 @@
       "500": {
         "$type": "color",
         "$value": "#6610f2",
+        "$description": "Indigo 500: #6610F2. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:7",
@@ -456,6 +493,7 @@
       "600": {
         "$type": "color",
         "$value": "#560dcb",
+        "$description": "Indigo 600: #560DCB. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:8",
@@ -468,6 +506,7 @@
       "700": {
         "$type": "color",
         "$value": "#450ba5",
+        "$description": "Indigo 700: #450BA5. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:9",
@@ -480,6 +519,7 @@
       "800": {
         "$type": "color",
         "$value": "#35087e",
+        "$description": "Indigo 800: #35087E. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:10",
@@ -492,6 +532,7 @@
       "900": {
         "$type": "color",
         "$value": "#250657",
+        "$description": "Indigo 900: #250657. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:27:11",
@@ -506,6 +547,7 @@
       "50": {
         "$type": "color",
         "$value": "#ffddee",
+        "$description": "Pink 50: #FFDDEE. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:2",
@@ -518,6 +560,7 @@
       "100": {
         "$type": "color",
         "$value": "#f0b6d3",
+        "$description": "Pink 100: #F0B6D3. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:3",
@@ -530,6 +573,7 @@
       "200": {
         "$type": "color",
         "$value": "#ea95bf",
+        "$description": "Pink 200: #EA95BF. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:4",
@@ -542,6 +586,7 @@
       "300": {
         "$type": "color",
         "$value": "#e374ab",
+        "$description": "Pink 300: #E374AB. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:5",
@@ -554,6 +599,7 @@
       "400": {
         "$type": "color",
         "$value": "#dd5498",
+        "$description": "Pink 400: #DD5498. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:6",
@@ -566,6 +612,7 @@
       "500": {
         "$type": "color",
         "$value": "#b33674",
+        "$description": "Pink 500: #B33674. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:7",
@@ -578,6 +625,7 @@
       "600": {
         "$type": "color",
         "$value": "#a12864",
+        "$description": "Pink 600: #A12864. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:8",
@@ -590,6 +638,7 @@
       "700": {
         "$type": "color",
         "$value": "#92235a",
+        "$description": "Pink 700: #92235A. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:9",
@@ -602,6 +651,7 @@
       "800": {
         "$type": "color",
         "$value": "#6f1b45",
+        "$description": "Pink 800: #6F1B45. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:10",
@@ -614,6 +664,7 @@
       "900": {
         "$type": "color",
         "$value": "#4d1230",
+        "$description": "Pink 900: #4D1230. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:31:11",
@@ -628,6 +679,7 @@
       "50": {
         "$type": "color",
         "$value": "#e9ddff",
+        "$description": "Purple 50: #E9DDFF. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:11",
@@ -640,6 +692,7 @@
       "100": {
         "$type": "color",
         "$value": "#cbbbe9",
+        "$description": "Purple 100: #CBBBE9. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:10",
@@ -652,6 +705,7 @@
       "200": {
         "$type": "color",
         "$value": "#b49ddf",
+        "$description": "Purple 200: #B49DDF. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:9",
@@ -664,6 +718,7 @@
       "300": {
         "$type": "color",
         "$value": "#9d7ed5",
+        "$description": "Purple 300: #9D7ED5. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:8",
@@ -676,6 +731,7 @@
       "400": {
         "$type": "color",
         "$value": "#8660cb",
+        "$description": "Purple 400: #8660CB. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:7",
@@ -688,6 +744,7 @@
       "500": {
         "$type": "color",
         "$value": "#6f42c1",
+        "$description": "Purple 500: #6F42C1. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:6",
@@ -700,6 +757,7 @@
       "600": {
         "$type": "color",
         "$value": "#5d37a2",
+        "$description": "Purple 600: #5D37A2. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:5",
@@ -712,6 +770,7 @@
       "700": {
         "$type": "color",
         "$value": "#4b2d83",
+        "$description": "Purple 700: #4B2D83. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:4",
@@ -724,6 +783,7 @@
       "800": {
         "$type": "color",
         "$value": "#3a2264",
+        "$description": "Purple 800: #3A2264. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:3",
@@ -736,6 +796,7 @@
       "900": {
         "$type": "color",
         "$value": "#281845",
+        "$description": "Purple 900: #281845. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:2",
@@ -750,6 +811,7 @@
       "50": {
         "$type": "color",
         "$value": "#dafbff",
+        "$description": "Cyan 50: #DAFBFF. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:12",
@@ -762,6 +824,7 @@
       "100": {
         "$type": "color",
         "$value": "#a8ecfa",
+        "$description": "Cyan 100: #A8ECFA. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:13",
@@ -774,6 +837,7 @@
       "200": {
         "$type": "color",
         "$value": "#81e3f7",
+        "$description": "Cyan 200: #81E3F7. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:14",
@@ -786,6 +850,7 @@
       "300": {
         "$type": "color",
         "$value": "#5adbf5",
+        "$description": "Cyan 300: #5ADBF5. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:15",
@@ -798,6 +863,7 @@
       "400": {
         "$type": "color",
         "$value": "#34d2f2",
+        "$description": "Cyan 400: #34D2F2. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:16",
@@ -810,6 +876,7 @@
       "500": {
         "$type": "color",
         "$value": "#0dcaf0",
+        "$description": "Cyan 500: #0DCAF0. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:17",
@@ -822,6 +889,7 @@
       "600": {
         "$type": "color",
         "$value": "#0baaca",
+        "$description": "Cyan 600: #0BAACA. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:18",
@@ -834,6 +902,7 @@
       "700": {
         "$type": "color",
         "$value": "#0989a3",
+        "$description": "Cyan 700: #0989A3. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:19",
@@ -846,6 +915,7 @@
       "800": {
         "$type": "color",
         "$value": "#07697d",
+        "$description": "Cyan 800: #07697D. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:20",
@@ -858,6 +928,7 @@
       "900": {
         "$type": "color",
         "$value": "#054956",
+        "$description": "Cyan 900: #054956. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:21",
@@ -872,6 +943,7 @@
       "50": {
         "$type": "color",
         "$value": "#dcfff5",
+        "$description": "Teal 50: #DCFFF5. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:22",
@@ -884,6 +956,7 @@
       "100": {
         "$type": "color",
         "$value": "#afecda",
+        "$description": "Teal 100: #AFECDA. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:23",
@@ -896,6 +969,7 @@
       "200": {
         "$type": "color",
         "$value": "#8be3c9",
+        "$description": "Teal 200: #8BE3C9. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:24",
@@ -908,6 +982,7 @@
       "300": {
         "$type": "color",
         "$value": "#67dab8",
+        "$description": "Teal 300: #67DAB8. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:25",
@@ -920,6 +995,7 @@
       "400": {
         "$type": "color",
         "$value": "#44d2a8",
+        "$description": "Teal 400: #44D2A8. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:26",
@@ -932,6 +1008,7 @@
       "500": {
         "$type": "color",
         "$value": "#20c997",
+        "$description": "Teal 500: #20C997. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:27",
@@ -944,6 +1021,7 @@
       "600": {
         "$type": "color",
         "$value": "#1ba97f",
+        "$description": "Teal 600: #1BA97F. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:28",
@@ -956,6 +1034,7 @@
       "700": {
         "$type": "color",
         "$value": "#168967",
+        "$description": "Teal 700: #168967. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:29",
@@ -968,6 +1047,7 @@
       "800": {
         "$type": "color",
         "$value": "#11694f",
+        "$description": "Teal 800: #11694F. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:30",
@@ -980,6 +1060,7 @@
       "900": {
         "$type": "color",
         "$value": "#0c4836",
+        "$description": "Teal 900: #0C4836. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:31",
@@ -994,6 +1075,7 @@
       "50": {
         "$type": "color",
         "$value": "#dcf4e1",
+        "$description": "Green 50: #DCF4E1. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:32",
@@ -1006,6 +1088,7 @@
       "100": {
         "$type": "color",
         "$value": "#acd4c1",
+        "$description": "Green 100: #ACD4C1. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:33",
@@ -1018,6 +1101,7 @@
       "200": {
         "$type": "color",
         "$value": "#87c1a6",
+        "$description": "Green 200: #87C1A6. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:34",
@@ -1030,6 +1114,7 @@
       "300": {
         "$type": "color",
         "$value": "#63ad8b",
+        "$description": "Green 300: #63AD8B. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:35",
@@ -1042,6 +1127,7 @@
       "400": {
         "$type": "color",
         "$value": "#3e9a6f",
+        "$description": "Green 400: #3E9A6F. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:36",
@@ -1054,6 +1140,7 @@
       "500": {
         "$type": "color",
         "$value": "#198754",
+        "$description": "Green 500: #198754. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:37",
@@ -1066,6 +1153,7 @@
       "600": {
         "$type": "color",
         "$value": "#157147",
+        "$description": "Green 600: #157147. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:38",
@@ -1078,6 +1166,7 @@
       "700": {
         "$type": "color",
         "$value": "#115c39",
+        "$description": "Green 700: #115C39. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:39",
@@ -1090,6 +1179,7 @@
       "800": {
         "$type": "color",
         "$value": "#0d462c",
+        "$description": "Green 800: #0D462C. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:40",
@@ -1102,6 +1192,7 @@
       "900": {
         "$type": "color",
         "$value": "#09311e",
+        "$description": "Green 900: #09311E. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:41",
@@ -1116,6 +1207,7 @@
       "50": {
         "$type": "color",
         "$value": "#fbf0cd",
+        "$description": "Yellow 50: #FBF0CD. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:42",
@@ -1128,6 +1220,7 @@
       "100": {
         "$type": "color",
         "$value": "#ffe9a6",
+        "$description": "Yellow 100: #FFE9A6. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:43",
@@ -1140,6 +1233,7 @@
       "200": {
         "$type": "color",
         "$value": "#ffdf7e",
+        "$description": "Yellow 200: #FFDF7E. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:44",
@@ -1152,6 +1246,7 @@
       "300": {
         "$type": "color",
         "$value": "#ffd556",
+        "$description": "Yellow 300: #FFD556. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:45",
@@ -1164,6 +1259,7 @@
       "400": {
         "$type": "color",
         "$value": "#ffcb2f",
+        "$description": "Yellow 400: #FFCB2F. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:46",
@@ -1176,6 +1272,7 @@
       "500": {
         "$type": "color",
         "$value": "#ffc107",
+        "$description": "Yellow 500: #FFC107. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:47",
@@ -1188,6 +1285,7 @@
       "600": {
         "$type": "color",
         "$value": "#d6a206",
+        "$description": "Yellow 600: #D6A206. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:48",
@@ -1200,6 +1298,7 @@
       "700": {
         "$type": "color",
         "$value": "#ad8305",
+        "$description": "Yellow 700: #AD8305. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:49",
@@ -1212,6 +1311,7 @@
       "800": {
         "$type": "color",
         "$value": "#856404",
+        "$description": "Yellow 800: #856404. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:50",
@@ -1224,6 +1324,7 @@
       "900": {
         "$type": "color",
         "$value": "#5c4503",
+        "$description": "Yellow 900: #5C4503. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:51",
@@ -1238,6 +1339,7 @@
       "50": {
         "$type": "color",
         "$value": "#ffead8",
+        "$description": "Orange 50: #FFEAD8. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:52",
@@ -1250,6 +1352,7 @@
       "100": {
         "$type": "color",
         "$value": "#fed1aa",
+        "$description": "Orange 100: #FED1AA. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:53",
@@ -1262,6 +1365,7 @@
       "200": {
         "$type": "color",
         "$value": "#febc85",
+        "$description": "Orange 200: #FEBC85. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:54",
@@ -1274,6 +1378,7 @@
       "300": {
         "$type": "color",
         "$value": "#fea75f",
+        "$description": "Orange 300: #FEA75F. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:55",
@@ -1286,6 +1391,7 @@
       "400": {
         "$type": "color",
         "$value": "#fd933a",
+        "$description": "Orange 400: #FD933A. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:56",
@@ -1298,6 +1404,7 @@
       "500": {
         "$type": "color",
         "$value": "#fd7e14",
+        "$description": "Orange 500: #FD7E14. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:57",
@@ -1310,6 +1417,7 @@
       "600": {
         "$type": "color",
         "$value": "#d56a11",
+        "$description": "Orange 600: #D56A11. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:58",
@@ -1322,6 +1430,7 @@
       "700": {
         "$type": "color",
         "$value": "#ac560e",
+        "$description": "Orange 700: #AC560E. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:59",
@@ -1334,6 +1443,7 @@
       "800": {
         "$type": "color",
         "$value": "#84420a",
+        "$description": "Orange 800: #84420A. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:60",
@@ -1346,6 +1456,7 @@
       "900": {
         "$type": "color",
         "$value": "#5b2d07",
+        "$description": "Orange 900: #5B2D07. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:61",
@@ -1360,6 +1471,7 @@
       "50": {
         "$type": "color",
         "$value": "#ffe0e3",
+        "$description": "Red 50: #FFE0E3. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:62",
@@ -1372,6 +1484,7 @@
       "100": {
         "$type": "color",
         "$value": "#f2b6bc",
+        "$description": "Red 100: #F2B6BC. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:63",
@@ -1384,6 +1497,7 @@
       "200": {
         "$type": "color",
         "$value": "#ed969e",
+        "$description": "Red 200: #ED969E. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:64",
@@ -1396,6 +1510,7 @@
       "300": {
         "$type": "color",
         "$value": "#e77681",
+        "$description": "Red 300: #E77681. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:65",
@@ -1408,6 +1523,7 @@
       "400": {
         "$type": "color",
         "$value": "#e25563",
+        "$description": "Red 400: #E25563. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:66",
@@ -1420,6 +1536,7 @@
       "500": {
         "$type": "color",
         "$value": "#dc3545",
+        "$description": "Red 500: #DC3545. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:67",
@@ -1432,6 +1549,7 @@
       "600": {
         "$type": "color",
         "$value": "#b92d3a",
+        "$description": "Red 600: #B92D3A. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:68",
@@ -1444,6 +1562,7 @@
       "700": {
         "$type": "color",
         "$value": "#96242f",
+        "$description": "Red 700: #96242F. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:69",
@@ -1456,6 +1575,7 @@
       "800": {
         "$type": "color",
         "$value": "#721c24",
+        "$description": "Red 800: #721C24. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:70",
@@ -1468,6 +1588,7 @@
       "900": {
         "$type": "color",
         "$value": "#4f1319",
+        "$description": "Red 900: #4F1319. Raw palette value; reference it through the semantic color tokens.",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:42:71",

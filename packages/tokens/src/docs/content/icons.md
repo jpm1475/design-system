@@ -1,4 +1,4 @@
-<!-- Pulled from Figma web-ds, page "↳ Icons", on 2026-12-01. Refresh with /ds-pipeline:tokens. -->
+<!-- Pulled from Figma web-ds, page "↳ Icons", on 2026-12-15. Refresh with /ds-pipeline:tokens. -->
 
 **Icon library:** Tabler Icons (1,424 icons, MIT license).
 
@@ -33,3 +33,7 @@ The Icon Box component wraps any icon in a container with a subtle surface fill 
 - Add custom stroke weights that break the proportional scaling.
 - Use the Icon Box container without the surface fill token bound.
 - Mix container roundness variants within the same component group.
+
+### Flags
+
+Flags for 270 countries, regions and organizations, built like the icons: one component per flag, named `Flag/<code>` with lowercase ISO codes (`Flag/us`, `Flag/gb-eng`, `Flag/eu`). Use them through the Flag component to pick the artwork and size: Small 16x12, Medium 24x18 or Large 32x24. Flags keep their original colors and 4:3 shape, so never recolor them. Always show the country name next to a flag or give it an accessible name; a flag on its own is not a label.

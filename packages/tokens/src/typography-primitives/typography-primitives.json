@@ -3,6 +3,7 @@
     "display": {
       "$type": "fontFamily",
       "$value": "\"THICCCBOI\", sans-serif",
+      "$description": "Font family for display text: THICCCBOI. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:10",
@@ -15,6 +16,7 @@
     "heading": {
       "$type": "fontFamily",
       "$value": "\"THICCCBOI\", sans-serif",
+      "$description": "Font family for heading text: THICCCBOI. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:11",
@@ -27,6 +29,7 @@
     "body": {
       "$type": "fontFamily",
       "$value": "\"THICCCBOI\", sans-serif",
+      "$description": "Font family for body text: THICCCBOI. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:12",
@@ -183,6 +186,7 @@
     "11": {
       "$type": "dimension",
       "$value": "0.6875rem",
+      "$description": "Raw font size: 11px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:22",
@@ -195,6 +199,7 @@
     "12": {
       "$type": "dimension",
       "$value": "0.75rem",
+      "$description": "Raw font size: 12px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:23",
@@ -207,6 +212,7 @@
     "14": {
       "$type": "dimension",
       "$value": "0.875rem",
+      "$description": "Raw font size: 14px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:24",
@@ -232,6 +238,7 @@
     "18": {
       "$type": "dimension",
       "$value": "1.125rem",
+      "$description": "Raw font size: 18px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:26",
@@ -244,6 +251,7 @@
     "20": {
       "$type": "dimension",
       "$value": "1.25rem",
+      "$description": "Raw font size: 20px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:27",
@@ -256,6 +264,7 @@
     "22": {
       "$type": "dimension",
       "$value": "1.375rem",
+      "$description": "Raw font size: 22px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:128:866",
@@ -268,6 +277,7 @@
     "24": {
       "$type": "dimension",
       "$value": "1.5rem",
+      "$description": "Raw font size: 24px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:28",
@@ -280,6 +290,7 @@
     "28": {
       "$type": "dimension",
       "$value": "1.75rem",
+      "$description": "Raw font size: 28px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:29",
@@ -292,6 +303,7 @@
     "32": {
       "$type": "dimension",
       "$value": "2rem",
+      "$description": "Raw font size: 32px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:30",
@@ -304,6 +316,7 @@
     "36": {
       "$type": "dimension",
       "$value": "2.25rem",
+      "$description": "Raw font size: 36px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:31",
@@ -316,6 +329,7 @@
     "40": {
       "$type": "dimension",
       "$value": "2.5rem",
+      "$description": "Raw font size: 40px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:115:866",
@@ -328,6 +342,7 @@
     "48": {
       "$type": "dimension",
       "$value": "3rem",
+      "$description": "Raw font size: 48px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:32",
@@ -340,6 +355,7 @@
     "56": {
       "$type": "dimension",
       "$value": "3.5rem",
+      "$description": "Raw font size: 56px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:33",
@@ -352,6 +368,7 @@
     "64": {
       "$type": "dimension",
       "$value": "4rem",
+      "$description": "Raw font size: 64px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:115:867",
@@ -364,6 +381,7 @@
     "72": {
       "$type": "dimension",
       "$value": "4.5rem",
+      "$description": "Raw font size: 72px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:34",
@@ -376,6 +394,7 @@
     "88": {
       "$type": "dimension",
       "$value": "5.5rem",
+      "$description": "Raw font size: 88px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:115:868",
@@ -388,6 +407,7 @@
     "96": {
       "$type": "dimension",
       "$value": "6rem",
+      "$description": "Raw font size: 96px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:35",
@@ -400,6 +420,7 @@
     "112": {
       "$type": "dimension",
       "$value": "7rem",
+      "$description": "Raw font size: 112px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:96:3196",
@@ -412,6 +433,7 @@
     "144": {
       "$type": "dimension",
       "$value": "9rem",
+      "$description": "Raw font size: 144px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:96:3197",
@@ -426,6 +448,7 @@
     "16": {
       "$type": "dimension",
       "$value": "1rem",
+      "$description": "Raw line height: 16px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:37",
@@ -438,6 +461,7 @@
     "18": {
       "$type": "dimension",
       "$value": "1.125rem",
+      "$description": "Raw line height: 18px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:38",
@@ -450,6 +474,7 @@
     "20": {
       "$type": "dimension",
       "$value": "1.25rem",
+      "$description": "Raw line height: 20px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:39",
@@ -462,6 +487,7 @@
     "22": {
       "$type": "dimension",
       "$value": "1.375rem",
+      "$description": "Raw line height: 22px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:121:866",
@@ -474,6 +500,7 @@
     "24": {
       "$type": "dimension",
       "$value": "1.5rem",
+      "$description": "Raw line height: 24px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:40",
@@ -486,6 +513,7 @@
     "28": {
       "$type": "dimension",
       "$value": "1.75rem",
+      "$description": "Raw line height: 28px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:41",
@@ -498,6 +526,7 @@
     "32": {
       "$type": "dimension",
       "$value": "2rem",
+      "$description": "Raw line height: 32px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:115:869",
@@ -510,6 +539,7 @@
     "36": {
       "$type": "dimension",
       "$value": "2.25rem",
+      "$description": "Raw line height: 36px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:42",
@@ -522,6 +552,7 @@
     "40": {
       "$type": "dimension",
       "$value": "2.5rem",
+      "$description": "Raw line height: 40px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:43",
@@ -534,6 +565,7 @@
     "42": {
       "$type": "dimension",
       "$value": "2.625rem",
+      "$description": "Raw line height: 42px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:44",
@@ -546,6 +578,7 @@
     "48": {
       "$type": "dimension",
       "$value": "3rem",
+      "$description": "Raw line height: 48px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:115:870",
@@ -558,6 +591,7 @@
     "56": {
       "$type": "dimension",
       "$value": "3.5rem",
+      "$description": "Raw line height: 56px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:45",
@@ -570,6 +604,7 @@
     "64": {
       "$type": "dimension",
       "$value": "4rem",
+      "$description": "Raw line height: 64px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:46",
@@ -582,6 +617,7 @@
     "72": {
       "$type": "dimension",
       "$value": "4.5rem",
+      "$description": "Raw line height: 72px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:115:871",
@@ -594,6 +630,7 @@
     "80": {
       "$type": "dimension",
       "$value": "5rem",
+      "$description": "Raw line height: 80px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:47",
@@ -606,6 +643,7 @@
     "96": {
       "$type": "dimension",
       "$value": "6rem",
+      "$description": "Raw line height: 96px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:115:872",
@@ -618,6 +656,7 @@
     "104": {
       "$type": "dimension",
       "$value": "6.5rem",
+      "$description": "Raw line height: 104px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:48",
@@ -630,6 +669,7 @@
     "114": {
       "$type": "dimension",
       "$value": "7.125rem",
+      "$description": "Raw line height: 114px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:96:3198",
@@ -642,6 +682,7 @@
     "148": {
       "$type": "dimension",
       "$value": "9.25rem",
+      "$description": "Raw line height: 148px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:96:3199",
@@ -656,6 +697,7 @@
     "0": {
       "$type": "dimension",
       "$value": "0px",
+      "$description": "Raw letter spacing: 0px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:49",
@@ -668,6 +710,7 @@
     "100": {
       "$type": "dimension",
       "$value": "1px",
+      "$description": "Raw letter spacing: 1px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:51",
@@ -680,6 +723,7 @@
     "200": {
       "$type": "dimension",
       "$value": "2px",
+      "$description": "Raw letter spacing: 2px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:53",
@@ -692,6 +736,7 @@
     "300": {
       "$type": "dimension",
       "$value": "3px",
+      "$description": "Raw letter spacing: 3px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:495:14457",
@@ -704,6 +749,7 @@
     "400": {
       "$type": "dimension",
       "$value": "4px",
+      "$description": "Raw letter spacing: 4px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:54",
@@ -718,6 +764,7 @@
     "0": {
       "$type": "dimension",
       "$value": "0rem",
+      "$description": "Raw paragraph spacing: 0px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:55",
@@ -730,6 +777,7 @@
     "8": {
       "$type": "dimension",
       "$value": "0.5rem",
+      "$description": "Raw paragraph spacing: 8px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:56",
@@ -742,6 +790,7 @@
     "16": {
       "$type": "dimension",
       "$value": "1rem",
+      "$description": "Raw paragraph spacing: 16px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:57",
@@ -754,6 +803,7 @@
     "24": {
       "$type": "dimension",
       "$value": "1.5rem",
+      "$description": "Raw paragraph spacing: 24px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:58",
@@ -766,6 +816,7 @@
     "32": {
       "$type": "dimension",
       "$value": "2rem",
+      "$description": "Raw paragraph spacing: 32px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:59",
@@ -780,6 +831,7 @@
     "0": {
       "$type": "dimension",
       "$value": "0rem",
+      "$description": "Raw paragraph indent: 0px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:60",
@@ -792,6 +844,7 @@
     "16": {
       "$type": "dimension",
       "$value": "1rem",
+      "$description": "Raw paragraph indent: 16px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:61",
@@ -804,6 +857,7 @@
     "24": {
       "$type": "dimension",
       "$value": "1.5rem",
+      "$description": "Raw paragraph indent: 24px. Reference it through the typography-semantics roles.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:93:62",

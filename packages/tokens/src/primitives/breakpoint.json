@@ -3,6 +3,7 @@
     "0": {
       "$type": "dimension",
       "$value": "0px",
+      "$description": "Raw breakpoint: 0px minimum width. Reference it through the semantic breakpoint tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:511:2",
@@ -15,6 +16,7 @@
     "100": {
       "$type": "dimension",
       "$value": "440px",
+      "$description": "Raw breakpoint: 440px minimum width. Reference it through the semantic breakpoint tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:15",
@@ -27,6 +29,7 @@
     "200": {
       "$type": "dimension",
       "$value": "600px",
+      "$description": "Raw breakpoint: 600px minimum width. Reference it through the semantic breakpoint tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:16",
@@ -39,6 +42,7 @@
     "300": {
       "$type": "dimension",
       "$value": "834px",
+      "$description": "Raw breakpoint: 834px minimum width. Reference it through the semantic breakpoint tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:17",
@@ -51,6 +55,7 @@
     "400": {
       "$type": "dimension",
       "$value": "1200px",
+      "$description": "Raw breakpoint: 1200px minimum width. Reference it through the semantic breakpoint tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:18",
@@ -63,6 +68,7 @@
     "500": {
       "$type": "dimension",
       "$value": "1440px",
+      "$description": "Raw breakpoint: 1440px minimum width. Reference it through the semantic breakpoint tokens.",
       "$extensions": {
         "com.figma": {
           "variableId": "VariableID:86:19",
